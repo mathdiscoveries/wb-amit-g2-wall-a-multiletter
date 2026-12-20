@@ -48,7 +48,7 @@ their supporting structural, normal-form, and sharpness lemmas).
 - Scope: Theorem 1 (`r ≥ 3`, `q₁ ≥ r - 1`) and Theorem 2 (`r ≥ 1`, `q₁ ≥ r`) for
   all primes `p ≥ 2` and all finite class-≤3 `p`-groups (arbitrary exponents of `G`, `A`, `D`),
   together with their supporting structural, normal-form, and sharpness lemmas.
-  Words all of whose normalizations satisfy `q₁ < r - 1` at rank `r ≥ 3` remain open in general.
+  Words with `p ∣ n` all of whose normalizations satisfy `q₁ < r - 1` at rank `r ≥ 3` remain open in general (when `p ∤ n`, the identity-fibre bound holds without a unit-pair threshold).
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 -/

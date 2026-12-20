@@ -21,7 +21,7 @@ All 16 of 16 compared theorems in `comparator.json` are proved unconditionally w
 - `AmitWallAMultiletter/W1.lean` — `theorem_W1` and `corollary_W1_1` (universal sharp `ρ_t` lower bound and uniform numerical bounds).
 - `AmitWallAMultiletter/W3.lean` — `lemma_W3_0`, `theorem_W3`, and `theorem_W3_sharp` (Boolean multilinear support bound, quadratic nonzero density, sharp `w_eff ≥ 2` bound `Q_p(r, t)` and attainment).
 - `AmitWallAMultiletter/W2.lean` — `theorem_W2`, `theorem_T2_cor_W2_1` (Theorem 3 in the companion paper), and `theorem_T1_cor_W3_1` (Theorem 2 in the companion paper).
-- `AmitWallAMultiletter/Verify.lean` — `#print axioms` audit for all 97 public proved theorems and lemmas (including all 16 compared theorems).
+- `AmitWallAMultiletter/Verify.lean` — `#print axioms` audit for all 97 explicitly written public theorems and lemmas in the proof modules (16 compared and 81 supporting; compiler-generated public lemmas such as `Heis3.ext` are not separately queried).
 - `AmitWallAMultiletter/Sanity.lean` — 16 hypothesis-satisfiability witnesses, 72 paired affirmative/negative definition tests covering all 36 specification definitions, and 3 public helper lemmas (`d16_gamma4`, `ulift_gamma4`, `punit_gamma4`), totaling 91 explicitly written public theorems and lemmas (93 entries in `AmitWallAMultiletter/receipt.json` including the 2 compiler-generated `D16` extensionality lemmas `D16.ext` and `D16.ext_iff`; imports `Challenge` only).
 
 ## Build and Verification Commands

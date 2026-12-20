@@ -8,7 +8,7 @@ module
 public import AmitWallAMultiletter
 
 /-!
-# Axiom Audit (97 Public Theorems and Lemmas, Including All 16 Compared Theorems)
+# Axiom Audit (97 Explicitly Written Public Theorems and Lemmas, Including All 16 Compared Theorems)
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 -/
