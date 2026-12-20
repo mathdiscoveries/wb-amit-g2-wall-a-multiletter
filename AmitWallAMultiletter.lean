@@ -13,9 +13,10 @@ public import AmitWallAMultiletter.W3
 public import AmitWallAMultiletter.W2
 
 /-!
-# Identity-Fibre Lower Bounds for Word Maps in Finite Class-≤3 p-Groups
+# Amit's Bound in Class Three for Words with Many Unit Commutator Pairs
 
-Umbrella module of the library proving Theorem 1 (Corollary W3.1), Theorem 2 (Corollary W2.1),
+Umbrella module of the library proving Companion Paper Theorem 2 (internal T1 / Corollary W3.1),
+Companion Paper Theorem 3 (internal T2 / Corollary W2.1),
 and all supporting results (N0.1–N0.4, W0.1–W0.3, W1, W1.1, W2, W3.0, W3, and W3 sharpness).
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.

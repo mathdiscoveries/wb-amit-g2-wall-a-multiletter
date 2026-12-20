@@ -89,7 +89,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 487,
+      "line": 489,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.P_prob",
       "snippet": "else ∏ j ∈ Finset.range a, (1 - ((p : ℚ) ^ (m - j))⁻¹)",
@@ -117,7 +117,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 492,
+      "line": 494,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.Q_prob",
       "snippet": "(1 - ((p : ℚ) ^ t)⁻¹) * P_prob p (r - 1) t",
@@ -183,7 +183,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 585,
+      "line": 587,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.corollary_W0_3",
       "snippet": "tMin p (gamma1Map p G hclass) ≤ dRank p G hclass - 1",
@@ -197,7 +197,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 611,
+      "line": 613,
       "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.corollary_W1_1",
       "snippet": "(1 : ℚ) / 4 < 147 / 512 ∧",
@@ -212,7 +212,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 616,
+      "line": 618,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.corollary_W1_1",
       "snippet": "(1 : ℚ) / 2 ≤ 1 - 1 / ((p : ℚ) - 1) ∧",
@@ -236,7 +236,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 310,
+      "line": 312,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.idFibreCard",
       "api": "Nat.card",
@@ -265,7 +265,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 563,
+      "line": 565,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.lemma_W0_1",
       "snippet": "tMin p Γ ≤ Module.finrank (ZMod p) D₁ - maxRank p Γ + 1) ∧",
@@ -279,7 +279,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 644,
+      "line": 646,
       "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.lemma_W3_0",
       "snippet": "(Nat.card {v : Fin n → ZMod p // evalQuad A v ≠ 0} : ℚ) /",
@@ -296,7 +296,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 644,
+      "line": 646,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.lemma_W3_0",
       "api": "Nat.card",
@@ -311,7 +311,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 643,
+      "line": 645,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.lemma_W3_0",
       "snippet": "(1 - (p : ℚ)⁻¹) ^ 2 ≤",
@@ -322,7 +322,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 459,
+      "line": 461,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.maxRank",
       "api": "sSup",
@@ -338,7 +338,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 467,
+      "line": 469,
       "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.rho",
       "snippet": "(Nat.card {u : Fin t → V₁ // (⨆ i : Fin t, LinearMap.range (Γ (u i))) = ⊤} : ℚ) /",
@@ -353,7 +353,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 467,
+      "line": 469,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.rho",
       "api": "Nat.card",
@@ -369,7 +369,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 472,
+      "line": 474,
       "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.rhoG",
       "snippet": "(Nat.card {u : Fin t → G // (⨆ i : Fin t, commElemSub (gamma2 G) (u i)) = gamma3 G} : ℚ) /",
@@ -384,7 +384,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 472,
+      "line": 474,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.rhoG",
       "api": "Nat.card",
@@ -400,7 +400,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 481,
+      "line": 483,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.tMin",
       "api": "sInf",
@@ -416,7 +416,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 685,
+      "line": 687,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
       "api": "Nat.card",
@@ -431,7 +431,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 684,
+      "line": 686,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
       "snippet": "(hN : ∃ N : Normalization w, dRank p G hclass - 1 ≤ unitPairs p N) :",
@@ -445,7 +445,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 675,
+      "line": 677,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
       "api": "Nat.card",
@@ -460,7 +460,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 675,
+      "line": 677,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
       "snippet": "(Nat.card G) ^ (k - 1) ≤ idFibreCard (G := G) w",
@@ -474,7 +474,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 574,
+      "line": 576,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.theorem_W0_2",
       "snippet": "tMin p (gamma1Map p G hclass) ≤ dRank p G hclass - maxRank p (gamma1Map p G hclass) + 1 ∧",
@@ -488,7 +488,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 633,
+      "line": 635,
       "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.theorem_W2",
       "snippet": "(Nat.card G : ℚ) * ((idFibreCard (G := G) w : ℚ) / (Nat.card G : ℚ) ^ k)) ∧",
@@ -504,7 +504,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 633,
+      "line": 635,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.theorem_W2",
       "api": "Nat.card",
@@ -553,26 +553,26 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "AmitWallAMultiletter/Sanity.lean",
   "source_files": 9,
-  "sources_sha256": "7e1973b4f0a15dd0d0752814473bcbe5f9a5d6a6a1d90d84a13902c338a0e818",
+  "sources_sha256": "87ba6ccf9b479e570468e31bc691a2194532c27e68567688d0f5e5edaaacf745",
   "per_file_sha256": {
-    "AmitWallAMultiletter.lean": "26654b8559a64254728dbad84cd413e96695835a439ef7cae51ea833a9138dd9",
-    "AmitWallAMultiletter/Defs.lean": "c9d89f5fa76ee4bcccad96a79b26c629b668c59e0dc6a18c03f747024950bdc4",
+    "AmitWallAMultiletter.lean": "4a3d47b482f57f341949566557b34e9d3175e227ff7998c3d278dae97b184983",
+    "AmitWallAMultiletter/Defs.lean": "54d3576ec965751cdea1628d39b04836b49bbf9b0ff93854695046e62ea77404",
     "AmitWallAMultiletter/N0.lean": "a850d283a6840cc9baac88434f6a515eb2baea08416384c23d7d955f24900e3c",
     "AmitWallAMultiletter/Sanity.lean": "786af0e5be0a83cffe7b99934a4f1e6173eeb0a2bd6b53033f2bf98f2fe31fd6",
     "AmitWallAMultiletter/Verify.lean": "2ce54cf27f76a3f995c2a86ca950eef52535626b01d8b26c0d53fd3ea8e14167",
     "AmitWallAMultiletter/W0.lean": "535172705706743a3b32f8e402ca196f960252891d6a491fd7599252f4ad6d9c",
     "AmitWallAMultiletter/W1.lean": "40eca63fe9cf2785dbfa3f6a98b2642cb9667ec5bd8d4b47f15bfa32793f767a",
-    "AmitWallAMultiletter/W2.lean": "c5c97284b6dc50bbcc8a36466ee0681edc7d74a578187905ac39439898a63ab5",
+    "AmitWallAMultiletter/W2.lean": "2b3c12750a88621854088b0e6173a21916417e99713fd6727eb421d453269e6a",
     "AmitWallAMultiletter/W3.lean": "b31f839cb9f16fb0f9ef9dbedd9e8b08d2df51354c1190f01e494c5062c46bdd"
   },
   "inputs_sha256": {
     "AmitWallAMultiletter/Verify.lean": "2ce54cf27f76a3f995c2a86ca950eef52535626b01d8b26c0d53fd3ea8e14167",
-    "AmitWallAMultiletter.lean": "26654b8559a64254728dbad84cd413e96695835a439ef7cae51ea833a9138dd9",
-    "AmitWallAMultiletter/Defs.lean": "c9d89f5fa76ee4bcccad96a79b26c629b668c59e0dc6a18c03f747024950bdc4",
+    "AmitWallAMultiletter.lean": "4a3d47b482f57f341949566557b34e9d3175e227ff7998c3d278dae97b184983",
+    "AmitWallAMultiletter/Defs.lean": "54d3576ec965751cdea1628d39b04836b49bbf9b0ff93854695046e62ea77404",
     "AmitWallAMultiletter/N0.lean": "a850d283a6840cc9baac88434f6a515eb2baea08416384c23d7d955f24900e3c",
     "AmitWallAMultiletter/W0.lean": "535172705706743a3b32f8e402ca196f960252891d6a491fd7599252f4ad6d9c",
     "AmitWallAMultiletter/W1.lean": "40eca63fe9cf2785dbfa3f6a98b2642cb9667ec5bd8d4b47f15bfa32793f767a",
-    "AmitWallAMultiletter/W2.lean": "c5c97284b6dc50bbcc8a36466ee0681edc7d74a578187905ac39439898a63ab5",
+    "AmitWallAMultiletter/W2.lean": "2b3c12750a88621854088b0e6173a21916417e99713fd6727eb421d453269e6a",
     "AmitWallAMultiletter/W3.lean": "b31f839cb9f16fb0f9ef9dbedd9e8b08d2df51354c1190f01e494c5062c46bdd",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "bbce88b2aac18eeebc890be5ec67b077b8d5a681348a66d07a06dff96a89a7ef"

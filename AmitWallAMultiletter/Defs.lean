@@ -33,11 +33,12 @@ public import Mathlib.Tactic.Group
 public import Mathlib.Tactic.Ring
 
 /-!
-# Lower Bounds on Identity-Fibre Sizes of Word Maps in Finite Class-≤3 p-Groups
+# Amit's Bound in Class Three for Words with Many Unit Commutator Pairs
 
 Standalone statement-first specification for identity-fibre lower bounds of word maps
-in finite p-groups of nilpotency class at most 3 (Theorems 1 and 2 together with
-their supporting structural, normal-form, and sharpness lemmas).
+in finite p-groups of nilpotency class at most 3 (Theorems 2 and 3 of the companion
+paper — T1 and T2 in declaration names — together with their supporting structural,
+normal-form, and sharpness lemmas).
 
 ## Conventions and Scope
 - Commutators use `[a, b] := a⁻¹ * b⁻¹ * a * b` and `[a, b, c] := [[a, b], c]`, matching
@@ -45,7 +46,8 @@ their supporting structural, normal-form, and sharpness lemmas).
   `⁅a, b⁆ = comm a⁻¹ b⁻¹` and the generated commutator subgroups coincide).
 - Lower central series terms: `gamma2 G = [G, G]`, `gamma3 G = [gamma2 G, G]`,
   `gamma4 G = [gamma3 G, G]`. A group `G` has nilpotency class at most `3` iff `gamma4 G = ⊥`.
-- Scope: Theorem 1 (`r ≥ 3`, `q₁ ≥ r - 1`) and Theorem 2 (`r ≥ 1`, `q₁ ≥ r`) for
+- Scope: Theorem 2 of the companion paper (`theorem_T1_cor_W3_1`: `r ≥ 3`, `q₁ ≥ r - 1`)
+  and Theorem 3 of the companion paper (`theorem_T2_cor_W2_1`: `r ≥ 1`, `q₁ ≥ r`) for
   all primes `p ≥ 2` and all finite class-≤3 `p`-groups (arbitrary exponents of `G`, `A`, `D`),
   together with their supporting structural, normal-form, and sharpness lemmas.
   Words with `p ∣ n` all of whose normalizations satisfy `q₁ < r - 1` at rank `r ≥ 3` remain open in general (when `p ∤ n`, the identity-fibre bound holds without a unit-pair threshold).

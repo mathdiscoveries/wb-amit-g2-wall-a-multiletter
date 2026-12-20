@@ -35,7 +35,7 @@ import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 
 /-!
-# Theorem W2, Corollary W2.1 (Theorem 2), and Corollary W3.1 (Theorem 1)
+# Theorem W2, Corollary W2.1 (Companion Paper Theorem 3), and Corollary W3.1 (Companion Paper Theorem 2)
 
 Proves:
 - `theorem_W2`: power-letter quotient bound for all primes `p ≥ 2` and all finite class-≤3
@@ -2060,7 +2060,7 @@ private lemma w2_IM_d2_s0 {G : Type u} [Group G] [Finite G] (hpG : IsPGroup 2 G)
     rw [Nat.card_congr (Equiv.subtypeUnivEquiv hall0), natCard_vTors_eq 2 G, hd]; norm_num
   rw [hM_eq]; omega
 
-/-! ### Theorem 2 (Corollary W2.1) and Theorem 1 (Corollary W3.1) -/
+/-! ### Companion Paper Theorem 3 (internal T2 / Corollary W2.1) and Theorem 2 (internal T1 / Corollary W3.1) -/
 
 private lemma idFibre_of_W2_ge_one {G : Type u} [Group G] [Finite G] {k : ℕ} (hk : 1 ≤ k)
     {w : FreeGroup (Fin k)}
