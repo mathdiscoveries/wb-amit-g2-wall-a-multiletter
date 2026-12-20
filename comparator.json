@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AmitWallAMultiletter.lemma_N0_1_aut",
+    "AmitWallAMultiletter.lemma_N0_1_mod_gamma4",
+    "AmitWallAMultiletter.lemma_N0_2",
+    "AmitWallAMultiletter.lemma_N0_3_invariance",
+    "AmitWallAMultiletter.lemma_N0_4",
+    "AmitWallAMultiletter.lemma_W0_1",
+    "AmitWallAMultiletter.theorem_W0_2",
+    "AmitWallAMultiletter.corollary_W0_3",
+    "AmitWallAMultiletter.theorem_W1",
+    "AmitWallAMultiletter.corollary_W1_1",
+    "AmitWallAMultiletter.theorem_W2",
+    "AmitWallAMultiletter.lemma_W3_0",
+    "AmitWallAMultiletter.theorem_W3",
+    "AmitWallAMultiletter.theorem_W3_sharp",
+    "AmitWallAMultiletter.theorem_T2_cor_W2_1",
+    "AmitWallAMultiletter.theorem_T1_cor_W3_1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

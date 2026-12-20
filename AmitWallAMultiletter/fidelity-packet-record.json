@@ -1,0 +1,319 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "433beacf26e4fecd440ed9a4b55a00438fbe30742d43caf516c4e696e1ba62be",
+    "lake-manifest.json": "bbce88b2aac18eeebc890be5ec67b077b8d5a681348a66d07a06dff96a89a7ef",
+    "lakefile.toml": "d909c3291b01d097c446a5ad5474e9afed5589760aa762bf9860708031c30410",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "2bd87c07a629b970919ec732e5df5456b516be73f688a255b36595735b5001d3",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "AmitWallAMultiletter.HasSpanningImage",
+        "details": [
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.Normalization.mk",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at FreeGroup"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.Normalization.mk.inj",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at FreeGroup"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.Normalization.mk.injEq",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at FreeGroup"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.Normalization.rec",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at FreeGroup"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.P_prob",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.P_prob",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.Q_prob",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.Q_prob",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.comm",
+        "details": [
+          "Inv.inv"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.comm",
+        "details": [
+          "comm"
+        ],
+        "kind": "shadows_library_name"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.comm.eq_1",
+        "details": [
+          "Inv.inv"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.commonKer",
+        "details": [
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.corollary_W0_3",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.corollary_W1_1",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.gamma1Map",
+        "details": [
+          "Inv.inv"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.idFibreCard",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.lemma_N0_1_mod_gamma4",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at FreeGroup"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.lemma_W0_1",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.lemma_W3_0",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat",
+          "Inv.inv",
+          "Inv.inv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.lemma_W3_0",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.maxRank",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.rho",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.rho",
+        "details": [
+          "Nat.card",
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.rhoG",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.rhoG",
+        "details": [
+          "Nat.card",
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.tMin",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.theorem_W0_2",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.theorem_W2",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.theorem_W2",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmitWallAMultiletter.theorem_W2",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "kind": "modulo_operator"
+      }
+    ],
+    "nonvacuity": {
+      "AmitWallAMultiletter.corollary_W0_3": "∃ (p : ℕ) (_ : Fact (Nat.Prime p)) (G : Type u) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (hclass : AmitWallAMultiletter.gamma4 G = ⊥) (_ : 3 ≤ AmitWallAMultiletter.dRank p G hclass), True",
+      "AmitWallAMultiletter.corollary_W1_1": "∃ (p : ℕ) (inst : Fact (Nat.Prime p)) (V₁ : Type u) (W₁ : Type v) (D₁ : Type w) (inst_1 : AddCommGroup V₁) (inst_2 : Module (ZMod p) V₁) (_ : Finite V₁) (inst_4 : AddCommGroup W₁) (inst_5 : Module (ZMod p) W₁) (_ : Finite W₁) (inst_7 : AddCommGroup D₁) (inst_8 : Module (ZMod p) D₁) (_ : Finite D₁) (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) (_ : AmitWallAMultiletter.HasSpanningImage Γ) (t : ℕ) (_ : 1 ≤ Module.finrank (ZMod p) D₁) (_ : Module.finrank (ZMod p) D₁ ≤ t), True",
+      "AmitWallAMultiletter.lemma_N0_1_aut": "∃ (k : ℕ) (G : Type u) (inst : Group G) (_ : Finite G) (φ : FreeGroup (Fin k) ≃* FreeGroup (Fin k)) (w : FreeGroup (Fin k)), True",
+      "AmitWallAMultiletter.lemma_N0_1_mod_gamma4": "∃ (k : ℕ) (G : Type u) (inst : Group G) (_ : Finite G) (_ : AmitWallAMultiletter.gamma4 G = ⊥) (w : FreeGroup (Fin k)) (w' : FreeGroup (Fin k)) (_ : w * w'⁻¹ ∈ AmitWallAMultiletter.gamma4 (FreeGroup (Fin k))), True",
+      "AmitWallAMultiletter.lemma_N0_2": "∃ (k : ℕ) (_ : 1 ≤ k) (w : FreeGroup (Fin k)), True",
+      "AmitWallAMultiletter.lemma_N0_3_invariance": "∃ (p : ℕ) (_ : Fact (Nat.Prime p)) (m : ℕ) (q : ℕ) (_ : 2 * q ≤ m) (w₁ : FreeGroup (Fin (m + 1))) (_ : w₁ ∈ AmitWallAMultiletter.gamma2 (FreeGroup (Fin (m + 1)))) (P : Matrix (Fin m) (Fin m) ℤ) (_ : IsUnit P.det) (e : Fin q → ℤ) (_ : (P * Matrix.of fun (i j : Fin m) => AmitWallAMultiletter.commMat w₁ i.succ j.succ) * P.transpose = AmitWallAMultiletter.altBlockMat m q e), True",
+      "AmitWallAMultiletter.lemma_N0_4": "∃ (G : Type u) (inst : Group G) (_ : AmitWallAMultiletter.gamma4 G = ⊥), True",
+      "AmitWallAMultiletter.lemma_W0_1": "∃ (p : ℕ) (inst : Fact (Nat.Prime p)) (V₁ : Type u) (W₁ : Type v) (D₁ : Type w) (inst_1 : AddCommGroup V₁) (inst_2 : Module (ZMod p) V₁) (_ : Finite V₁) (inst_4 : AddCommGroup W₁) (inst_5 : Module (ZMod p) W₁) (_ : Finite W₁) (inst_7 : AddCommGroup D₁) (inst_8 : Module (ZMod p) D₁) (_ : Finite D₁) (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) (_ : AmitWallAMultiletter.HasSpanningImage Γ) (_ : 1 ≤ Module.finrank (ZMod p) D₁), True",
+      "AmitWallAMultiletter.lemma_W3_0": "∃ (p : ℕ) (inst : Fact (Nat.Prime p)) (n : ℕ) (A : Matrix (Fin n) (Fin n) (ZMod p)) (_ : ∃ (v : Fin n → ZMod p), AmitWallAMultiletter.evalQuad A v ≠ 0), True",
+      "AmitWallAMultiletter.theorem_T1_cor_W3_1": "∃ (p : ℕ) (_ : Fact (Nat.Prime p)) (G : Type u) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (hclass : AmitWallAMultiletter.gamma4 G = ⊥) (_ : 3 ≤ AmitWallAMultiletter.dRank p G hclass) (k : ℕ) (_ : 1 ≤ k) (w : FreeGroup (Fin k)) (_ : ∃ (N : AmitWallAMultiletter.Normalization w), AmitWallAMultiletter.dRank p G hclass - 1 ≤ AmitWallAMultiletter.unitPairs p N), True",
+      "AmitWallAMultiletter.theorem_T2_cor_W2_1": "∃ (p : ℕ) (_ : Fact (Nat.Prime p)) (G : Type u) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (hclass : AmitWallAMultiletter.gamma4 G = ⊥) (_ : 1 ≤ AmitWallAMultiletter.dRank p G hclass) (k : ℕ) (_ : 1 ≤ k) (w : FreeGroup (Fin k)) (_ : ∃ (N : AmitWallAMultiletter.Normalization w), AmitWallAMultiletter.dRank p G hclass ≤ AmitWallAMultiletter.unitPairs p N), True",
+      "AmitWallAMultiletter.theorem_W0_2": "∃ (p : ℕ) (_ : Fact (Nat.Prime p)) (G : Type u) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (hclass : AmitWallAMultiletter.gamma4 G = ⊥) (_ : 1 ≤ AmitWallAMultiletter.dRank p G hclass), True",
+      "AmitWallAMultiletter.theorem_W1": "∃ (p : ℕ) (inst : Fact (Nat.Prime p)) (V₁ : Type u) (W₁ : Type v) (D₁ : Type w) (inst_1 : AddCommGroup V₁) (inst_2 : Module (ZMod p) V₁) (_ : Finite V₁) (inst_4 : AddCommGroup W₁) (inst_5 : Module (ZMod p) W₁) (_ : Finite W₁) (inst_7 : AddCommGroup D₁) (inst_8 : Module (ZMod p) D₁) (_ : Finite D₁) (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) (_ : AmitWallAMultiletter.HasSpanningImage Γ) (t : ℕ), True",
+      "AmitWallAMultiletter.theorem_W2": "∃ (p : ℕ) (_ : Fact (Nat.Prime p)) (G : Type u) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (hclass : AmitWallAMultiletter.gamma4 G = ⊥) (_ : 1 ≤ AmitWallAMultiletter.dRank p G hclass) (k : ℕ) (_ : 1 ≤ k) (w : FreeGroup (Fin k)) (N : AmitWallAMultiletter.Normalization w) (_ : ↑p ∣ N.n) (_ : 1 ≤ AmitWallAMultiletter.unitPairs p N), True",
+      "AmitWallAMultiletter.theorem_W3": "∃ (p : ℕ) (inst : Fact (Nat.Prime p)) (V₁ : Type u) (W₁ : Type v) (D₁ : Type w) (inst_1 : AddCommGroup V₁) (inst_2 : Module (ZMod p) V₁) (_ : Finite V₁) (inst_4 : AddCommGroup W₁) (inst_5 : Module (ZMod p) W₁) (_ : Finite W₁) (inst_7 : AddCommGroup D₁) (inst_8 : Module (ZMod p) D₁) (_ : Finite D₁) (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) (_ : AmitWallAMultiletter.HasSpanningImage Γ) (_ : 2 ≤ Module.finrank (ZMod p) D₁) (_ : 2 ≤ AmitWallAMultiletter.wEff p Γ) (t : ℕ) (_ : 1 ≤ t), True",
+      "AmitWallAMultiletter.theorem_W3_sharp": "∃ (p : ℕ) (_ : Fact (Nat.Prime p)) (r : ℕ) (t : ℕ) (_ : 2 ≤ r) (_ : 1 ≤ t), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "AmitWallAMultiletter.corollary_W0_3": "81fcd2cc2f38881190dabb337f6c791a1c757dfd6aa5d6def7465b56c39a3beb",
+      "AmitWallAMultiletter.corollary_W1_1": "88212ae4e17c2f0f06916fb68218c4107a021063fb60fdb3302116076f512e02",
+      "AmitWallAMultiletter.lemma_N0_1_aut": "90b3c9c6f24041d5301d40ebc3f5e465bbc77c39befc44fa38f06b5d76fb690a",
+      "AmitWallAMultiletter.lemma_N0_1_mod_gamma4": "a2ad29092ff0caca7fe9aee9d4d05b5ec37b540ba88c9c508dade06160e008dc",
+      "AmitWallAMultiletter.lemma_N0_2": "1356f1aee1ad6fc55d42a179119ea71e4e1854aa452c8796dd90ea1c3da63e95",
+      "AmitWallAMultiletter.lemma_N0_3_invariance": "2239586983f1e8fc76e7567bc9038b62491402fc0f3bc698aaa27093b49ccce3",
+      "AmitWallAMultiletter.lemma_N0_4": "36b364fa42ee87b12c6ce5688818e1a08eb99e2357a360f18558ff09311a8e99",
+      "AmitWallAMultiletter.lemma_W0_1": "0c2bbe67c41c19c3d24a34e8120d39f5f379212647646af580412ec9c1c45ac6",
+      "AmitWallAMultiletter.lemma_W3_0": "14ce2cd626f3fe8c4b79b115a940592c4ebd275d75385c4d17fe5ecff402a611",
+      "AmitWallAMultiletter.theorem_T1_cor_W3_1": "6856727d926a2b169a34373406973b8b0e5c9b2bea31f3206c771fa747839d8e",
+      "AmitWallAMultiletter.theorem_T2_cor_W2_1": "8489868a2732117917bcf0f4ebfb75cdc6937b1267236139222c73ca3c6e9c33",
+      "AmitWallAMultiletter.theorem_W0_2": "7e741ae6349336c1700fe1c7d99827c69788303745bb476f8863aa7a6e906d5a",
+      "AmitWallAMultiletter.theorem_W1": "a87d6b37eaa9c0645c0ef44ee6f51dbd94379222bd0add53be9a978010a97a7c",
+      "AmitWallAMultiletter.theorem_W2": "44d06009d0f8d5952eea16779320e45eda8df780f277908bd3e516160a3a3632",
+      "AmitWallAMultiletter.theorem_W3": "00e71f9a13f9d8272f3bf0a082d9d1bbfb2c69c29c3c36b8846b211b9253ad5b",
+      "AmitWallAMultiletter.theorem_W3_sharp": "98a3168e415c07ce62e9b7a11e5782783a7a98fd9ca804777eedf5bdf4393607"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "AmitWallAMultiletter"
+}

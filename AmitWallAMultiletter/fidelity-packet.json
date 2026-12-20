@@ -1,0 +1,943 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.D1",
+      "type": "ℕ → (G : Type u) → [inst : Group G] → AmitWallAMultiletter.gamma4 G = ⊥ → Type u",
+      "value": "fun (p : ℕ) (G : Type u) [Group G] (hclass : AmitWallAMultiletter.gamma4 G = ⊥) =>\n  AmitWallAMultiletter.ModP p (Additive (AmitWallAMultiletter.DQuot G hclass))"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.DQuot",
+      "type": "(G : Type u) → [inst : Group G] → AmitWallAMultiletter.gamma4 G = ⊥ → Type u",
+      "value": "fun (G : Type u) [Group G] (_hclass : AmitWallAMultiletter.gamma4 G = ⊥) => ↥(AmitWallAMultiletter.gamma3 G)"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmitWallAMultiletter.HasSpanningImage.eq_1",
+          "statement": "∀ {R : Type u_1} {V₁ : Type u_2} {W₁ : Type u_3} {D₁ : Type u_4} [inst : CommSemiring R] [inst_1 : AddCommMonoid V₁] [inst_2 : Module R V₁] [inst_3 : AddCommMonoid W₁] [inst_4 : Module R W₁] [inst_5 : AddCommMonoid D₁] [inst_6 : Module R D₁] (Γ : V₁ →ₗ[R] W₁ →ₗ[R] D₁), AmitWallAMultiletter.HasSpanningImage Γ = (⨆ (v : V₁), ((Γ : V₁ → W₁ →ₗ[R] D₁) v).range = ⊤)"
+        }
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.HasSpanningImage",
+      "type": "{R : Type u_1} →\n  {V₁ : Type u_2} →\n    {W₁ : Type u_3} →\n      {D₁ : Type u_4} →\n        [inst : CommSemiring R] →\n          [inst_1 : AddCommMonoid V₁] →\n            [inst_2 : Module R V₁] →\n              [inst_3 : AddCommMonoid W₁] →\n                [inst_4 : Module R W₁] →\n                  [inst_5 : AddCommMonoid D₁] → [inst_6 : Module R D₁] → (V₁ →ₗ[R] W₁ →ₗ[R] D₁) → Prop",
+      "value": "fun {R : Type u_1} {V₁ : Type u_2} {W₁ : Type u_3} {D₁ : Type u_4} [CommSemiring R] [AddCommMonoid V₁] [Module R V₁]\n    [AddCommMonoid W₁] [Module R W₁] [AddCommMonoid D₁] [Module R D₁] (Γ : V₁ →ₗ[R] W₁ →ₗ[R] D₁) =>\n  ⨆ (v : V₁), (Γ v).range = ⊤",
+      "value_typed": "fun {R : Type u_1} {V₁ : Type u_2} {W₁ : Type u_3} {D₁ : Type u_4} [CommSemiring R] [AddCommMonoid V₁] [Module R V₁]\n    [AddCommMonoid W₁] [Module R W₁] [AddCommMonoid D₁] [Module R D₁] (Γ : V₁ →ₗ[R] W₁ →ₗ[R] D₁) =>\n  ⨆ (v : V₁), ((Γ : V₁ → W₁ →ₗ[R] D₁) v).range = ⊤"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "x",
+              "type": "ℤ"
+            },
+            {
+              "binder": "explicit",
+              "name": "y",
+              "type": "ℤ"
+            },
+            {
+              "binder": "explicit",
+              "name": "z",
+              "type": "ℤ"
+            }
+          ],
+          "name": "AmitWallAMultiletter.Heis3.mk",
+          "type": "ℤ → ℤ → ℤ → AmitWallAMultiletter.Heis3"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "x",
+          "projection": "AmitWallAMultiletter.Heis3.x",
+          "type": "ℤ"
+        },
+        {
+          "binder": "explicit",
+          "name": "y",
+          "projection": "AmitWallAMultiletter.Heis3.y",
+          "type": "ℤ"
+        },
+        {
+          "binder": "explicit",
+          "name": "z",
+          "projection": "AmitWallAMultiletter.Heis3.z",
+          "type": "ℤ"
+        }
+      ],
+      "kind": "structure",
+      "name": "AmitWallAMultiletter.Heis3",
+      "type": "Type"
+    },
+    {
+      "kind": "theorem",
+      "name": "AmitWallAMultiletter.Heis3.ext",
+      "type": "∀ {x y : AmitWallAMultiletter.Heis3}, x.x = y.x → x.y = y.y → x.z = y.z → x = y"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.IsTripleCommProd",
+      "type": "{k : ℕ} → FreeGroup (Fin k) → Prop",
+      "value": "fun {k : ℕ} (T : FreeGroup (Fin k)) =>\n  ∃ (fs : List (Fin k × Fin k × Fin k × ℤ)),\n    T =\n      (List.map\n          (fun (p : Fin k × Fin k × Fin k × ℤ) =>\n            AmitWallAMultiletter.comm3 (FreeGroup.of p.1) (FreeGroup.of p.2.1) (FreeGroup.of p.2.2.1) ^ p.2.2.2)\n          fs).prod"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.ModP",
+      "type": "ℕ → (M : Type u) → [AddCommGroup M] → Type u",
+      "value": "fun (p : ℕ) (M : Type u) [AddCommGroup M] => M ⧸ AmitWallAMultiletter.pMulSub p M"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "phi",
+              "type": "FreeGroup (Fin k) ≃* FreeGroup (Fin k)"
+            },
+            {
+              "binder": "explicit",
+              "name": "q",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "nu",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "hk",
+              "type": "1 + 2 * q + nu = k"
+            },
+            {
+              "binder": "explicit",
+              "name": "naming",
+              "type": "Fin (1 + 2 * q + nu) ≃ Fin k"
+            },
+            {
+              "binder": "explicit",
+              "name": "n",
+              "type": "ℤ"
+            },
+            {
+              "binder": "explicit",
+              "name": "b",
+              "type": "Fin q → ℤ"
+            },
+            {
+              "binder": "explicit",
+              "name": "c",
+              "type": "Fin nu → ℤ"
+            },
+            {
+              "binder": "explicit",
+              "name": "e",
+              "type": "Fin q → ℤ"
+            },
+            {
+              "binder": "explicit",
+              "name": "he",
+              "type": "∀ (i : Fin q), e i ≠ 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "tail",
+              "type": "FreeGroup (Fin k)"
+            },
+            {
+              "binder": "explicit",
+              "name": "hTail",
+              "type": "AmitWallAMultiletter.IsTripleCommProd tail"
+            },
+            {
+              "binder": "explicit",
+              "name": "hCong",
+              "type": "let gx := FreeGroup.of (naming ⟨0, ⋯⟩);\nlet gu := fun (i : Fin q) => FreeGroup.of (naming ⟨1 + 2 * ↑i, ⋯⟩);\nlet gv := fun (i : Fin q) => FreeGroup.of (naming ⟨2 + 2 * ↑i, ⋯⟩);\nlet gz := fun (j : Fin nu) => FreeGroup.of (naming ⟨1 + 2 * q + ↑j, ⋯⟩);\nlet nf := gx ^ n * (List.ofFn fun (i : Fin q) => AmitWallAMultiletter.comm gx (gu i) ^ b i).prod * (List.ofFn fun (j : Fin nu) => AmitWallAMultiletter.comm gx (gz j) ^ c j).prod * (List.ofFn fun (i : Fin q) => AmitWallAMultiletter.comm (gu i) (gv i) ^ e i).prod * tail;\nphi w * nf⁻¹ ∈ AmitWallAMultiletter.gamma4 (FreeGroup (Fin k))",
+              "type_typed": "let gx := FreeGroup.of ((naming : Fin (1 + 2 * q + nu) → Fin k) ⟨0, ⋯⟩);\nlet gu := fun (i : Fin q) => FreeGroup.of ((naming : Fin (1 + 2 * q + nu) → Fin k) ⟨1 + 2 * (↑i : ℕ), ⋯⟩);\nlet gv := fun (i : Fin q) => FreeGroup.of ((naming : Fin (1 + 2 * q + nu) → Fin k) ⟨2 + 2 * (↑i : ℕ), ⋯⟩);\nlet gz := fun (j : Fin nu) => FreeGroup.of ((naming : Fin (1 + 2 * q + nu) → Fin k) ⟨1 + 2 * q + (↑j : ℕ), ⋯⟩);\nlet nf := gx ^ n * (List.ofFn fun (i : Fin q) => AmitWallAMultiletter.comm gx (gu i) ^ b i).prod * (List.ofFn fun (j : Fin nu) => AmitWallAMultiletter.comm gx (gz j) ^ c j).prod * (List.ofFn fun (i : Fin q) => AmitWallAMultiletter.comm (gu i) (gv i) ^ e i).prod * tail;\n(phi : FreeGroup (Fin k) → FreeGroup (Fin k)) w * nf⁻¹ ∈ AmitWallAMultiletter.gamma4 (FreeGroup (Fin k))"
+            }
+          ],
+          "name": "AmitWallAMultiletter.Normalization.mk",
+          "type": "{k : ℕ} →\n  {w : FreeGroup (Fin k)} →\n    (phi : FreeGroup (Fin k) ≃* FreeGroup (Fin k)) →\n      (q nu : ℕ) →\n        (hk : 1 + 2 * q + nu = k) →\n          (naming : Fin (1 + 2 * q + nu) ≃ Fin k) →\n            (n : ℤ) →\n              (b : Fin q → ℤ) →\n                (c : Fin nu → ℤ) →\n                  (e : Fin q → ℤ) →\n                    (∀ (i : Fin q), e i ≠ 0) →\n                      (tail : FreeGroup (Fin k)) →\n                        AmitWallAMultiletter.IsTripleCommProd tail →\n                          (let gx := FreeGroup.of (naming ⟨0, ⋯⟩);\n                            let gu := fun (i : Fin q) => FreeGroup.of (naming ⟨1 + 2 * ↑i, ⋯⟩);\n                            let gv := fun (i : Fin q) => FreeGroup.of (naming ⟨2 + 2 * ↑i, ⋯⟩);\n                            let gz := fun (j : Fin nu) => FreeGroup.of (naming ⟨1 + 2 * q + ↑j, ⋯⟩);\n                            let nf :=\n                              gx ^ n * (List.ofFn fun (i : Fin q) => AmitWallAMultiletter.comm gx (gu i) ^ b i).prod *\n                                    (List.ofFn fun (j : Fin nu) => AmitWallAMultiletter.comm gx (gz j) ^ c j).prod *\n                                  (List.ofFn fun (i : Fin q) => AmitWallAMultiletter.comm (gu i) (gv i) ^ e i).prod *\n                                tail;\n                            phi w * nf⁻¹ ∈ AmitWallAMultiletter.gamma4 (FreeGroup (Fin k))) →\n                            AmitWallAMultiletter.Normalization w"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "phi",
+          "projection": "AmitWallAMultiletter.Normalization.phi",
+          "type": "FreeGroup (Fin k) ≃* FreeGroup (Fin k)"
+        },
+        {
+          "binder": "explicit",
+          "name": "q",
+          "projection": "AmitWallAMultiletter.Normalization.q",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "nu",
+          "projection": "AmitWallAMultiletter.Normalization.nu",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "hk",
+          "projection": "AmitWallAMultiletter.Normalization.hk",
+          "type": "1 + 2 * q + nu = k"
+        },
+        {
+          "binder": "explicit",
+          "name": "naming",
+          "projection": "AmitWallAMultiletter.Normalization.naming",
+          "type": "Fin (1 + 2 * q + nu) ≃ Fin k"
+        },
+        {
+          "binder": "explicit",
+          "name": "n",
+          "projection": "AmitWallAMultiletter.Normalization.n",
+          "type": "ℤ"
+        },
+        {
+          "binder": "explicit",
+          "name": "b",
+          "projection": "AmitWallAMultiletter.Normalization.b",
+          "type": "Fin q → ℤ"
+        },
+        {
+          "binder": "explicit",
+          "name": "c",
+          "projection": "AmitWallAMultiletter.Normalization.c",
+          "type": "Fin nu → ℤ"
+        },
+        {
+          "binder": "explicit",
+          "name": "e",
+          "projection": "AmitWallAMultiletter.Normalization.e",
+          "type": "Fin q → ℤ"
+        },
+        {
+          "binder": "explicit",
+          "name": "he",
+          "projection": "AmitWallAMultiletter.Normalization.he",
+          "type": "∀ (i : Fin q), e i ≠ 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "tail",
+          "projection": "AmitWallAMultiletter.Normalization.tail",
+          "type": "FreeGroup (Fin k)"
+        },
+        {
+          "binder": "explicit",
+          "name": "hTail",
+          "projection": "AmitWallAMultiletter.Normalization.hTail",
+          "type": "AmitWallAMultiletter.IsTripleCommProd tail"
+        },
+        {
+          "binder": "explicit",
+          "name": "hCong",
+          "projection": "AmitWallAMultiletter.Normalization.hCong",
+          "type": "let gx := FreeGroup.of (naming ⟨0, ⋯⟩);\nlet gu := fun (i : Fin q) => FreeGroup.of (naming ⟨1 + 2 * ↑i, ⋯⟩);\nlet gv := fun (i : Fin q) => FreeGroup.of (naming ⟨2 + 2 * ↑i, ⋯⟩);\nlet gz := fun (j : Fin nu) => FreeGroup.of (naming ⟨1 + 2 * q + ↑j, ⋯⟩);\nlet nf := gx ^ n * (List.ofFn fun (i : Fin q) => AmitWallAMultiletter.comm gx (gu i) ^ b i).prod * (List.ofFn fun (j : Fin nu) => AmitWallAMultiletter.comm gx (gz j) ^ c j).prod * (List.ofFn fun (i : Fin q) => AmitWallAMultiletter.comm (gu i) (gv i) ^ e i).prod * tail;\nphi w * nf⁻¹ ∈ AmitWallAMultiletter.gamma4 (FreeGroup (Fin k))",
+          "type_typed": "let gx := FreeGroup.of ((naming : Fin (1 + 2 * q + nu) → Fin k) ⟨0, ⋯⟩);\nlet gu := fun (i : Fin q) => FreeGroup.of ((naming : Fin (1 + 2 * q + nu) → Fin k) ⟨1 + 2 * (↑i : ℕ), ⋯⟩);\nlet gv := fun (i : Fin q) => FreeGroup.of ((naming : Fin (1 + 2 * q + nu) → Fin k) ⟨2 + 2 * (↑i : ℕ), ⋯⟩);\nlet gz := fun (j : Fin nu) => FreeGroup.of ((naming : Fin (1 + 2 * q + nu) → Fin k) ⟨1 + 2 * q + (↑j : ℕ), ⋯⟩);\nlet nf := gx ^ n * (List.ofFn fun (i : Fin q) => AmitWallAMultiletter.comm gx (gu i) ^ b i).prod * (List.ofFn fun (j : Fin nu) => AmitWallAMultiletter.comm gx (gz j) ^ c j).prod * (List.ofFn fun (i : Fin q) => AmitWallAMultiletter.comm (gu i) (gv i) ^ e i).prod * tail;\n(phi : FreeGroup (Fin k) → FreeGroup (Fin k)) w * nf⁻¹ ∈ AmitWallAMultiletter.gamma4 (FreeGroup (Fin k))"
+        }
+      ],
+      "kind": "structure",
+      "name": "AmitWallAMultiletter.Normalization",
+      "type": "{k : ℕ} → FreeGroup (Fin k) → Type"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.P_prob",
+      "type": "ℕ → ℕ → ℕ → ℚ",
+      "value": "fun (p a m : ℕ) => if a = 0 then 1 else if a > m then 0 else ∏ j ∈ Finset.range a, (1 - (↑p ^ (m - j))⁻¹)",
+      "value_typed": "fun (p a m : ℕ) => if a = 0 then 1 else if a > m then 0 else ∏ j ∈ Finset.range a, (1 - ((↑p : ℚ) ^ (m - j))⁻¹)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.Q_prob",
+      "type": "ℕ → ℕ → ℕ → ℚ",
+      "value": "fun (p r t : ℕ) => (1 - (↑p ^ t)⁻¹) * AmitWallAMultiletter.P_prob p (r - 1) t",
+      "value_typed": "fun (p r t : ℕ) => (1 - ((↑p : ℚ) ^ t)⁻¹) * AmitWallAMultiletter.P_prob p (r - 1) t"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.V1",
+      "type": "ℕ → (G : Type u) → [Group G] → Type u",
+      "value": "fun (p : ℕ) (G : Type u) [Group G] => AmitWallAMultiletter.ModP p (AmitWallAMultiletter.VQuot G)"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.VQuot",
+      "type": "(G : Type u) → [Group G] → Type u",
+      "value": "fun (G : Type u) [Group G] => Additive (Abelianization G)"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.W1",
+      "type": "ℕ → (G : Type u) → [Group G] → Type u",
+      "value": "fun (p : ℕ) (G : Type u) [Group G] => AmitWallAMultiletter.ModP p (Additive (AmitWallAMultiletter.WQuot G))"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.WQuot",
+      "type": "(G : Type u) → [Group G] → Type u",
+      "value": "fun (G : Type u) [Group G] =>\n  ↥(AmitWallAMultiletter.gamma2 G) ⧸ (AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G)"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.altBlockMat",
+      "type": "(m q : ℕ) → (Fin q → ℤ) → Matrix (Fin m) (Fin m) ℤ",
+      "value": "fun (m q : ℕ) (e : Fin q → ℤ) (r s : Fin m) =>\n  ∑ i : Fin q, if ↑r = 2 * ↑i ∧ ↑s = 2 * ↑i + 1 then e i else if ↑r = 2 * ↑i + 1 ∧ ↑s = 2 * ↑i then -e i else 0",
+      "value_typed": "fun (m q : ℕ) (e : Fin q → ℤ) (r s : Fin m) =>\n  ∑ i : Fin q,\n    if (↑r : ℕ) = 2 * (↑i : ℕ) ∧ (↑s : ℕ) = 2 * (↑i : ℕ) + 1 then e i\n    else if (↑r : ℕ) = 2 * (↑i : ℕ) + 1 ∧ (↑s : ℕ) = 2 * (↑i : ℕ) then -e i else 0"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.comm",
+      "type": "{G : Type u_1} → [Group G] → G → G → G",
+      "value": "fun {G : Type u_1} [Group G] (a b : G) => a⁻¹ * b⁻¹ * a * b"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.comm3",
+      "type": "{G : Type u_1} → [Group G] → G → G → G → G",
+      "value": "fun {G : Type u_1} [Group G] (a b c : G) => AmitWallAMultiletter.comm (AmitWallAMultiletter.comm a b) c"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.commElemSub",
+      "type": "{G : Type u_1} → [inst : Group G] → Subgroup G → G → Subgroup G",
+      "value": "fun {G : Type u_1} [Group G] (H : Subgroup G) (g : G) =>\n  Subgroup.closure {x : G | ∃ h ∈ H, AmitWallAMultiletter.comm h g = x}"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.commMat",
+      "type": "{k : ℕ} → FreeGroup (Fin k) → Matrix (Fin k) (Fin k) ℤ",
+      "value": "fun {k : ℕ} (h : FreeGroup (Fin k)) (r s : Fin k) =>\n  if r = s then 0\n  else\n    ((FreeGroup.lift fun (i : Fin k) =>\n          if i = r then { x := 1, y := 0, z := 0 } else if i = s then { x := 0, y := 1, z := 0 } else 1)\n        h).z",
+      "value_typed": "fun {k : ℕ} (h : FreeGroup (Fin k)) (r s : Fin k) =>\n  if r = s then 0\n  else\n    (((FreeGroup.lift : (Fin k → AmitWallAMultiletter.Heis3) → FreeGroup (Fin k) →* AmitWallAMultiletter.Heis3)\n            fun (i : Fin k) =>\n            if i = r then { x := 1, y := 0, z := 0 } else if i = s then { x := 0, y := 1, z := 0 } else 1 :\n          FreeGroup (Fin k) → AmitWallAMultiletter.Heis3)\n        h).z"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.commSub",
+      "type": "{G : Type u_1} → [inst : Group G] → Subgroup G → Subgroup G → Subgroup G",
+      "value": "fun {G : Type u_1} [Group G] (H K : Subgroup G) =>\n  Subgroup.closure {x : G | ∃ h ∈ H, ∃ k ∈ K, AmitWallAMultiletter.comm h k = x}"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmitWallAMultiletter.commonKer.eq_1",
+          "statement": "∀ {R : Type u_1} {V₁ : Type u_2} {W₁ : Type u_3} {D₁ : Type u_4} [inst : CommSemiring R] [inst_1 : AddCommMonoid V₁] [inst_2 : Module R V₁] [inst_3 : AddCommGroup W₁] [inst_4 : Module R W₁] [inst_5 : AddCommGroup D₁] [inst_6 : Module R D₁] (Γ : V₁ →ₗ[R] W₁ →ₗ[R] D₁), AmitWallAMultiletter.commonKer Γ = ⨅ (v : V₁), ((Γ : V₁ → W₁ →ₗ[R] D₁) v).ker"
+        }
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.commonKer",
+      "type": "{R : Type u_1} →\n  {V₁ : Type u_2} →\n    {W₁ : Type u_3} →\n      {D₁ : Type u_4} →\n        [inst : CommSemiring R] →\n          [inst_1 : AddCommMonoid V₁] →\n            [inst_2 : Module R V₁] →\n              [inst_3 : AddCommGroup W₁] →\n                [inst_4 : Module R W₁] →\n                  [inst_5 : AddCommGroup D₁] → [inst_6 : Module R D₁] → (V₁ →ₗ[R] W₁ →ₗ[R] D₁) → Submodule R W₁",
+      "value": "fun {R : Type u_1} {V₁ : Type u_2} {W₁ : Type u_3} {D₁ : Type u_4} [CommSemiring R] [AddCommMonoid V₁] [Module R V₁]\n    [AddCommGroup W₁] [Module R W₁] [AddCommGroup D₁] [Module R D₁] (Γ : V₁ →ₗ[R] W₁ →ₗ[R] D₁) =>\n  ⨅ (v : V₁), (Γ v).ker",
+      "value_typed": "fun {R : Type u_1} {V₁ : Type u_2} {W₁ : Type u_3} {D₁ : Type u_4} [CommSemiring R] [AddCommMonoid V₁] [Module R V₁]\n    [AddCommGroup W₁] [Module R W₁] [AddCommGroup D₁] [Module R D₁] (Γ : V₁ →ₗ[R] W₁ →ₗ[R] D₁) =>\n  ⨅ (v : V₁), ((Γ : V₁ → W₁ →ₗ[R] D₁) v).ker"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.dRank",
+      "type": "ℕ → (G : Type u) → [inst : Group G] → AmitWallAMultiletter.gamma4 G = ⊥ → ℕ",
+      "value": "fun (p : ℕ) (G : Type u) [Group G] (hclass : AmitWallAMultiletter.gamma4 G = ⊥) =>\n  Module.finrank (ZMod p) (AmitWallAMultiletter.D1 p G hclass)"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.evalQuad",
+      "type": "{p n : ℕ} → Matrix (Fin n) (Fin n) (ZMod p) → (Fin n → ZMod p) → ZMod p",
+      "value": "fun {p n : ℕ} (A : Matrix (Fin n) (Fin n) (ZMod p)) (v : Fin n → ZMod p) => ∑ i : Fin n, ∑ j : Fin n, A i j * v i * v j"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.evalWord",
+      "type": "{k : ℕ} → {G : Type u_1} → [Group G] → FreeGroup (Fin k) → (Fin k → G) → G",
+      "value": "fun {k : ℕ} {G : Type u_1} [Group G] (w : FreeGroup (Fin k)) (a : Fin k → G) => (FreeGroup.lift a) w",
+      "value_typed": "fun {k : ℕ} {G : Type u_1} [Group G] (w : FreeGroup (Fin k)) (a : Fin k → G) =>\n  ((FreeGroup.lift : (Fin k → G) → FreeGroup (Fin k) →* G) a : FreeGroup (Fin k) → G) w"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmitWallAMultiletter.gamma1Map.eq_1",
+          "statement": "∀ (p : ℕ) (G : Type u) [inst : Group G] (hclass : AmitWallAMultiletter.gamma4 G = ⊥),\n  AmitWallAMultiletter.gamma1Map p G hclass =\n    AddMonoidHom.toZModLinearMap p\n      (QuotientAddGroup.lift (AmitWallAMultiletter.pMulSub p (AmitWallAMultiletter.VQuot G))\n        {\n          toFun := fun (v : AmitWallAMultiletter.VQuot G) =>\n            (Multiplicative.toAdd : Multiplicative (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass) → AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass)\n              (((Abelianization.lift : (G →* Multiplicative (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass)) → Abelianization G →* Multiplicative (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass))\n                    {\n                      toFun := fun (g : G) =>\n                        (Multiplicative.ofAdd : (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass) → Multiplicative (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass))\n                          ((fun (g : G) =>\n                              let fA := { toFun := fun (a : ↥(AmitWallAMultiletter.gamma2 G)) => ⟨AmitWallAMultiletter.comm (↑a : G) g, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ };\n                              let fW := QuotientGroup.lift ((AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G)) fA ⋯;\n                              let fWAdd := { toFun := fun (w : Additive (AmitWallAMultiletter.WQuot G)) => (Additive.ofMul : AmitWallAMultiletter.DQuot G hclass → Additive (AmitWallAMultiletter.DQuot G hclass)) ((fW : ↥(AmitWallAMultiletter.gamma2 G) ⧸ (AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G) → AmitWallAMultiletter.DQuot G hclass) ((Additive.toMul : Additive (↥(AmitWallAMultiletter.gamma2 G) ⧸ (AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G)) → ↥(AmitWallAMultiletter.gamma2 G) ⧸ (AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G)) w)), map_zero' := ⋯, map_add' := ⋯ };\n                              have fW1 := QuotientAddGroup.lift (AmitWallAMultiletter.pMulSub p (Additive (AmitWallAMultiletter.WQuot G))) ((QuotientAddGroup.mk' (AmitWallAMultiletter.pMulSub p (Additive (AmitWallAMultiletter.DQuot G hclass)))).comp fWAdd) ⋯;\n                              AddMonoidHom.toZModLinearMap p fW1)\n                            g),\n                      map_one' := ⋯, map_mul' := ⋯ } :\n                  Abelianization G → Multiplicative (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass))\n                ((Additive.toMul : Additive (Abelianization G) → Abelianization G) v)),\n          map_zero' := ⋯, map_add' := ⋯ }\n        ⋯)"
+        }
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.gamma1Map",
+      "type": "(p : ℕ) →\n  (G : Type u) →\n    [inst : Group G] →\n      (hclass : AmitWallAMultiletter.gamma4 G = ⊥) →\n        AmitWallAMultiletter.V1 p G →ₗ[ZMod p] AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass",
+      "value": "fun (p : ℕ) (G : Type u) [Group G] (hclass : AmitWallAMultiletter.gamma4 G = ⊥) =>\n  have commEq := ⋯;\n  have memG3 := ⋯;\n  have g3Central := ⋯;\n  have commOneL := ⋯;\n  have commOneR := ⋯;\n  have commMulL := ⋯;\n  have commMulR := ⋯;\n  let mkD := QuotientAddGroup.mk' (AmitWallAMultiletter.pMulSub p (Additive (AmitWallAMultiletter.DQuot G hclass)));\n  let commToD1 := fun (g : G) =>\n    let fA :=\n      { toFun := fun (a : ↥(AmitWallAMultiletter.gamma2 G)) => ⟨AmitWallAMultiletter.comm (↑a) g, ⋯⟩, map_one' := ⋯,\n        map_mul' := ⋯ };\n    let fW := QuotientGroup.lift ((AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G)) fA ⋯;\n    let fWAdd :=\n      { toFun := fun (w : Additive (AmitWallAMultiletter.WQuot G)) => Additive.ofMul (fW (Additive.toMul w)),\n        map_zero' := ⋯, map_add' := ⋯ };\n    have fW1 :=\n      QuotientAddGroup.lift (AmitWallAMultiletter.pMulSub p (Additive (AmitWallAMultiletter.WQuot G))) (mkD.comp fWAdd)\n        ⋯;\n    AddMonoidHom.toZModLinearMap p fW1;\n  let fG := { toFun := fun (g : G) => Multiplicative.ofAdd (commToD1 g), map_one' := ⋯, map_mul' := ⋯ };\n  let fV :=\n    {\n      toFun := fun (v : AmitWallAMultiletter.VQuot G) =>\n        Multiplicative.toAdd ((Abelianization.lift fG) (Additive.toMul v)),\n      map_zero' := ⋯, map_add' := ⋯ };\n  have hD1p := ⋯;\n  have fV1 := QuotientAddGroup.lift (AmitWallAMultiletter.pMulSub p (AmitWallAMultiletter.VQuot G)) fV ⋯;\n  AddMonoidHom.toZModLinearMap p fV1",
+      "value_typed": "fun (p : ℕ) (G : Type u) [Group G] (hclass : AmitWallAMultiletter.gamma4 G = ⊥) =>\n  have commEq := ⋯;\n  have memG3 := ⋯;\n  have g3Central := ⋯;\n  have commOneL := ⋯;\n  have commOneR := ⋯;\n  have commMulL := ⋯;\n  have commMulR := ⋯;\n  let mkD := QuotientAddGroup.mk' (AmitWallAMultiletter.pMulSub p (Additive (AmitWallAMultiletter.DQuot G hclass)));\n  let commToD1 := fun (g : G) =>\n    let fA :=\n      { toFun := fun (a : ↥(AmitWallAMultiletter.gamma2 G)) => ⟨AmitWallAMultiletter.comm (↑a : G) g, ⋯⟩, map_one' := ⋯,\n        map_mul' := ⋯ };\n    let fW := QuotientGroup.lift ((AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G)) fA ⋯;\n    let fWAdd :=\n      {\n        toFun := fun (w : Additive (AmitWallAMultiletter.WQuot G)) =>\n          (Additive.ofMul : AmitWallAMultiletter.DQuot G hclass → Additive (AmitWallAMultiletter.DQuot G hclass))\n            ((fW :\n                ↥(AmitWallAMultiletter.gamma2 G) ⧸\n                    (AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G) →\n                  AmitWallAMultiletter.DQuot G hclass)\n              ((Additive.toMul :\n                  Additive\n                      (↥(AmitWallAMultiletter.gamma2 G) ⧸\n                        (AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G)) →\n                    ↥(AmitWallAMultiletter.gamma2 G) ⧸\n                      (AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G))\n                w)),\n        map_zero' := ⋯, map_add' := ⋯ };\n    have fW1 :=\n      QuotientAddGroup.lift (AmitWallAMultiletter.pMulSub p (Additive (AmitWallAMultiletter.WQuot G))) (mkD.comp fWAdd)\n        ⋯;\n    AddMonoidHom.toZModLinearMap p fW1;\n  let fG :=\n    {\n      toFun := fun (g : G) =>\n        (Multiplicative.ofAdd :\n            (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass) →\n              Multiplicative (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass))\n          (commToD1 g),\n      map_one' := ⋯, map_mul' := ⋯ };\n  let fV :=\n    {\n      toFun := fun (v : AmitWallAMultiletter.VQuot G) =>\n        (Multiplicative.toAdd :\n            Multiplicative (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass) →\n              AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass)\n          (((Abelianization.lift :\n                  (G →* Multiplicative (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass)) →\n                    Abelianization G →*\n                      Multiplicative (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass))\n                fG :\n              Abelianization G →\n                Multiplicative (AmitWallAMultiletter.W1 p G →ₗ[ZMod p] AmitWallAMultiletter.D1 p G hclass))\n            ((Additive.toMul : Additive (Abelianization G) → Abelianization G) v)),\n      map_zero' := ⋯, map_add' := ⋯ };\n  have hD1p := ⋯;\n  have fV1 := QuotientAddGroup.lift (AmitWallAMultiletter.pMulSub p (AmitWallAMultiletter.VQuot G)) fV ⋯;\n  AddMonoidHom.toZModLinearMap p fV1"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.gamma2",
+      "type": "(G : Type u_1) → [inst : Group G] → Subgroup G",
+      "value": "fun (G : Type u_1) [Group G] => AmitWallAMultiletter.commSub ⊤ ⊤"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.gamma3",
+      "type": "(G : Type u_1) → [inst : Group G] → Subgroup G",
+      "value": "fun (G : Type u_1) [Group G] => AmitWallAMultiletter.commSub (AmitWallAMultiletter.gamma2 G) ⊤"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.gamma4",
+      "type": "(G : Type u_1) → [inst : Group G] → Subgroup G",
+      "value": "fun (G : Type u_1) [Group G] => AmitWallAMultiletter.commSub (AmitWallAMultiletter.gamma3 G) ⊤"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.hCodim",
+      "type": "(p : ℕ) →\n  {V₁ : Type u_1} →\n    {W₁ : Type u_2} →\n      {D₁ : Type u_3} →\n        [inst : AddCommGroup V₁] →\n          [inst_1 : Module (ZMod p) V₁] →\n            [inst_2 : AddCommGroup W₁] →\n              [inst_3 : Module (ZMod p) W₁] →\n                [inst_4 : AddCommGroup D₁] → [inst_5 : Module (ZMod p) D₁] → (V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) → ℕ",
+      "value": "fun (p : ℕ) {V₁ : Type u_1} {W₁ : Type u_2} {D₁ : Type u_3} [AddCommGroup V₁] [Module (ZMod p) V₁] [AddCommGroup W₁]\n    [Module (ZMod p) W₁] [AddCommGroup D₁] [Module (ZMod p) D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) =>\n  Module.finrank (ZMod p) (V₁ ⧸ Γ.ker)"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.idFibreCard",
+      "type": "{k : ℕ} → {G : Type u_1} → [Group G] → FreeGroup (Fin k) → ℕ",
+      "value": "fun {k : ℕ} {G : Type u_1} [Group G] (w : FreeGroup (Fin k)) =>\n  Nat.card { a : Fin k → G // AmitWallAMultiletter.evalWord w a = 1 }"
+    },
+    {
+      "kind": "instance",
+      "name": "AmitWallAMultiletter.instAddCommGroupModP",
+      "type": "(p : ℕ) → (M : Type u) → [inst : AddCommGroup M] → AddCommGroup (AmitWallAMultiletter.ModP p M)",
+      "value": "fun (p : ℕ) (M : Type u) [AddCommGroup M] => QuotientAddGroup.Quotient.addCommGroup (AmitWallAMultiletter.pMulSub p M)"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmitWallAMultiletter.instCommGroupDQuot.eq_1",
+          "statement": "∀ (G : Type u) [inst : Group G] (hclass : AmitWallAMultiletter.gamma4 G = ⊥), AmitWallAMultiletter.instCommGroupDQuot G hclass = { toGroup := inferInstance, mul_comm := ⋯ }"
+        }
+      ],
+      "kind": "instance",
+      "name": "AmitWallAMultiletter.instCommGroupDQuot",
+      "type": "(G : Type u) →\n  [inst : Group G] → (hclass : AmitWallAMultiletter.gamma4 G = ⊥) → CommGroup (AmitWallAMultiletter.DQuot G hclass)",
+      "value": "fun (G : Type u) [Group G] (hclass : AmitWallAMultiletter.gamma4 G = ⊥) =>\n  let __src := inferInstance;\n  { toGroup := __src, mul_comm := ⋯ }"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmitWallAMultiletter.instCommGroupWQuot.eq_1",
+          "statement": "∀ (G : Type u) [inst : Group G], AmitWallAMultiletter.instCommGroupWQuot G = { toGroup := QuotientGroup.Quotient.group ((AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G)), mul_comm := ⋯ }"
+        }
+      ],
+      "kind": "instance",
+      "name": "AmitWallAMultiletter.instCommGroupWQuot",
+      "type": "(G : Type u) → [inst : Group G] → CommGroup (AmitWallAMultiletter.WQuot G)",
+      "value": "fun (G : Type u) [Group G] =>\n  let __src :=\n    QuotientGroup.Quotient.group ((AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G));\n  { toGroup := __src, mul_comm := ⋯ }"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmitWallAMultiletter.instGroupHeis3.eq_1",
+          "statement": "AmitWallAMultiletter.instGroupHeis3 = { one := { x := 0, y := 0, z := 0 }, mul := fun (a b : AmitWallAMultiletter.Heis3) => { x := a.x + b.x, y := a.y + b.y, z := a.z + b.z + a.x * b.y }, mul_assoc := AmitWallAMultiletter.instGroupHeis3._proof_19, one_mul := AmitWallAMultiletter.instGroupHeis3._proof_20, mul_one := AmitWallAMultiletter.instGroupHeis3._proof_21, npow_zero := AmitWallAMultiletter.instGroupHeis3._proof_10, npow_succ := AmitWallAMultiletter.instGroupHeis3._proof_11, inv := fun (a : AmitWallAMultiletter.Heis3) => { x := -a.x, y := -a.y, z := -a.z + a.x * a.y }, div_eq_mul_inv := AmitWallAMultiletter.instGroupHeis3._proof_12, zpow_zero' := AmitWallAMultiletter.instGroupHeis3._proof_13, zpow_succ' := AmitWallAMultiletter.instGroupHeis3._proof_14, zpow_neg' := AmitWallAMultiletter.instGroupHeis3._proof_15, inv_mul_cancel := AmitWallAMultiletter.instGroupHeis3._proof_22 }"
+        }
+      ],
+      "kind": "instance",
+      "name": "AmitWallAMultiletter.instGroupHeis3",
+      "type": "Group AmitWallAMultiletter.Heis3",
+      "value": "{ one := { x := 0, y := 0, z := 0 },\n  mul := fun (a b : AmitWallAMultiletter.Heis3) => { x := a.x + b.x, y := a.y + b.y, z := a.z + b.z + a.x * b.y },\n  mul_assoc := AmitWallAMultiletter.instGroupHeis3._proof_19, one_mul := AmitWallAMultiletter.instGroupHeis3._proof_20,\n  mul_one := AmitWallAMultiletter.instGroupHeis3._proof_21, npow_zero := AmitWallAMultiletter.instGroupHeis3._proof_10,\n  npow_succ := AmitWallAMultiletter.instGroupHeis3._proof_11,\n  inv := fun (a : AmitWallAMultiletter.Heis3) => { x := -a.x, y := -a.y, z := -a.z + a.x * a.y },\n  div_eq_mul_inv := AmitWallAMultiletter.instGroupHeis3._proof_12,\n  zpow_zero' := AmitWallAMultiletter.instGroupHeis3._proof_13,\n  zpow_succ' := AmitWallAMultiletter.instGroupHeis3._proof_14,\n  zpow_neg' := AmitWallAMultiletter.instGroupHeis3._proof_15,\n  inv_mul_cancel := AmitWallAMultiletter.instGroupHeis3._proof_22 }"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmitWallAMultiletter.instModuleModP.eq_1",
+          "statement": "∀ (p : ℕ) (M : Type u) [inst : AddCommGroup M], AmitWallAMultiletter.instModuleModP p M = QuotientAddGroup.zmodModule ⋯"
+        }
+      ],
+      "kind": "instance",
+      "name": "AmitWallAMultiletter.instModuleModP",
+      "type": "(p : ℕ) → (M : Type u) → [inst : AddCommGroup M] → Module (ZMod p) (AmitWallAMultiletter.ModP p M)",
+      "value": "fun (p : ℕ) (M : Type u) [AddCommGroup M] => QuotientAddGroup.zmodModule ⋯"
+    },
+    {
+      "kind": "theorem",
+      "name": "AmitWallAMultiletter.instNormalG3InG2",
+      "type": "∀ (G : Type u) [inst : Group G], ((AmitWallAMultiletter.gamma3 G).subgroupOf (AmitWallAMultiletter.gamma2 G)).Normal"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmitWallAMultiletter.maxRank.eq_1",
+          "statement": "∀ (p : ℕ) {V₁ : Type u_1} {W₁ : Type u_2} {D₁ : Type u_3} [inst : AddCommGroup V₁] [inst_1 : Module (ZMod p) V₁] [inst_2 : AddCommGroup W₁] [inst_3 : Module (ZMod p) W₁] [inst_4 : AddCommGroup D₁] [inst_5 : Module (ZMod p) D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁), AmitWallAMultiletter.maxRank p Γ = sSup {m : ℕ | ∃ (v : V₁), Module.finrank (ZMod p) ↥((Γ : V₁ → W₁ →ₗ[ZMod p] D₁) v).range = m}"
+        }
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.maxRank",
+      "type": "(p : ℕ) →\n  {V₁ : Type u_1} →\n    {W₁ : Type u_2} →\n      {D₁ : Type u_3} →\n        [inst : AddCommGroup V₁] →\n          [inst_1 : Module (ZMod p) V₁] →\n            [inst_2 : AddCommGroup W₁] →\n              [inst_3 : Module (ZMod p) W₁] →\n                [inst_4 : AddCommGroup D₁] → [inst_5 : Module (ZMod p) D₁] → (V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) → ℕ",
+      "value": "fun (p : ℕ) {V₁ : Type u_1} {W₁ : Type u_2} {D₁ : Type u_3} [AddCommGroup V₁] [Module (ZMod p) V₁] [AddCommGroup W₁]\n    [Module (ZMod p) W₁] [AddCommGroup D₁] [Module (ZMod p) D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) =>\n  sSup {m : ℕ | ∃ (v : V₁), Module.finrank (ZMod p) ↥(Γ v).range = m}",
+      "value_typed": "fun (p : ℕ) {V₁ : Type u_1} {W₁ : Type u_2} {D₁ : Type u_3} [AddCommGroup V₁] [Module (ZMod p) V₁] [AddCommGroup W₁]\n    [Module (ZMod p) W₁] [AddCommGroup D₁] [Module (ZMod p) D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) =>\n  sSup {m : ℕ | ∃ (v : V₁), Module.finrank (ZMod p) ↥((Γ : V₁ → W₁ →ₗ[ZMod p] D₁) v).range = m}"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmitWallAMultiletter.mulNatHom.eq_1",
+          "statement": "∀ (p : ℕ) (M : Type u) [inst : AddCommGroup M], AmitWallAMultiletter.mulNatHom p M = { toFun := fun (x : M) => p • x, map_zero' := ⋯, map_add' := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.mulNatHom",
+      "type": "ℕ → (M : Type u) → [inst : AddCommGroup M] → M →+ M",
+      "value": "fun (p : ℕ) (M : Type u) [AddCommGroup M] => { toFun := fun (x : M) => p • x, map_zero' := ⋯, map_add' := ⋯ }"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.pMulSub",
+      "type": "ℕ → (M : Type u) → [inst : AddCommGroup M] → AddSubgroup M",
+      "value": "fun (p : ℕ) (M : Type u) [AddCommGroup M] => (AmitWallAMultiletter.mulNatHom p M).range"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.pTorsSub",
+      "type": "ℕ → (M : Type u) → [inst : AddCommGroup M] → AddSubgroup M",
+      "value": "fun (p : ℕ) (M : Type u) [AddCommGroup M] => (AmitWallAMultiletter.mulNatHom p M).ker"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.rho",
+      "type": "(p : ℕ) →\n  {V₁ : Type u_1} →\n    {W₁ : Type u_2} →\n      {D₁ : Type u_3} →\n        [inst : AddCommGroup V₁] →\n          [inst_1 : Module (ZMod p) V₁] →\n            [inst_2 : AddCommGroup W₁] →\n              [inst_3 : Module (ZMod p) W₁] →\n                [inst_4 : AddCommGroup D₁] → [inst_5 : Module (ZMod p) D₁] → (V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) → ℕ → ℚ",
+      "value": "fun (p : ℕ) {V₁ : Type u_1} {W₁ : Type u_2} {D₁ : Type u_3} [AddCommGroup V₁] [Module (ZMod p) V₁] [AddCommGroup W₁]\n    [Module (ZMod p) W₁] [AddCommGroup D₁] [Module (ZMod p) D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) (t : ℕ) =>\n  ↑(Nat.card { u : Fin t → V₁ // ⨆ (i : Fin t), (Γ (u i)).range = ⊤ }) / ↑(Nat.card (Fin t → V₁))",
+      "value_typed": "fun (p : ℕ) {V₁ : Type u_1} {W₁ : Type u_2} {D₁ : Type u_3} [AddCommGroup V₁] [Module (ZMod p) V₁] [AddCommGroup W₁]\n    [Module (ZMod p) W₁] [AddCommGroup D₁] [Module (ZMod p) D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) (t : ℕ) =>\n  (↑(Nat.card { u : Fin t → V₁ // ⨆ (i : Fin t), ((Γ : V₁ → W₁ →ₗ[ZMod p] D₁) (u i)).range = ⊤ }) : ℚ) /\n    (↑(Nat.card (Fin t → V₁)) : ℚ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.rhoG",
+      "type": "(G : Type u_1) → [Group G] → ℕ → ℚ",
+      "value": "fun (G : Type u_1) [Group G] (t : ℕ) =>\n  ↑(Nat.card\n        { u : Fin t → G //\n          ⨆ (i : Fin t), AmitWallAMultiletter.commElemSub (AmitWallAMultiletter.gamma2 G) (u i) =\n            AmitWallAMultiletter.gamma3 G }) /\n    ↑(Nat.card (Fin t → G))",
+      "value_typed": "fun (G : Type u_1) [Group G] (t : ℕ) =>\n  (↑(Nat.card\n          { u : Fin t → G //\n            ⨆ (i : Fin t), AmitWallAMultiletter.commElemSub (AmitWallAMultiletter.gamma2 G) (u i) =\n              AmitWallAMultiletter.gamma3 G }) :\n      ℚ) /\n    (↑(Nat.card (Fin t → G)) : ℚ)"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmitWallAMultiletter.s2Rank.eq_1",
+          "statement": "∀ (G : Type u) [inst : Group G], AmitWallAMultiletter.s2Rank G = Module.finrank (ZMod 2) ↥(AmitWallAMultiletter.pMulSub 2 (AmitWallAMultiletter.VQuot G) ⊓ AmitWallAMultiletter.pTorsSub 2 (AmitWallAMultiletter.VQuot G))"
+        }
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.s2Rank",
+      "type": "(G : Type u) → [Group G] → ℕ",
+      "value": "fun (G : Type u) [Group G] =>\n  let S :=\n    AmitWallAMultiletter.pMulSub 2 (AmitWallAMultiletter.VQuot G) ⊓\n      AmitWallAMultiletter.pTorsSub 2 (AmitWallAMultiletter.VQuot G);\n  Module.finrank (ZMod 2) ↥S"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.tMin",
+      "type": "(p : ℕ) →\n  {V₁ : Type u_1} →\n    {W₁ : Type u_2} →\n      {D₁ : Type u_3} →\n        [inst : AddCommGroup V₁] →\n          [inst_1 : Module (ZMod p) V₁] →\n            [inst_2 : AddCommGroup W₁] →\n              [inst_3 : Module (ZMod p) W₁] →\n                [inst_4 : AddCommGroup D₁] → [inst_5 : Module (ZMod p) D₁] → (V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) → ℕ",
+      "value": "fun (p : ℕ) {V₁ : Type u_1} {W₁ : Type u_2} {D₁ : Type u_3} [AddCommGroup V₁] [Module (ZMod p) V₁] [AddCommGroup W₁]\n    [Module (ZMod p) W₁] [AddCommGroup D₁] [Module (ZMod p) D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) =>\n  sInf {t : ℕ | 1 ≤ t ∧ 0 < AmitWallAMultiletter.rho p Γ t}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.unitPairs",
+      "type": "ℕ → {k : ℕ} → {w : FreeGroup (Fin k)} → AmitWallAMultiletter.Normalization w → ℕ",
+      "value": "fun (p : ℕ) {k : ℕ} {w : FreeGroup (Fin k)} (N : AmitWallAMultiletter.Normalization w) =>\n  {i : Fin N.q | ¬↑p ∣ N.e i}.card",
+      "value_typed": "fun (p : ℕ) {k : ℕ} {w : FreeGroup (Fin k)} (N : AmitWallAMultiletter.Normalization w) =>\n  {i : Fin N.q | ¬(↑p : ℤ) ∣ N.e i}.card"
+    },
+    {
+      "kind": "def",
+      "name": "AmitWallAMultiletter.vRank",
+      "type": "ℕ → (G : Type u) → [Group G] → ℕ",
+      "value": "fun (p : ℕ) (G : Type u) [Group G] => Module.finrank (ZMod p) (AmitWallAMultiletter.V1 p G)"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmitWallAMultiletter.wEff.eq_1",
+          "statement": "∀ (p : ℕ) {V₁ : Type u_1} {W₁ : Type u_2} {D₁ : Type u_3} [inst : AddCommGroup V₁] [inst_1 : Module (ZMod p) V₁] [inst_2 : AddCommGroup W₁] [inst_3 : Module (ZMod p) W₁] [inst_4 : AddCommGroup D₁] [inst_5 : Module (ZMod p) D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁), AmitWallAMultiletter.wEff p Γ = Module.finrank (ZMod p) (W₁ ⧸ AmitWallAMultiletter.commonKer Γ)"
+        }
+      ],
+      "kind": "def",
+      "name": "AmitWallAMultiletter.wEff",
+      "type": "(p : ℕ) →\n  {V₁ : Type u_1} →\n    {W₁ : Type u_2} →\n      {D₁ : Type u_3} →\n        [inst : AddCommGroup V₁] →\n          [inst_1 : Module (ZMod p) V₁] →\n            [inst_2 : AddCommGroup W₁] →\n              [inst_3 : Module (ZMod p) W₁] →\n                [inst_4 : AddCommGroup D₁] → [inst_5 : Module (ZMod p) D₁] → (V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) → ℕ",
+      "value": "fun (p : ℕ) {V₁ : Type u_1} {W₁ : Type u_2} {D₁ : Type u_3} [AddCommGroup V₁] [Module (ZMod p) V₁] [AddCommGroup W₁]\n    [Module (ZMod p) W₁] [AddCommGroup D₁] [Module (ZMod p) D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁) =>\n  Module.finrank (ZMod p) (W₁ ⧸ AmitWallAMultiletter.commonKer Γ)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "AmitWallAMultiletter.HasSpanningImage",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.Normalization.mk",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at FreeGroup"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.Normalization.mk.inj",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at FreeGroup"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.Normalization.mk.injEq",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at FreeGroup"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.Normalization.rec",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at FreeGroup"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.P_prob",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.P_prob",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.Q_prob",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.Q_prob",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.comm",
+      "details": [
+        "Inv.inv"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.comm",
+      "details": [
+        "comm"
+      ],
+      "kind": "shadows_library_name"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.comm.eq_1",
+      "details": [
+        "Inv.inv"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.commonKer",
+      "details": [
+        "iInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.corollary_W0_3",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.corollary_W1_1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.gamma1Map",
+      "details": [
+        "Inv.inv"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.idFibreCard",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.lemma_N0_1_mod_gamma4",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at FreeGroup"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.lemma_W0_1",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.lemma_W3_0",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat",
+        "Inv.inv",
+        "Inv.inv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.lemma_W3_0",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.maxRank",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.rho",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.rho",
+      "details": [
+        "Nat.card",
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.rhoG",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.rhoG",
+      "details": [
+        "Nat.card",
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.tMin",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.theorem_W0_2",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.theorem_W2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.theorem_W2",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmitWallAMultiletter.theorem_W2",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Int"
+      ],
+      "kind": "modulo_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "AmitWallAMultiletter.corollary_W0_3",
+      "statement": "∀ (p : ℕ) [Fact (Nat.Prime p)] {G : Type u} [inst : Group G] [Finite G], IsPGroup p G → ∀ (hclass : AmitWallAMultiletter.gamma4 G = ⊥), 3 ≤ AmitWallAMultiletter.dRank p G hclass → 2 ≤ AmitWallAMultiletter.wEff p (AmitWallAMultiletter.gamma1Map p G hclass) ∧ 2 ≤ AmitWallAMultiletter.maxRank p (AmitWallAMultiletter.gamma1Map p G hclass) ∧ 3 ≤ AmitWallAMultiletter.vRank p G ∧ AmitWallAMultiletter.tMin p (AmitWallAMultiletter.gamma1Map p G hclass) ≤ AmitWallAMultiletter.dRank p G hclass - 1",
+      "statement_sha256": "81fcd2cc2f38881190dabb337f6c791a1c757dfd6aa5d6def7465b56c39a3beb"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "name": "AmitWallAMultiletter.corollary_W1_1",
+      "statement": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {V₁ : Type u} {W₁ : Type v} {D₁ : Type w} [inst_1 : AddCommGroup V₁] [inst_2 : Module (ZMod p) V₁] [Finite V₁] [inst_4 : AddCommGroup W₁] [inst_5 : Module (ZMod p) W₁] [Finite W₁] [inst_7 : AddCommGroup D₁] [inst_8 : Module (ZMod p) D₁] [Finite D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁), AmitWallAMultiletter.HasSpanningImage Γ → ∀ {t : ℕ}, 1 ≤ Module.finrank (ZMod p) D₁ → Module.finrank (ZMod p) D₁ ≤ t → (p = 2 → 1 / 4 < 147 / 512 ∧ 147 / 512 < AmitWallAMultiletter.P_prob 2 (Module.finrank (ZMod p) D₁) (Module.finrank (ZMod p) D₁) ∧ AmitWallAMultiletter.P_prob 2 (Module.finrank (ZMod p) D₁) (Module.finrank (ZMod p) D₁) ≤ AmitWallAMultiletter.rho p Γ t) ∧ (3 ≤ p → 1 / ↑p < 1 / 2 ∧ 1 / 2 ≤ 1 - 1 / (↑p - 1) ∧ 1 - 1 / (↑p - 1) < (↑p ^ 2 - ↑p - 1) / ↑p ^ 2 ∧ 5 / 9 ≤ (↑p ^ 2 - ↑p - 1) / ↑p ^ 2 ∧ (↑p ^ 2 - ↑p - 1) / ↑p ^ 2 < AmitWallAMultiletter.P_prob p (Module.finrank (ZMod p) D₁) (Module.finrank (ZMod p) D₁) ∧ AmitWallAMultiletter.P_prob p (Module.finrank (ZMod p) D₁) (Module.finrank (ZMod p) D₁) ≤ AmitWallAMultiletter.rho p Γ t)",
+      "statement_sha256": "88212ae4e17c2f0f06916fb68218c4107a021063fb60fdb3302116076f512e02",
+      "statement_typed": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {V₁ : Type u} {W₁ : Type v} {D₁ : Type w} [inst_1 : AddCommGroup V₁] [inst_2 : Module (ZMod p) V₁] [Finite V₁] [inst_4 : AddCommGroup W₁] [inst_5 : Module (ZMod p) W₁] [Finite W₁] [inst_7 : AddCommGroup D₁] [inst_8 : Module (ZMod p) D₁] [Finite D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁), AmitWallAMultiletter.HasSpanningImage Γ → ∀ {t : ℕ}, 1 ≤ Module.finrank (ZMod p) D₁ → Module.finrank (ZMod p) D₁ ≤ t → (p = 2 → 1 / 4 < 147 / 512 ∧ 147 / 512 < AmitWallAMultiletter.P_prob 2 (Module.finrank (ZMod p) D₁) (Module.finrank (ZMod p) D₁) ∧ AmitWallAMultiletter.P_prob 2 (Module.finrank (ZMod p) D₁) (Module.finrank (ZMod p) D₁) ≤ AmitWallAMultiletter.rho p Γ t) ∧ (3 ≤ p → 1 / (↑p : ℚ) < 1 / 2 ∧ 1 / 2 ≤ 1 - 1 / ((↑p : ℚ) - 1) ∧ 1 - 1 / ((↑p : ℚ) - 1) < ((↑p : ℚ) ^ 2 - (↑p : ℚ) - 1) / (↑p : ℚ) ^ 2 ∧ 5 / 9 ≤ ((↑p : ℚ) ^ 2 - (↑p : ℚ) - 1) / (↑p : ℚ) ^ 2 ∧ ((↑p : ℚ) ^ 2 - (↑p : ℚ) - 1) / (↑p : ℚ) ^ 2 < AmitWallAMultiletter.P_prob p (Module.finrank (ZMod p) D₁) (Module.finrank (ZMod p) D₁) ∧ AmitWallAMultiletter.P_prob p (Module.finrank (ZMod p) D₁) (Module.finrank (ZMod p) D₁) ≤ AmitWallAMultiletter.rho p Γ t)"
+    },
+    {
+      "name": "AmitWallAMultiletter.lemma_N0_1_aut",
+      "statement": "∀ {k : ℕ} {G : Type u} [inst : Group G] [Finite G] (φ : FreeGroup (Fin k) ≃* FreeGroup (Fin k)) (w : FreeGroup (Fin k)), AmitWallAMultiletter.idFibreCard (φ w) = AmitWallAMultiletter.idFibreCard w",
+      "statement_sha256": "90b3c9c6f24041d5301d40ebc3f5e465bbc77c39befc44fa38f06b5d76fb690a",
+      "statement_typed": "∀ {k : ℕ} {G : Type u} [inst : Group G] [Finite G] (φ : FreeGroup (Fin k) ≃* FreeGroup (Fin k)) (w : FreeGroup (Fin k)), AmitWallAMultiletter.idFibreCard ((φ : FreeGroup (Fin k) → FreeGroup (Fin k)) w) = AmitWallAMultiletter.idFibreCard w"
+    },
+    {
+      "name": "AmitWallAMultiletter.lemma_N0_1_mod_gamma4",
+      "statement": "∀ {k : ℕ} {G : Type u} [inst : Group G] [Finite G], AmitWallAMultiletter.gamma4 G = ⊥ → ∀ {w w' : FreeGroup (Fin k)}, w * w'⁻¹ ∈ AmitWallAMultiletter.gamma4 (FreeGroup (Fin k)) → AmitWallAMultiletter.idFibreCard w = AmitWallAMultiletter.idFibreCard w'",
+      "statement_sha256": "a2ad29092ff0caca7fe9aee9d4d05b5ec37b540ba88c9c508dade06160e008dc"
+    },
+    {
+      "name": "AmitWallAMultiletter.lemma_N0_2",
+      "statement": "∀ {k : ℕ}, 1 ≤ k → ∀ (w : FreeGroup (Fin k)), ∃ (N : AmitWallAMultiletter.Normalization w), 0 ≤ N.n ∧ (∀ (i : Fin N.q), 0 < N.e i) ∧ ∀ (i j : Fin N.q), ↑i ≤ ↑j → N.e i ∣ N.e j",
+      "statement_sha256": "1356f1aee1ad6fc55d42a179119ea71e4e1854aa452c8796dd90ea1c3da63e95",
+      "statement_typed": "∀ {k : ℕ}, 1 ≤ k → ∀ (w : FreeGroup (Fin k)), ∃ (N : AmitWallAMultiletter.Normalization w), 0 ≤ N.n ∧ (∀ (i : Fin N.q), 0 < N.e i) ∧ ∀ (i j : Fin N.q), (↑i : ℕ) ≤ (↑j : ℕ) → N.e i ∣ N.e j"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod p",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "AmitWallAMultiletter.lemma_N0_3_invariance",
+      "statement": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {m q : ℕ}, 2 * q ≤ m → ∀ w₁ ∈ AmitWallAMultiletter.gamma2 (FreeGroup (Fin (m + 1))), ∀ (P : Matrix (Fin m) (Fin m) ℤ), IsUnit P.det → ∀ (e : Fin q → ℤ), (P * Matrix.of fun (i j : Fin m) => AmitWallAMultiletter.commMat w₁ i.succ j.succ) * P.transpose = AmitWallAMultiletter.altBlockMat m q e → 2 * {i : Fin q | ¬↑p ∣ e i}.card = ((Matrix.of fun (i j : Fin m) => AmitWallAMultiletter.commMat w₁ i.succ j.succ).map Int.cast).rank",
+      "statement_sha256": "2239586983f1e8fc76e7567bc9038b62491402fc0f3bc698aaa27093b49ccce3",
+      "statement_typed": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {m q : ℕ}, 2 * q ≤ m → ∀ w₁ ∈ AmitWallAMultiletter.gamma2 (FreeGroup (Fin (m + 1))), ∀ (P : Matrix (Fin m) (Fin m) ℤ), IsUnit P.det → ∀ (e : Fin q → ℤ), (P * (Matrix.of : (Fin m → Fin m → ℤ) → Matrix (Fin m) (Fin m) ℤ) fun (i j : Fin m) => AmitWallAMultiletter.commMat w₁ i.succ j.succ) * P.transpose = AmitWallAMultiletter.altBlockMat m q e → 2 * {i : Fin q | ¬(↑p : ℤ) ∣ e i}.card = (((Matrix.of : (Fin m → Fin m → ℤ) → Matrix (Fin m) (Fin m) ℤ) fun (i j : Fin m) => AmitWallAMultiletter.commMat w₁ i.succ j.succ).map Int.cast).rank"
+    },
+    {
+      "name": "AmitWallAMultiletter.lemma_N0_4",
+      "statement": "∀ {G : Type u} [inst : Group G], AmitWallAMultiletter.gamma4 G = ⊥ → (∀ d ∈ AmitWallAMultiletter.gamma3 G, ∀ (g : G), d * g = g * d) ∧ (∀ a ∈ AmitWallAMultiletter.gamma2 G, ∀ b ∈ AmitWallAMultiletter.gamma2 G, a * b = b * a) ∧ (∀ (g₁ g₂ g₃ a₁ : G), a₁ ∈ AmitWallAMultiletter.gamma2 G → ∀ a₂ ∈ AmitWallAMultiletter.gamma2 G, ∀ a₃ ∈ AmitWallAMultiletter.gamma2 G, AmitWallAMultiletter.comm3 (g₁ * a₁) (g₂ * a₂) (g₃ * a₃) = AmitWallAMultiletter.comm3 g₁ g₂ g₃) ∧ (∀ (u v a : G), a ∈ AmitWallAMultiletter.gamma2 G → ∀ (e : ℤ), AmitWallAMultiletter.comm u (v * a) = AmitWallAMultiletter.comm u v * AmitWallAMultiletter.comm u a ∧ (∀ (g : G), AmitWallAMultiletter.comm u a * g = g * AmitWallAMultiletter.comm u a) ∧ AmitWallAMultiletter.comm u (v * a) ^ e = AmitWallAMultiletter.comm u v ^ e * AmitWallAMultiletter.comm u a ^ e) ∧ ∀ (g : G), (∀ a ∈ AmitWallAMultiletter.gamma2 G, ∀ b ∈ AmitWallAMultiletter.gamma2 G, AmitWallAMultiletter.comm (a * b) g = AmitWallAMultiletter.comm a g * AmitWallAMultiletter.comm b g) ∧ ∀ d ∈ AmitWallAMultiletter.gamma3 G, AmitWallAMultiletter.comm d g = 1",
+      "statement_sha256": "36b364fa42ee87b12c6ce5688818e1a08eb99e2357a360f18558ff09311a8e99"
+    },
+    {
+      "name": "AmitWallAMultiletter.lemma_W0_1",
+      "statement": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {V₁ : Type u} {W₁ : Type v} {D₁ : Type w} [inst_1 : AddCommGroup V₁] [inst_2 : Module (ZMod p) V₁] [Finite V₁] [inst_4 : AddCommGroup W₁] [inst_5 : Module (ZMod p) W₁] [Finite W₁] [inst_7 : AddCommGroup D₁] [inst_8 : Module (ZMod p) D₁] [Finite D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁), AmitWallAMultiletter.HasSpanningImage Γ → 1 ≤ Module.finrank (ZMod p) D₁ → (1 ≤ AmitWallAMultiletter.tMin p Γ ∧ 0 < AmitWallAMultiletter.rho p Γ (AmitWallAMultiletter.tMin p Γ) ∧ Module.finrank (ZMod p) D₁ ≤ AmitWallAMultiletter.tMin p Γ * AmitWallAMultiletter.maxRank p Γ ∧ AmitWallAMultiletter.tMin p Γ ≤ Module.finrank (ZMod p) D₁ - AmitWallAMultiletter.maxRank p Γ + 1) ∧ (2 ≤ Module.finrank (ZMod p) D₁ → 2 ≤ AmitWallAMultiletter.wEff p Γ → 2 ≤ AmitWallAMultiletter.maxRank p Γ ∧ AmitWallAMultiletter.tMin p Γ ≤ Module.finrank (ZMod p) D₁ - 1)",
+      "statement_sha256": "0c2bbe67c41c19c3d24a34e8120d39f5f379212647646af580412ec9c1c45ac6"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "name": "AmitWallAMultiletter.lemma_W3_0",
+      "statement": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {n : ℕ} (A : Matrix (Fin n) (Fin n) (ZMod p)), (∃ (v : Fin n → ZMod p), AmitWallAMultiletter.evalQuad A v ≠ 0) → (1 - (↑p)⁻¹) ^ 2 ≤ ↑(Nat.card { v : Fin n → ZMod p // AmitWallAMultiletter.evalQuad A v ≠ 0 }) / ↑(Nat.card (Fin n → ZMod p))",
+      "statement_sha256": "14ce2cd626f3fe8c4b79b115a940592c4ebd275d75385c4d17fe5ecff402a611",
+      "statement_typed": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {n : ℕ} (A : Matrix (Fin n) (Fin n) (ZMod p)), (∃ (v : Fin n → ZMod p), AmitWallAMultiletter.evalQuad A v ≠ 0) → (1 - (↑p : ℚ)⁻¹) ^ 2 ≤ (↑(Nat.card { v : Fin n → ZMod p // AmitWallAMultiletter.evalQuad A v ≠ 0 }) : ℚ) / (↑(Nat.card (Fin n → ZMod p)) : ℚ)"
+    },
+    {
+      "name": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
+      "statement": "∀ (p : ℕ) [Fact (Nat.Prime p)] {G : Type u} [inst : Group G] [Finite G], IsPGroup p G → ∀ (hclass : AmitWallAMultiletter.gamma4 G = ⊥), 3 ≤ AmitWallAMultiletter.dRank p G hclass → ∀ {k : ℕ}, 1 ≤ k → ∀ (w : FreeGroup (Fin k)), (∃ (N : AmitWallAMultiletter.Normalization w), AmitWallAMultiletter.dRank p G hclass - 1 ≤ AmitWallAMultiletter.unitPairs p N) → Nat.card G ^ (k - 1) ≤ AmitWallAMultiletter.idFibreCard w",
+      "statement_sha256": "6856727d926a2b169a34373406973b8b0e5c9b2bea31f3206c771fa747839d8e"
+    },
+    {
+      "name": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
+      "statement": "∀ (p : ℕ) [Fact (Nat.Prime p)] {G : Type u} [inst : Group G] [Finite G], IsPGroup p G → ∀ (hclass : AmitWallAMultiletter.gamma4 G = ⊥), 1 ≤ AmitWallAMultiletter.dRank p G hclass → ∀ {k : ℕ}, 1 ≤ k → ∀ (w : FreeGroup (Fin k)), (∃ (N : AmitWallAMultiletter.Normalization w), AmitWallAMultiletter.dRank p G hclass ≤ AmitWallAMultiletter.unitPairs p N) → Nat.card G ^ (k - 1) ≤ AmitWallAMultiletter.idFibreCard w",
+      "statement_sha256": "8489868a2732117917bcf0f4ebfb75cdc6937b1267236139222c73ca3c6e9c33"
+    },
+    {
+      "name": "AmitWallAMultiletter.theorem_W0_2",
+      "statement": "∀ (p : ℕ) [Fact (Nat.Prime p)] {G : Type u} [inst : Group G] [Finite G], IsPGroup p G → ∀ (hclass : AmitWallAMultiletter.gamma4 G = ⊥), 1 ≤ AmitWallAMultiletter.dRank p G hclass → AmitWallAMultiletter.dRank p G hclass ≤ 2 * AmitWallAMultiletter.wEff p (AmitWallAMultiletter.gamma1Map p G hclass) * AmitWallAMultiletter.maxRank p (AmitWallAMultiletter.gamma1Map p G hclass) ∧ AmitWallAMultiletter.maxRank p (AmitWallAMultiletter.gamma1Map p G hclass) ≤ AmitWallAMultiletter.wEff p (AmitWallAMultiletter.gamma1Map p G hclass) ∧ AmitWallAMultiletter.tMin p (AmitWallAMultiletter.gamma1Map p G hclass) ≤ AmitWallAMultiletter.dRank p G hclass - AmitWallAMultiletter.maxRank p (AmitWallAMultiletter.gamma1Map p G hclass) + 1 ∧ AmitWallAMultiletter.tMin p (AmitWallAMultiletter.gamma1Map p G hclass) ≤ 2 * AmitWallAMultiletter.wEff p (AmitWallAMultiletter.gamma1Map p G hclass)",
+      "statement_sha256": "7e741ae6349336c1700fe1c7d99827c69788303745bb476f8863aa7a6e906d5a"
+    },
+    {
+      "name": "AmitWallAMultiletter.theorem_W1",
+      "statement": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {V₁ : Type u} {W₁ : Type v} {D₁ : Type w} [inst_1 : AddCommGroup V₁] [inst_2 : Module (ZMod p) V₁] [Finite V₁] [inst_4 : AddCommGroup W₁] [inst_5 : Module (ZMod p) W₁] [Finite W₁] [inst_7 : AddCommGroup D₁] [inst_8 : Module (ZMod p) D₁] [Finite D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁), AmitWallAMultiletter.HasSpanningImage Γ → ∀ (t : ℕ), AmitWallAMultiletter.P_prob p (Module.finrank (ZMod p) D₁) t ≤ AmitWallAMultiletter.P_prob p (min (Module.finrank (ZMod p) D₁) (AmitWallAMultiletter.hCodim p Γ)) t ∧ AmitWallAMultiletter.P_prob p (min (Module.finrank (ZMod p) D₁) (AmitWallAMultiletter.hCodim p Γ)) t ≤ AmitWallAMultiletter.rho p Γ t ∧ (AmitWallAMultiletter.wEff p Γ = 1 → AmitWallAMultiletter.rho p Γ t = AmitWallAMultiletter.P_prob p (Module.finrank (ZMod p) D₁) t ∧ AmitWallAMultiletter.hCodim p Γ = Module.finrank (ZMod p) D₁)",
+      "statement_sha256": "a87d6b37eaa9c0645c0ef44ee6f51dbd94379222bd0add53be9a978010a97a7c"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "AmitWallAMultiletter.theorem_W2",
+      "statement": "∀ (p : ℕ) [Fact (Nat.Prime p)] {G : Type u} [inst : Group G] [Finite G], IsPGroup p G → ∀ (hclass : AmitWallAMultiletter.gamma4 G = ⊥), 1 ≤ AmitWallAMultiletter.dRank p G hclass → ∀ {k : ℕ}, 1 ≤ k → ∀ (w : FreeGroup (Fin k)) (N : AmitWallAMultiletter.Normalization w), ↑p ∣ N.n → 1 ≤ AmitWallAMultiletter.unitPairs p N → (3 ≤ p ∨ p = 2 ∧ 4 ∣ N.n → ↑p ^ AmitWallAMultiletter.vRank p G * AmitWallAMultiletter.rhoG G (AmitWallAMultiletter.unitPairs p N) ≤ ↑(Nat.card G) * (↑(AmitWallAMultiletter.idFibreCard w) / ↑(Nat.card G) ^ k)) ∧ (p = 2 ∧ N.n % 4 = 2 → 2 ^ ((AmitWallAMultiletter.vRank 2 G + AmitWallAMultiletter.s2Rank G + 1) / 2) * AmitWallAMultiletter.rhoG G (AmitWallAMultiletter.unitPairs 2 N) ≤ ↑(Nat.card G) * (↑(AmitWallAMultiletter.idFibreCard w) / ↑(Nat.card G) ^ k))",
+      "statement_sha256": "44d06009d0f8d5952eea16779320e45eda8df780f277908bd3e516160a3a3632",
+      "statement_typed": "∀ (p : ℕ) [Fact (Nat.Prime p)] {G : Type u} [inst : Group G] [Finite G], IsPGroup p G → ∀ (hclass : AmitWallAMultiletter.gamma4 G = ⊥), 1 ≤ AmitWallAMultiletter.dRank p G hclass → ∀ {k : ℕ}, 1 ≤ k → ∀ (w : FreeGroup (Fin k)) (N : AmitWallAMultiletter.Normalization w), (↑p : ℤ) ∣ N.n → 1 ≤ AmitWallAMultiletter.unitPairs p N → (3 ≤ p ∨ p = 2 ∧ 4 ∣ N.n → (↑p : ℚ) ^ AmitWallAMultiletter.vRank p G * AmitWallAMultiletter.rhoG G (AmitWallAMultiletter.unitPairs p N) ≤ (↑(Nat.card G) : ℚ) * ((↑(AmitWallAMultiletter.idFibreCard w) : ℚ) / (↑(Nat.card G) : ℚ) ^ k)) ∧ (p = 2 ∧ N.n % 4 = 2 → 2 ^ ((AmitWallAMultiletter.vRank 2 G + AmitWallAMultiletter.s2Rank G + 1) / 2) * AmitWallAMultiletter.rhoG G (AmitWallAMultiletter.unitPairs 2 N) ≤ (↑(Nat.card G) : ℚ) * ((↑(AmitWallAMultiletter.idFibreCard w) : ℚ) / (↑(Nat.card G) : ℚ) ^ k))"
+    },
+    {
+      "name": "AmitWallAMultiletter.theorem_W3",
+      "statement": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {V₁ : Type u} {W₁ : Type v} {D₁ : Type w} [inst_1 : AddCommGroup V₁] [inst_2 : Module (ZMod p) V₁] [Finite V₁] [inst_4 : AddCommGroup W₁] [inst_5 : Module (ZMod p) W₁] [Finite W₁] [inst_7 : AddCommGroup D₁] [inst_8 : Module (ZMod p) D₁] [Finite D₁] (Γ : V₁ →ₗ[ZMod p] W₁ →ₗ[ZMod p] D₁), AmitWallAMultiletter.HasSpanningImage Γ → 2 ≤ Module.finrank (ZMod p) D₁ → 2 ≤ AmitWallAMultiletter.wEff p Γ → ∀ {t : ℕ}, 1 ≤ t → AmitWallAMultiletter.Q_prob p (Module.finrank (ZMod p) D₁) t ≤ AmitWallAMultiletter.rho p Γ t",
+      "statement_sha256": "00e71f9a13f9d8272f3bf0a082d9d1bbfb2c69c29c3c36b8846b211b9253ad5b"
+    },
+    {
+      "name": "AmitWallAMultiletter.theorem_W3_sharp",
+      "statement": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (r t : ℕ), 2 ≤ r → 1 ≤ t → ∃ (Γ : (Fin r → ZMod p) →ₗ[ZMod p] (Fin 2 → ZMod p) →ₗ[ZMod p] Fin r → ZMod p), AmitWallAMultiletter.HasSpanningImage Γ ∧ AmitWallAMultiletter.wEff p Γ = 2 ∧ AmitWallAMultiletter.rho p Γ t = AmitWallAMultiletter.Q_prob p r t",
+      "statement_sha256": "98a3168e415c07ce62e9b7a11e5782783a7a98fd9ca804777eedf5bdf4393607"
+    }
+  ]
+}

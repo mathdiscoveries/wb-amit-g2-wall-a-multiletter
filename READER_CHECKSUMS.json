@@ -1,0 +1,78 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "057b876cb019cc5258afc7302657c42566189cc551515286b457e4fd2028951b",
+      "source_lines": 35,
+      "reader_sha256": "08e9c306be8fade6cd177ca2ea4198f29e3f5b4bb0441da58be829862c78c7ff",
+      "reader_lines": 40,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "AmitWallAMultiletter/fidelity-packet-record.json",
+      "source_sha256": "b945f36e167ad1bd2eb4a3a85342b10860f38ac78e8a7871a0f1ffe3912f4f37",
+      "source_lines": 324,
+      "reader_sha256": "8d7b85683d269049835f535fa901510cefa66bedbf13d3ccc7f5628386bc922a",
+      "reader_lines": 319,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "AmitWallAMultiletter/fidelity.json",
+      "source_sha256": "696590ad44485bf9902dcf4954c67c169e41b22eae5436ad23702a061cd5bb4f",
+      "source_lines": 457,
+      "reader_sha256": "b641ef9a40668f93ee5baf4b9553e8539115b8dea6734b89ab9bb70406e2b0b8",
+      "reader_lines": 412,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "AmitWallAMultiletter/receipt.json",
+      "source_sha256": "ccd34d990a261718f09fe7a31319d52b8ec2e83d4c112848a416344066639a68",
+      "source_lines": 4162,
+      "reader_sha256": "51a7153caf7f40e321a360111a7ef1e15f9a3291d6a402b6ec93cf859e690193",
+      "reader_lines": 3716,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "0e9c4f7062120534256733ad6b2bf7f72112cebf96650ffba7e55fdd8d45f16e",
+      "source_lines": 11,
+      "reader_sha256": "3c122816931a2349e34fdec35d9faa8c6795a10e340428b9eb39f4b72ab44247",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "49dcdc609f3e2542f12ede35109e2cc30719d5cd3e865c6a3e14b7271dd51322",
+      "source_lines": 53,
+      "reader_sha256": "74596456905f9321db65bb87630544279a0a9caa10dd778a6bdd97c67099a891",
+      "reader_lines": 55,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "6a292545b46697402fcf9ed225b36d94708fd7c274663744694ac490cea1d98e",
+      "source_lines": 194,
+      "reader_sha256": "6f23ae392b2ece06e48625e9a6086f75f61371ac5175a29e2ec90a0f32667dcb",
+      "reader_lines": 192,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "seat-receipts/auditor-20261219T091309Z.json",
+      "source_sha256": "3180e244ab64e6cf3468e640fc36dfa591993ae9fa69761c8fb7b56dfc169760",
+      "source_lines": 36,
+      "reader_sha256": "db5245a7ebdd7655d6e10e15017460bb8f2ef4b11242105b578ba2055891cf29",
+      "reader_lines": 32,
+      "summary": "standalone reader metadata export; relative paths normalized"
+    },
+    {
+      "path": "seat-receipts/auditor-20261219T093503Z.json",
+      "source_sha256": "c4f18e311bcad03f3db195e84d876ad73083f0aeb127d66657bdd98b685da21e",
+      "source_lines": 36,
+      "reader_sha256": "1bbac06ea15882a487efdf54d52d45242a96a65c92d816a342ae1d989c7a3a15",
+      "reader_lines": 32,
+      "summary": "standalone reader metadata export; relative paths normalized"
+    }
+  ]
+}

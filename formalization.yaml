@@ -1,0 +1,192 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Amit's Bound in Class Three for Words with Many Unit Commutator Pairs"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving identity-fibre lower bounds N_{w, G}(1) >= |G|^{k - 1} for word maps w in F_k on finite p-groups G of nilpotency class at most 3 (all primes p >= 2, arbitrary exponents of G, A = [G, G], and D = [A, G]) with r = dim_{F_p}(D / D^p). Theorem 2 of the companion paper (theorem_T1_cor_W3_1) covers all r >= 3 and words admitting an alternating Smith normalization with q_1 >= r - 1 unit residual pairs; Theorem 3 (theorem_T2_cor_W2_1) covers all r >= 1 and q_1 >= r. All 16 of 16 compared theorems (including the normal form, Jacobi rank bound, universal and two-effective-dimension spanning bounds, sharpness construction, and power-letter bound) are proved unconditionally (zero sorry in the proved library, zero native_decide, standard axioms only). Words with p | n and q_1 < r - 1 across all normalizations at r >= 3 remain open in general. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.GR", "math.CO"]
+  msc2020: ["20D15", "20F18", "20P05", "15A03"]
+
+sources:
+  - title: "Amit's Bound in Class Three for Words with Many Unit Commutator Pairs"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
+    type: paper
+    location: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research manuscript covering Theorems 2-5 and supporting lemmas (16 of 16 compared Lean claims, zero external Lean barriers; words with p | n and q_1 < r - 1 at r >= 3 remain open in general). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Characters and solutions to equations in finite groups"
+    authors:
+      - "Alon Amit"
+      - "Uzi Vishne"
+    id: "doi:10.1142/S0219498811004690"
+    type: paper
+    location: "https://doi.org/10.1142/S0219498811004690"
+    relationship: background
+    note: "Paywalled Journal of Algebra and Its Applications (2011) article (DOI metadata checked; full text unavailable without subscription; not relied on for claims or conjecture attribution, which follow open-access arXiv:1101.4286 and arXiv:2005.03634)."
+  - title: "On the probability of satisfying a word in nilpotent groups of class 2"
+    authors:
+      - "Matthew Levy"
+    id: "arxiv:1101.4286"
+    type: paper
+    location: "https://arxiv.org/abs/1101.4286"
+    relationship: background
+    note: "Background preprint proving Amit's conjecture for nilpotent groups of class 2 (Theorem 1.1) and introducing a class-2 power-letter and disjoint-pair normal form (Lemmas 2.3-2.4)."
+  - title: "Words and characters in finite p-groups"
+    authors:
+      - "Ainhoa Iniguez Goizueta"
+      - "Josu Sangroniz"
+    id: "arxiv:1406.5395"
+    type: paper
+    location: "https://arxiv.org/abs/1406.5395"
+    relationship: background
+    note: "Background preprint independently proving Amit's conjecture in class 2 (all primes) by a normal form and kernel count (Theorem 2.4), and using characters in odd order for the stronger bound |G|^k/|G_w| (Theorem 4.3)."
+  - title: "Enumerating fibres of commutator words over p-groups"
+    authors:
+      - "Matthew Levy"
+    id: "arxiv:1602.04093"
+    type: paper
+    location: "https://arxiv.org/abs/1602.04093"
+    relationship: background
+    note: "Background preprint enumerating fibres of commutator words over p-groups of class strictly less than p and exponent p, and all words in class 2 of exponent p."
+  - title: "The Probability Distribution of Word Maps on Finite Groups"
+    authors:
+      - "William Cocke"
+      - "Meng-Che Ho"
+    id: "arxiv:1807.07111"
+    type: paper
+    location: "https://arxiv.org/abs/1807.07111"
+    relationship: background
+    note: "Background preprint relating word-map probability distributions to nilpotency."
+  - title: "Word problems for finite nilpotent groups"
+    authors:
+      - "Rachel D. Camina"
+      - "Ainhoa Iniguez"
+      - "Anitha Thillaisundaram"
+    id: "arxiv:2005.03634"
+    type: paper
+    location: "https://arxiv.org/abs/2005.03634"
+    relationship: background
+    note: "Background preprint stating Amit's conjecture and studying its generalized form in nilpotency class 2."
+  - title: "The Amit-Ashurst conjecture for finite metacyclic p-groups"
+    authors:
+      - "Rachel D. Camina"
+      - "William Cocke"
+      - "Anitha Thillaisundaram"
+    id: "arxiv:2201.04860"
+    type: paper
+    location: "https://arxiv.org/abs/2201.04860"
+    relationship: background
+    note: "Background preprint proving the generalized Amit-Ashurst conjecture for finite p-groups with a cyclic maximal subgroup."
+  - title: "Automorphic word maps and Amit--Ashurst conjecture"
+    authors:
+      - "Harish Kishnani"
+      - "Amit Kulshrestha"
+    id: "arxiv:2309.09010"
+    type: paper
+    location: "https://arxiv.org/abs/2309.09010"
+    relationship: background
+    note: "Background preprint giving improved bounds for the generalized Amit-Ashurst conjecture in class 2."
+  - title: "Recursive properties of the characteristic polynomial of weighted lattices"
+    authors:
+      - "Gianira N. Alfarano"
+      - "Eimear Byrne"
+    id: "arxiv:2305.07567"
+    type: paper
+    location: "https://arxiv.org/abs/2305.07567"
+    relationship: background
+    note: "Background preprint in rank-metric coding theory and q-polymatroids (Theorem 4.3 Critical Theorem and Proposition 5.1 critical-exponent bounds)."
+  - title: "Engel probability in wreath products of p-groups"
+    authors:
+      - "Iker de las Heras"
+      - "Tommaso Toti"
+      - "Matteo Vannacci"
+    id: "arxiv:2607.11605"
+    type: paper
+    location: "https://arxiv.org/abs/2607.11605"
+    relationship: background
+    note: "Background preprint proving a stronger Amit-Ashurst bound for Engel words in wreath products of p-groups."
+  - title: "Lattice analogues of vertex colouring: from hypergraphs to rank-metric codes"
+    authors:
+      - "Koji Imamura"
+    id: "arxiv:2612.06942"
+    type: paper
+    location: "https://arxiv.org/abs/2612.06942"
+    relationship: background
+    note: "Background preprint relating proper lattice colourings to ordered tuples of rank-metric codewords of full joint rank support (Theorem 6.11)."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4.35 + Mathlib formalization proving all 16 of 16 compared theorems in comparator.json (zero external Lean barriers; AmitWallAMultiletter/Verify.lean checks axioms on all 97 public proved theorems and lemmas, including all 16 compared theorems; AmitWallAMultiletter/Sanity.lean provides 16 hypothesis-satisfiability witnesses, 72 paired affirmative and negative tests covering all 36 specification definitions, and 3 helper lemmas, totaling 75 sanity lemmas; the proved library uses zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 16 intentional Palomar Comparator sorry placeholders). Covers Theorem 2 (r >= 3, q_1 >= r - 1) and Theorem 3 (r >= 1, q_1 >= r) of the companion paper for all primes p >= 2 and all finite class-<=3 p-groups (arbitrary exponents of G, A, D); words with p | n and q_1 < r - 1 across all normalizations at r >= 3 remain open in general."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and AmitWallAMultiletter/Verify.lean axiom checks on the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled the informal proof, Lean 4 formalization, and automated statement-fidelity checking documented in AmitWallAMultiletter/fidelity.json and the companion archive (https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter), while the Lean 4.35.0 kernel (via lake build and AmitWallAMultiletter/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts and any unrecorded auxiliary model calls are not archived here. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on the mathematical content of the stated scope (companion-paper Theorems 2-5 and supporting lemmas). Commutators are defined explicitly as [a, b] := a^-1 * b^-1 * a * b and [a, b, c] := [[a, b], c], matching the companion manuscript rather than Mathlib's inverse commutator convention. All 16 of 16 compared theorems are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Verified by a full-kernel Lean 4.35.0 build covering all 16 compared theorems in Solution.lean / comparator.json, 97 standalone #print axioms queries in AmitWallAMultiletter/Verify.lean (16 compared, 81 supporting), and AmitWallAMultiletter/Sanity.lean (16 hypothesis-satisfiability witnesses, 72 paired affirmative and negative tests covering all 36 specification definitions, and 3 helper lemmas), with zero sorry outside Challenge.lean's 16 specification placeholders, zero native_decide, and standard axioms only. An automated statement-fidelity assessment mapped and compared all 16 formal theorem statements and all 36 specification definitions against the informal statements, verified all 16 conditional witnesses and 72 paired tests, and signed off all 37 flagged arithmetic checks, as documented in AmitWallAMultiletter/fidelity.json (Blocking reds: 0). Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "AmitWallAMultiletter"
+  theorems:
+    - name: "lemma_N0_1_aut"
+      informal: "Companion paper Lemma 6: every automorphism phi of the free group F_k preserves the identity-fibre cardinality N_{w, G}(1) on every finite group G."
+    - name: "lemma_N0_1_mod_gamma4"
+      informal: "Companion paper Lemma 7: on every finite group G of nilpotency class at most 3 (gamma_4(G) = 1), N_{w, G}(1) depends only on w modulo gamma_4(F_k)."
+    - name: "lemma_N0_2"
+      informal: "Companion paper Lemma 8: every word w in F_k (k >= 1) admits an alternating Smith normalization with pair orientation (n >= 0, positive e_i with e_1 | e_2 | ... | e_q, and no [x, v_i] terms)."
+    - name: "lemma_N0_3_invariance"
+      informal: "Companion paper Lemma 9: for a fixed Step-1 residual word w_2 in gamma_2(F_{m+1}) and any unimodular P in GL_m(Z) putting the commutator matrix A of w_2 on the remaining m generators into alternating block-diagonal form with entries e_1, ..., e_q, 2 * |{i | p does not divide e_i}| = rank_{F_p}(A mod p)."
+    - name: "lemma_N0_4"
+      informal: "Companion paper Lemma 11: in a group G of nilpotency class at most 3, gamma_3(G) is central, gamma_2(G) is abelian, triple commutators depend only on cosets modulo gamma_2(G), [u, v * a]^e splits as [u, v]^e * [u, a]^e for a in gamma_2(G), and a |-> [a, g] is a homomorphism on gamma_2(G) vanishing on gamma_3(G)."
+    - name: "lemma_W0_1"
+      informal: "Companion paper Lemma 12: for a spanning linear map Gamma : V_1 -> Hom_{F_p}(W_1, D_1) with r = dim D_1 >= 1, 1 <= t_min(Gamma), rho_{t_min}(Gamma) > 0, r <= t_min * m, and t_min <= r - m + 1; moreover, if r >= 2 and w_eff(Gamma) >= 2 then m >= 2 and t_min <= r - 1."
+    - name: "theorem_W0_2"
+      informal: "Companion paper Theorem 13: in every finite class-<=3 p-group G with r = dim_{F_p}(D / D^p) >= 1, r <= 2 * w_eff * m, m <= w_eff, t_min <= r - m + 1, and t_min <= 2 * w_eff."
+    - name: "corollary_W0_3"
+      informal: "Companion paper Corollary 14: in every finite class-<=3 p-group G with r = dim_{F_p}(D / D^p) >= 3, w_eff >= 2, m >= 2, dim_{F_p}(V / pV) >= 3, and t_min <= r - 1."
+    - name: "theorem_W1"
+      informal: "Companion paper Theorem 15: for every spanning linear map Gamma : V_1 -> Hom_{F_p}(W_1, D_1) and t >= 0, P_p(r, t) <= P_p(min(r, h), t) <= rho_t(Gamma), with equality rho_t(Gamma) = P_p(r, t) and h = r whenever w_eff(Gamma) = 1."
+    - name: "corollary_W1_1"
+      informal: "Companion paper Corollary 16: for every spanning linear map Gamma with 1 <= r <= t, rho_t(Gamma) >= P_p(r, r) > 147/512 > 1/4 when p = 2, and rho_t(Gamma) >= P_p(r, r) > (p^2 - p - 1)/p^2 >= 5/9 and > 1 - 1/(p - 1) >= 1/2 > 1/p when p >= 3."
+    - name: "theorem_W2"
+      informal: "Companion paper Theorem 19: for a finite class-<=3 p-group G with r >= 1 and a word w in F_k (k >= 1) admitting a normalization with p | n and q_1 >= 1 unit residual pairs, |G| * N_{w, G}(1) / |G|^k is at least p^d * rho_{q_1} when p >= 3 or (p = 2 and 4 | n), and at least 2^{floor((d + s_2 + 1)/2)} * rho_{q_1} when p = 2 and n == 2 (mod 4)."
+    - name: "lemma_W3_0"
+      informal: "Companion paper Lemma 17: every homogeneous degree-2 polynomial over F_p that does not vanish identically as a function on F_p^n is nonzero on at least a (1 - p^-1)^2 fraction of F_p^n."
+    - name: "theorem_W3"
+      informal: "Companion paper Theorem 4: for every spanning linear map Gamma : V_1 -> Hom_{F_p}(W_1, D_1) with r = dim D_1 >= 2 and w_eff(Gamma) >= 2, rho_t(Gamma) >= Q_p(r, t) = (1 - p^-t) * P_p(r - 1, t) for all t >= 1."
+    - name: "theorem_W3_sharp"
+      informal: "Companion paper Theorem 5: for every prime p >= 2, r >= 2, and t >= 1, there exists a spanning linear map Gamma : F_p^r -> Hom_{F_p}(F_p^2, F_p^r) with w_eff(Gamma) = 2 attaining exact equality rho_t(Gamma) = Q_p(r, t)."
+    - name: "theorem_T2_cor_W2_1"
+      informal: "Companion paper Theorem 3: for every prime p >= 2 and every finite class-<=3 p-group G with r = dim_{F_p}(D / D^p) >= 1, every word w in F_k (k >= 1) admitting a normalization with at least r unit residual pairs satisfies N_{w, G}(1) >= |G|^{k - 1}."
+    - name: "theorem_T1_cor_W3_1"
+      informal: "Companion paper Theorem 2: for every prime p >= 2 and every finite class-<=3 p-group G with r = dim_{F_p}(D / D^p) >= 3, every word w in F_k (k >= 1) admitting a normalization with at least r - 1 unit residual pairs satisfies N_{w, G}(1) >= |G|^{k - 1}."
