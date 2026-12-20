@@ -2,8 +2,8 @@
 
 Standalone Lean 4.35.0 + Mathlib formalization (`AmitWallAMultiletter`) proving two partial identity-fibre lower bounds for word maps `w ∈ F_k` on finite `p`-groups `G` of nilpotency class at most `3` (all primes `p ≥ 2`, arbitrary exponents of `G`, `A = [G, G]`, and `D = [A, G]`), with `r = dim_{𝔽_p}(D / D^p)`:
 
-- **Main Theorem A (`theorem_T1_cor_W3_1`, Theorem 2 in the companion paper):** If `r ≥ 3` and `w ∈ F_k` (`k ≥ 1`) admits an alternating Smith normalization with at least `r - 1` unit residual pairs (`q₁ ≥ r - 1`), then `N_{w, G}(1) ≥ |G|^{k - 1}`.
-- **Main Theorem B (`theorem_T2_cor_W2_1`, Theorem 3 in the companion paper):** If `r ≥ 1` and `w ∈ F_k` (`k ≥ 1`) admits a normalization with at least `r` unit residual pairs (`q₁ ≥ r`), then `N_{w, G}(1) ≥ |G|^{k - 1}`.
+- **Main Theorem A (`theorem_T1_cor_W3_1`, Theorem 2 in the companion paper):** If `r ≥ 3` and `w ∈ F_k` (`k ≥ 1`) admits a `Normalization w` witness (nonzero pair exponents, not restricted to positive Smith-divisible form; in particular any alternating Smith normalization from `lemma_N0_2`) with at least `r - 1` unit residual pairs (`q₁ ≥ r - 1`), then `N_{w, G}(1) ≥ |G|^{k - 1}`.
+- **Main Theorem B (`theorem_T2_cor_W2_1`, Theorem 3 in the companion paper):** If `r ≥ 1` and `w ∈ F_k` (`k ≥ 1`) admits a `Normalization w` witness (in particular any alternating Smith normalization from `lemma_N0_2`) with at least `r` unit residual pairs (`q₁ ≥ r`), then `N_{w, G}(1) ≥ |G|^{k - 1}`.
 
 All 16 of 16 compared theorems in `comparator.json` are proved unconditionally with zero `sorry` in the proved library, zero `native_decide`, zero external Lean barriers, and standard axioms `{propext, Classical.choice, Quot.sound}` only (`Challenge.lean` holds the 16 intentional Palomar Comparator `sorry` placeholders).
 
@@ -22,7 +22,7 @@ All 16 of 16 compared theorems in `comparator.json` are proved unconditionally w
 - `AmitWallAMultiletter/W3.lean` — `lemma_W3_0`, `theorem_W3`, and `theorem_W3_sharp` (Boolean multilinear support bound, quadratic nonzero density, sharp `w_eff ≥ 2` bound `Q_p(r, t)` and attainment).
 - `AmitWallAMultiletter/W2.lean` — `theorem_W2`, `theorem_T2_cor_W2_1` (Theorem 3 in the companion paper), and `theorem_T1_cor_W3_1` (Theorem 2 in the companion paper).
 - `AmitWallAMultiletter/Verify.lean` — `#print axioms` audit for all 97 explicitly written public theorems and lemmas in the proof modules (16 compared and 81 supporting; compiler-generated public lemmas such as `Heis3.ext` are not separately queried).
-- `AmitWallAMultiletter/Sanity.lean` — 16 hypothesis-satisfiability witnesses, 72 paired affirmative/negative definition tests covering all 36 specification definitions, and 3 public helper lemmas (`d16_gamma4`, `ulift_gamma4`, `punit_gamma4`), totaling 91 explicitly written public theorems and lemmas (93 entries in `AmitWallAMultiletter/receipt.json` including the 2 compiler-generated `D16` extensionality lemmas `D16.ext` and `D16.ext_iff`; imports `Challenge` only).
+- `AmitWallAMultiletter/Sanity.lean` — 16 hypothesis-satisfiability witnesses, 72 source-level paired affirmative/negative definition tests covering all 36 specification definitions, and 3 public helper lemmas (`d16_gamma4`, `ulift_gamma4`, `punit_gamma4`), totaling 91 explicitly written public theorems and lemmas (93 kernel- and axiom-checked entries in `AmitWallAMultiletter/receipt.json` including the 2 compiler-generated `D16` extensionality lemmas `D16.ext` and `D16.ext_iff`; `receipt.json` records kernel and axiom checks for all 36 source-level test pairs including `sanity_pos_Heis3` and `sanity_neg_Heis3` in `sanity_theorems`, while its automated `definition_tests` index tallies 35 negative and 38 affirmative entries by omitting the two `Heis3` tests from that index and counting the 3 helper lemmas as affirmative; imports `Challenge` only).
 
 ## Build and Verification Commands
 

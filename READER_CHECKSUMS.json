@@ -354,16 +354,16 @@
     },
     {
       "path": "AmitWallAMultiletter/fidelity.json",
-      "source_sha256": "696590ad44485bf9902dcf4954c67c169e41b22eae5436ad23702a061cd5bb4f",
+      "source_sha256": "c4833c71c3823d50a59d2f234fd1d22474ace6bcda47ae5a31fa10f73b0cd0d0",
       "source_lines": 457,
-      "reader_sha256": "af2d25075e7ed8a5a43d510af4f8bf19a8c7b59bb91cd3d494fa937c716a1bcd",
+      "reader_sha256": "aa8b4abe0c271ba621330e9c5a3d0ad099adfc71d440670a863e25372f644b4d",
       "reader_lines": 412,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "AmitWallAMultiletter/receipt.json",
-      "source_sha256": "5540dd2b42dea6fb67806a5be1ed47e45f984f9233911b33213ca17c348be738",
-      "source_lines": 4164,
+      "source_sha256": "b0158c777575a93e71f6cbeaab76229be0ebdc3ea21193310f23f6e089e40afc",
+      "source_lines": 4166,
       "reader_sha256": "66cbd631081e3101840193b72300526b84d8fd0acc7845f273985445ea5d5a4e",
       "reader_lines": 3716,
       "summary": "standalone reader metadata export"
@@ -780,17 +780,17 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "b82b70ea2c741059e4ad4297832cb21a349bd3ee3875dc5819ccc40c832d633f",
+      "source_sha256": "bda9dd2828b730dfd2f4cbcbecae50080c3ab2b44a22ad6cd7c92300fb200467",
       "source_lines": 53,
-      "reader_sha256": "4245daa5979684badd54086b7c53d47fe2fd4385ae6cb7e8577ab3dd74cae084",
+      "reader_sha256": "0b697fc24dcd72eb552d5da7d8721970ebe0762ee69f96112d0009745132883e",
       "reader_lines": 55,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "213603db178a2f92a279f80083c1ce3614b33a57f35711e73e81810ecd0d1e99",
+      "source_sha256": "4f0ca17f001f3988db2c828f9b54ebb601d802b7203cf1a6fd187468669bb713",
       "source_lines": 194,
-      "reader_sha256": "06ef368e1958d7e98b956d68708820046796d9c1ac73a4a3cba25d7230e9b7a4",
+      "reader_sha256": "3c072b360896513f2dfe7a0bb375afbb706b28e1383210d1b8e6ee97d09e8275",
       "reader_lines": 192,
       "summary": "standalone reader metadata export"
     },
