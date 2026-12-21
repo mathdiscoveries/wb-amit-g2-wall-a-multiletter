@@ -10,7 +10,9 @@ All 16 of 16 compared theorems in `comparator.json` are proved unconditionally w
 ## Scope and Open Gap
 
 - Commutators use `[a, b] := a⁻¹ b⁻¹ a b` and `[a, b, c] := [[a, b], c]`.
-- For rank `r ≥ 3`, words with `p ∣ n` all of whose normalizations satisfy `q₁ < r - 1` remain open in general. This package does not claim the full Amit conjecture on finite class-`≤ 3` `p`-groups of rank `r ≥ 3`, nor sharpness of the threshold `r - 1` for words (the linear sharpness result `theorem_W3_sharp` concerns abstract linear families over `𝔽_p` alone).
+- The following comparison is outside the Lean claims. Wang and Zheng (2026, `hexagon:2610.00563v1`) exhibit a nonidentity fibre below the conjectured threshold in class `2` for every prime `p` using `w = ∏_{j=1}^{12} [x_{2j-1}, x_{2j}] ∈ F_{24}` (which has a normalization with `q₁ = 11` unit pairs for every `p`) on a `p`-group `G₀` of order `p^{498}`. For sufficiently large positive `m`, direct products `G₀^m × H` with class-`3` rank-`3` `p`-groups `H` (such as `U_4(𝔽_p)^3`, or `D_{16}^3` with `m = 12` at `p = 2`) refute the nonidentity extension under both stated pair thresholds (`r = 3`, `q₁ = 11`).
+- In the archived internal companion-note excerpt `sources/Noncyclic.md` (§23.2, Theorem 23.2), assuming `p ∣ n` (arbitrary rank `r ≥ 1` and arbitrary exponent of `D`), the identity-fibre lower bound `N_{w, G}(1) ≥ |G|^{k - 1}` is already proved in two regimes: (1) with no hypotheses on `V, W, w_eff` whenever `q₁ ≥ r + 1` (all primes `p ≥ 2`) or `q₁ ≥ r` (all odd primes `p ≥ 3`), and (2) in the binary rank-`2` case `p = 2, r = 2` under `w_eff ≥ 2` on `D / D^2` whenever `q₁ ≥ 2` (via `ρ₂ ≥ 9/16 > 1/2`); separate companion results covering all words for cyclic `γ₃` and for `γ₃ ≅ C_p^2` are narrower than arbitrary rank-two `p`-groups of arbitrary `γ₃`-exponent. Against §23.2, the clearest gain here is proving `N_{w, G}(1) ≥ |G|^{k - 1}` at `r ≥ 3` and `q₁ = r - 1` for every prime `p ≥ 2` (including characteristic `2`), together with `q₁ = r` at `p = 2` with no `w_eff` or exponent restrictions (as well as arbitrary `n`), all formalized end-to-end in pure-kernel Lean 4.
+- For rank `r ≥ 3`, words with `p ∣ n` all of whose normalizations satisfy `q₁ < r - 1` remain open in general. This package does not claim the full Amit conjecture on finite class-`≤ 3` `p`-groups of rank `r ≥ 3`, nor necessity of either pair threshold in actual groups (the linear sharpness result `theorem_W3_sharp` concerns abstract linear families over `𝔽_p` alone).
 
 ## Module Layout
 
@@ -23,6 +25,7 @@ All 16 of 16 compared theorems in `comparator.json` are proved unconditionally w
 - `AmitWallAMultiletter/W2.lean` — `theorem_W2`, `theorem_T2_cor_W2_1` (Theorem 3 in the companion paper), and `theorem_T1_cor_W3_1` (Theorem 2 in the companion paper).
 - `AmitWallAMultiletter/Verify.lean` — `#print axioms` audit for all 97 explicitly written public theorems and lemmas in the proof modules (16 compared and 81 supporting; compiler-generated public lemmas such as `Heis3.ext` are not separately queried).
 - `AmitWallAMultiletter/Sanity.lean` — 16 hypothesis-satisfiability witnesses, 72 source-level paired affirmative/negative definition tests covering all 36 specification definitions, and 3 public helper lemmas (`d16_gamma4`, `ulift_gamma4`, `punit_gamma4`), totaling 91 explicitly written public theorems and lemmas (93 kernel- and axiom-checked entries in `AmitWallAMultiletter/receipt.json` including the 2 compiler-generated `D16` extensionality lemmas `D16.ext` and `D16.ext_iff`; `receipt.json` records kernel and axiom checks for all 36 source-level test pairs including `sanity_pos_Heis3` and `sanity_neg_Heis3` in `sanity_theorems`, while its automated `definition_tests` index tallies 35 negative and 38 affirmative entries by omitting the two `Heis3` tests from that index and counting the 3 helper lemmas as affirmative; imports `Challenge` only).
+- `sources/Noncyclic.md` — archived unattributed primary-source excerpt of *Noncyclic third lower central subgroup: Fourier positivity, multi-pair expanded slice, and enlarged-slice joint count* (§23.2, Theorem 23.2).
 
 ## Build and Verification Commands
 
@@ -46,7 +49,9 @@ lake env lean AmitWallAMultiletter/Sanity.lean
 - Harish Kishnani and Amit Kulshrestha (2023), *Automorphic word maps and Amit--Ashurst conjecture*, `arXiv:2309.09010`.
 - Gianira N. Alfarano and Eimear Byrne (2025), *Recursive properties of the characteristic polynomial of weighted lattices*, `arXiv:2305.07567`.
 - Iker de las Heras, Tommaso Toti, and Matteo Vannacci (2026), *Engel probability in wreath products of p-groups*, `arXiv:2607.11605`.
+- Shihao Wang and Zhiwei Zheng (2026), *Explicit finite p-group counterexamples to the Amit--Ashurst conjecture*, `hexagon:2610.00563v1`, <https://hexagonmath.org/2610.00563v1>.
 - Koji Imamura (2026), *Lattice analogues of vertex colouring: from hypergraphs to rank-metric codes*, `arXiv:2612.06942`.
+- *Noncyclic third lower central subgroup: Fourier positivity, multi-pair expanded slice, and enlarged-slice joint count* (§23.2, Theorem 23.2; unattributed internal companion note, 2026), excerpt archived at <https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter> (`lean/sources/Noncyclic.md`).
 
 ## Disclosure
 

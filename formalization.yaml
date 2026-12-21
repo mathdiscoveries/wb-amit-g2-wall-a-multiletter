@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Amit's Bound in Class Three for Words with Many Unit Commutator Pairs"
-  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving identity-fibre lower bounds N_{w, G}(1) >= |G|^{k - 1} for word maps w in F_k on finite p-groups G of nilpotency class at most 3 (all primes p >= 2, arbitrary exponents of G, A = [G, G], and D = [A, G]) with r = dim_{F_p}(D / D^p). Theorem 2 of the companion paper (theorem_T1_cor_W3_1) covers all r >= 3 and words admitting any Normalization witness (nonzero pair exponents; in particular any alternating Smith normalization) with q_1 >= r - 1 unit residual pairs; Theorem 3 (theorem_T2_cor_W2_1) covers all r >= 1 and q_1 >= r. All 16 of 16 compared theorems (including normal form, Jacobi rank bound, spanning bounds, sharpness construction, and power-letter bound) are proved unconditionally (zero sorry in the proved library, zero native_decide, standard axioms only). Words with p | n and q_1 < r - 1 across all normalizations at r >= 3 remain open in general. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving identity-fibre lower bounds N_{w, G}(1) >= |G|^{k - 1} for word maps w in F_k on finite p-groups G of nilpotency class at most 3 (all primes p >= 2, arbitrary exponents of G, A = [G, G], D = [A, G]) with r = dim_{F_p}(D / D^p). Theorem 2 (theorem_T1_cor_W3_1) covers r >= 3 and words admitting a Normalization witness with q_1 >= r - 1 unit pairs; Theorem 3 (theorem_T2_cor_W2_1) covers r >= 1 and q_1 >= r. All 16 of 16 compared theorems are proved unconditionally (zero sorry in the proved library, zero native_decide, standard axioms only). The identity is essential: direct products with Wang--Zheng (2026) refute the nonidentity extension under both pair thresholds; words with p | n and q_1 < r - 1 across all normalizations at r >= 3 remain open. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -123,6 +123,21 @@ sources:
     location: "https://arxiv.org/abs/2612.06942"
     relationship: background
     note: "Background preprint relating proper lattice colourings to ordered tuples of rank-metric codewords of full joint rank support (Theorem 6.11)."
+  - title: "Explicit finite p-group counterexamples to the Amit-Ashurst conjecture"
+    authors:
+      - "Shihao Wang"
+      - "Zhiwei Zheng"
+    id: "https://hexagonmath.org/2610.00563v1"
+    type: paper
+    location: "https://hexagonmath.org/2610.00563v1"
+    relationship: background
+    note: "Hexagon preprint (hexagon:2610.00563v1, 2026) constructing for every prime p a class-2 p-group G_0 of order p^498 where w = prod_{j=1}^{12} [x_{2j-1}, x_{2j}] in F_24 attains a nonidentity value g_0 with N_{w, G_0}(g_0) = |G_0|^{23} prod_{j=1}^{12} (1 - p^{-2j}) < |G_0|^{23}. Direct products G_0^m x H with class-3 rank-3 p-groups H refute the nonidentity extension under both pair thresholds of Theorems 2 and 3."
+  - title: "Noncyclic third lower central subgroup: Fourier positivity, multi-pair expanded slice, and enlarged-slice joint count"
+    id: "urn:sha256:8776f213e0640e00b3d8ada8b53a25a7ef8e5837f308e652150337a47a7457df"
+    type: other
+    location: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
+    relationship: background
+    note: "Unattributed internal companion note (Section 23.2, Theorem 23.2; excerpt archived at lean/sources/Noncyclic.md) proving N_{w, G}(1) >= |G|^{k-1} for p | n when q_1 >= r + 1 (all p >= 2) or q_1 >= r (odd p >= 3), plus q_1 >= 2 at p = 2, r = 2 under w_eff >= 2 via rho_2 >= 9/16. The present formalization improves these thresholds to q_1 >= r - 1 for r >= 3 (all p >= 2, including characteristic 2) and q_1 >= r for all r >= 1 (including p = 2 without w_eff or exponent restriction) and formalizes the full argument end-to-end in pure-kernel Lean 4."
 
 related_formalizations: []
 

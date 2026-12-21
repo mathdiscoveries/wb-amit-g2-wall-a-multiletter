@@ -8,3 +8,21 @@ authors:
     orcid: "https://orcid.org/0000-0001-6221-9014"
 license: "Apache-2.0"
 url: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
+references:
+  - type: article
+    title: "Explicit finite p-group counterexamples to the Amit-Ashurst conjecture"
+    authors:
+      - family-names: "Wang"
+        given-names: "Shihao"
+      - family-names: "Zheng"
+        given-names: "Zhiwei"
+    year: 2026
+    url: "https://hexagonmath.org/2610.00563v1"
+    notes: "hexagon:2610.00563v1; direct products with class-3 rank-3 p-groups refute the nonidentity extension under both pair thresholds."
+  - type: generic
+    title: "Noncyclic third lower central subgroup: Fourier positivity, multi-pair expanded slice, and enlarged-slice joint count"
+    authors:
+      - name: "Unattributed"
+    year: 2026
+    url: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
+    notes: "Unattributed internal companion note (Section 23.2, Theorem 23.2); excerpt archived at lean/sources/Noncyclic.md."
