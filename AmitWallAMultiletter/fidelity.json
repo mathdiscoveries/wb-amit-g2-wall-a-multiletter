@@ -165,7 +165,7 @@
       "claim_id": "C15",
       "is_main": true,
       "lean_theorem": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
-      "informal_statement": "**Theorem 2 (Corollary W2.1).** For every prime `p`, finite class-`≤ 3` `p`-group `G` (arbitrary exponents of `G, A, D`) with `r ≥ 1`, `k ≥ 1`, and `w ∈ F_k` admitting a normalization `N` with `r ≤ unitPairs p N`, `|G|^{k - 1} ≤ N_{w, G}(1)`.",
+      "informal_statement": "**Theorem 3 of the companion paper (internal Corollary W2.1).** For every prime `p`, finite class-`≤ 3` `p`-group `G` (arbitrary exponents of `G, A, D`) with `r ≥ 1`, `k ≥ 1`, and `w ∈ F_k` admitting a normalization `N` with `r ≤ unitPairs p N`, `|G|^{k - 1} ≤ N_{w, G}(1)`.",
       "lean_statement_sha256": "8489868a2732117917bcf0f4ebfb75cdc6937b1267236139222c73ca3c6e9c33",
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.theorem_T2_cor_W2_1_nonvacuous",
@@ -176,7 +176,7 @@
       "claim_id": "C16",
       "is_main": true,
       "lean_theorem": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
-      "informal_statement": "**Theorem 1 (Corollary W3.1).** For every prime `p`, finite class-`≤ 3` `p`-group `G` (arbitrary exponents of `G, A, D`) with `r ≥ 3`, `k ≥ 1`, and `w ∈ F_k` admitting a normalization `N` with `r - 1 ≤ unitPairs p N`, `|G|^{k - 1} ≤ N_{w, G}(1)`.",
+      "informal_statement": "**Theorem 2 of the companion paper (internal Corollary W3.1).** For every prime `p`, finite class-`≤ 3` `p`-group `G` (arbitrary exponents of `G, A, D`) with `r ≥ 3`, `k ≥ 1`, and `w ∈ F_k` admitting a normalization `N` with `r - 1 ≤ unitPairs p N`, `|G|^{k - 1} ≤ N_{w, G}(1)`.",
       "lean_statement_sha256": "6856727d926a2b169a34373406973b8b0e5c9b2bea31f3206c771fa747839d8e",
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.theorem_T1_cor_W3_1_nonvacuous",
@@ -362,25 +362,25 @@
     {
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
-      "justification": "The finite group order and the identity-fibre subtype of finite assignments are actual natural counts for Theorem 1.",
+      "justification": "The finite group order and the identity-fibre subtype of finite assignments are actual natural counts for companion-paper Theorem 2 (theorem_T1_cor_W3_1).",
       "blocking": false
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
-      "justification": "Theorem 1 has r≥3 and k≥1 before forming r−1 and k−1 respectively. Neither difference underflows.",
+      "justification": "Companion-paper Theorem 2 (theorem_T1_cor_W3_1) has r≥3 and k≥1 before forming r−1 and k−1 respectively. Neither difference underflows.",
       "blocking": false
     },
     {
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
-      "justification": "Theorem 2 counts a finite group and a subtype of its finite k-fold power. Neither count uses the infinite-type fallback.",
+      "justification": "Companion-paper Theorem 3 (theorem_T2_cor_W2_1) counts a finite group and a subtype of its finite k-fold power. Neither count uses the infinite-type fallback.",
       "blocking": false
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
-      "justification": "Theorem 2 assumes k≥1. The power k−1 is exact, including exponent zero at k=1.",
+      "justification": "Companion-paper Theorem 3 (theorem_T2_cor_W2_1) assumes k≥1. The power k−1 is exact, including exponent zero at k=1.",
       "blocking": false
     },
     {
