@@ -18,12 +18,12 @@ sources:
   - title: "Amit's Bound in Class Three for Words with Many Unit Commutator Pairs"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
+    id: "https://doi.org/10.5281/zenodo.25518267"
     type: paper
-    location: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
+    location: "https://doi.org/10.5281/zenodo.25518267"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research manuscript covering Theorems 2-5 and supporting lemmas (16 of 16 compared Lean claims, zero external Lean barriers; words with p | n and q_1 < r - 1 at r >= 3 remain open in general). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research manuscript covering Theorems 2-5 and supporting lemmas (16 of 16 compared Lean claims, zero external Lean barriers; words with p | n and q_1 < r - 1 at r >= 3 remain open in general). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter."
   - title: "Characters and solutions to equations in finite groups"
     authors:
       - "Alon Amit"
