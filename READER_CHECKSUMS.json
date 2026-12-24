@@ -879,22 +879,6 @@
       "reader_sha256": "eb61d7f89aa110efa867bb8f8b38c09860250419eb3ac4b603cf46cd8e0adf58",
       "reader_lines": 210,
       "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "seat-receipts/auditor-20261219T091309Z.json",
-      "source_sha256": "3180e244ab64e6cf3468e640fc36dfa591993ae9fa69761c8fb7b56dfc169760",
-      "source_lines": 36,
-      "reader_sha256": "db5245a7ebdd7655d6e10e15017460bb8f2ef4b11242105b578ba2055891cf29",
-      "reader_lines": 32,
-      "summary": "standalone reader metadata export; relative paths normalized"
-    },
-    {
-      "path": "seat-receipts/auditor-20261219T093503Z.json",
-      "source_sha256": "c4f18e311bcad03f3db195e84d876ad73083f0aeb127d66657bdd98b685da21e",
-      "source_lines": 36,
-      "reader_sha256": "1bbac06ea15882a487efdf54d52d45242a96a65c92d816a342ae1d989c7a3a15",
-      "reader_lines": 32,
-      "summary": "standalone reader metadata export; relative paths normalized"
     }
   ]
 }
