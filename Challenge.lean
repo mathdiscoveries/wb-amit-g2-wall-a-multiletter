@@ -48,8 +48,10 @@ normal-form, and sharpness lemmas).
   `gamma4 G = [gamma3 G, G]`. A group `G` has nilpotency class at most `3` iff `gamma4 G = ⊥`.
 - Scope: Theorem 2 of the companion paper (`theorem_T1_cor_W3_1`: `r ≥ 3`, `q₁ ≥ r - 1`)
   and Theorem 3 of the companion paper (`theorem_T2_cor_W2_1`: `r ≥ 1`, `q₁ ≥ r`) for
-  all primes `p ≥ 2` and all finite class-≤3 `p`-groups (arbitrary exponents of `G`, `A`, `D`),
-  together with their supporting structural, normal-form, and sharpness lemmas.
+  all primes `p ≥ 2`, all finite class-≤3 `p`-groups (arbitrary exponents of `G`, `A`, `D`) and
+  all words `w ∈ F_k` (`k ≥ 1`) having a normalization with that many unit residual pairs `q₁`,
+  where `r = dim_{𝔽_p}(D / D^p)`, together with their supporting structural, normal-form, and
+  sharpness lemmas. The sharpness lemma concerns abstract linear families, not words in groups.
   Words with `p ∣ n` all of whose normalizations satisfy `q₁ < r - 1` at rank `r ≥ 3` remain open in general (when `p ∤ n`, the identity-fibre bound holds without a unit-pair threshold).
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.
@@ -152,13 +154,15 @@ instance instNormalG3InG2 (G : Type u) [Group G] :
 
 instance instCommGroupWQuot (G : Type u) [Group G] : CommGroup (WQuot G) :=
   { QuotientGroup.Quotient.group ((gamma3 G).subgroupOf (gamma2 G)) with
-    mul_comm := fun x y => by
-      refine Quotient.inductionOn₂' x y fun a b => ?_
-      change QuotientGroup.mk (a * b) = QuotientGroup.mk (b * a)
-      rw [QuotientGroup.eq]
-      change (a.1 * b.1)⁻¹ * (b.1 * a.1) ∈ gamma3 G
-      have h : (a.1 * b.1)⁻¹ * (b.1 * a.1) = comm b.1 a.1 := by simp only [comm]; group
-      exact h ▸ Subgroup.subset_closure ⟨b.1, b.2, a.1, trivial, rfl⟩ }
+    mul_comm := fun x y => Quotient.inductionOn₂' x y fun a b =>
+      have h : (a.1 * b.1)⁻¹ * (b.1 * a.1) = comm b.1 a.1 :=
+        (congrArg (· * (b.1 * a.1)) (mul_inv_rev a.1 b.1)).trans
+          (mul_assoc (b.1⁻¹ * a.1⁻¹) b.1 a.1).symm
+      have hmem : (a.1 * b.1)⁻¹ * (b.1 * a.1) ∈ gamma3 G :=
+        Eq.mpr (congrArg (· ∈ gamma3 G) h)
+          (Subgroup.subset_closure ⟨b.1, b.2, a.1, trivial, rfl⟩)
+      (QuotientGroup.eq (s := (gamma3 G).subgroupOf (gamma2 G)) (a := a * b) (b := b * a)).mpr
+        (Subgroup.mem_subgroupOf.mpr hmem) }
 
 /-- The elementary abelian quotient `W₁ = W / p W`. -/
 abbrev W1 (p : ℕ) (G : Type u) [Group G] : Type u :=
@@ -171,11 +175,13 @@ def DQuot (G : Type u) [Group G] (_hclass : gamma4 G = ⊥) : Type u :=
 instance instCommGroupDQuot (G : Type u) [Group G] (hclass : gamma4 G = ⊥) :
     CommGroup (DQuot G hclass) :=
   { (inferInstance : Group (gamma3 G)) with
-    mul_comm := fun a b => Subtype.ext (by
-      have h1 : comm a.1 b.1 ∈ gamma4 G := Subgroup.subset_closure ⟨a.1, a.2, b.1, trivial, rfl⟩
-      rw [hclass, Subgroup.mem_bot] at h1
-      calc a.1 * b.1 = b.1 * a.1 * comm a.1 b.1 := by simp only [comm]; group
-        _ = b.1 * a.1 := by rw [h1, mul_one]) }
+    mul_comm := fun a b =>
+      have h1 : comm a.1 b.1 = 1 :=
+        Subgroup.mem_bot.mp (hclass ▸ Subgroup.subset_closure ⟨a.1, a.2, b.1, trivial, rfl⟩)
+      have h2 : a.1 * b.1 = (a.1⁻¹ * b.1⁻¹)⁻¹ :=
+        eq_inv_of_mul_eq_one_right ((mul_assoc (a.1⁻¹ * b.1⁻¹) a.1 b.1).symm.trans h1)
+      Subtype.ext (h2.trans ((mul_inv_rev a.1⁻¹ b.1⁻¹).trans
+        (congrArg₂ HMul.hMul (inv_inv b.1) (inv_inv a.1)))) }
 
 /-- The elementary abelian quotient `D₁ = D / D^p`. -/
 abbrev D1 (p : ℕ) (G : Type u) [Group G] (hclass : gamma4 G = ⊥) : Type u :=
@@ -196,7 +202,7 @@ noncomputable def s2Rank (G : Type u) [Group G] : ℕ :=
   Module.finrank (ZMod 2) S
 
 /-- The induced `𝔽_p`-linear action map `Γ₁ : V₁ → Hom_{𝔽_p}(W₁, D₁)` sending
-`(g mod A V^p, a mod D A^p)` to `[a, g] mod D^p`. -/
+`((g mod A) mod pV, a mod D A^p)` to `[a, g] mod D^p`. -/
 def gamma1Map (p : ℕ) (G : Type u) [Group G] (hclass : gamma4 G = ⊥) :
     V1 p G →ₗ[ZMod p] (W1 p G →ₗ[ZMod p] D1 p G hclass) :=
   let commEq : ∀ a b : G, comm a b = ⁅a⁻¹, b⁻¹⁆ := fun a b =>
@@ -313,7 +319,6 @@ noncomputable def idFibreCard {k : ℕ} {G : Type*} [Group G] (w : FreeGroup (Fi
 
 /-- The discrete Heisenberg group `H₃(ℤ)` realized on `ℤ³` with
 `(x₁, y₁, z₁) * (x₂, y₂, z₂) = (x₁ + x₂, y₁ + y₂, z₁ + z₂ + x₁ * y₂)`. -/
-@[ext]
 structure Heis3 where
   /-- Superdiagonal `(1, 2)` entry. -/
   x : ℤ
@@ -326,23 +331,23 @@ instance instGroupHeis3 : Group Heis3 where
   one := ⟨0, 0, 0⟩
   mul a b := ⟨a.x + b.x, a.y + b.y, a.z + b.z + a.x * b.y⟩
   inv a := ⟨-a.x, -a.y, -a.z + a.x * a.y⟩
-  mul_assoc a b c := Heis3.ext
-    (by change (a.x + b.x) + c.x = a.x + (b.x + c.x); ring)
-    (by change (a.y + b.y) + c.y = a.y + (b.y + c.y); ring)
-    (by change (a.z + b.z + a.x * b.y) + c.z + (a.x + b.x) * c.y =
-          a.z + (b.z + c.z + b.x * c.y) + a.x * (b.y + c.y); ring)
-  one_mul a := Heis3.ext
-    (by change 0 + a.x = a.x; ring)
-    (by change 0 + a.y = a.y; ring)
-    (by change 0 + a.z + 0 * a.y = a.z; ring)
-  mul_one a := Heis3.ext
-    (by change a.x + 0 = a.x; ring)
-    (by change a.y + 0 = a.y; ring)
-    (by change a.z + 0 + a.x * 0 = a.z; ring)
-  inv_mul_cancel a := Heis3.ext
-    (by change -a.x + a.x = 0; ring)
-    (by change -a.y + a.y = 0; ring)
-    (by change (-a.z + a.x * a.y) + a.z + (-a.x) * a.y = 0; ring)
+  mul_assoc a b c := (congr (congr (congrArg Heis3.mk
+    (show (a.x + b.x) + c.x = a.x + (b.x + c.x) by ring))
+    (show (a.y + b.y) + c.y = a.y + (b.y + c.y) by ring))
+    (show (a.z + b.z + a.x * b.y) + c.z + (a.x + b.x) * c.y =
+      a.z + (b.z + c.z + b.x * c.y) + a.x * (b.y + c.y) by ring) :)
+  one_mul a := (congr (congr (congrArg Heis3.mk
+    (show 0 + a.x = a.x by ring))
+    (show 0 + a.y = a.y by ring))
+    (show 0 + a.z + 0 * a.y = a.z by ring) :)
+  mul_one a := (congr (congr (congrArg Heis3.mk
+    (show a.x + 0 = a.x by ring))
+    (show a.y + 0 = a.y by ring))
+    (show a.z + 0 + a.x * 0 = a.z by ring) :)
+  inv_mul_cancel a := (congr (congr (congrArg Heis3.mk
+    (show -a.x + a.x = 0 by ring))
+    (show -a.y + a.y = 0 by ring))
+    (show (-a.z + a.x * a.y) + a.z + (-a.x) * a.y = 0 by ring) :)
 
 /-- The commutator-exponent matrix `M(h) ∈ M_k(ℤ)` of `h ∈ F_k`, extracted via the
 class-2 Heisenberg projections `θ_{r, s} : F_k → H₃(ℤ)` sending `g_r ↦ (1, 0, 0)` and
@@ -402,10 +407,17 @@ structure Normalization {k : ℕ} (w : FreeGroup (Fin k)) where
   hTail : IsTripleCommProd tail
   /-- Congruence modulo `γ₄(F_k)` (with no `[x, v_i]` factors). -/
   hCong :
-    let gx := FreeGroup.of (naming ⟨0, by omega⟩)
-    let gu := fun i : Fin q => FreeGroup.of (naming ⟨1 + 2 * i.val, by omega⟩)
-    let gv := fun i : Fin q => FreeGroup.of (naming ⟨2 + 2 * i.val, by omega⟩)
-    let gz := fun j : Fin nu => FreeGroup.of (naming ⟨1 + 2 * q + j.val, by omega⟩)
+    let gx := FreeGroup.of (naming ⟨0,
+      Nat.add_pos_left (Nat.add_pos_left Nat.one_pos (2 * q)) nu⟩)
+    let gu := fun i : Fin q => FreeGroup.of (naming ⟨1 + 2 * i.val,
+      Nat.lt_add_right nu
+        (Nat.add_lt_add_left (Nat.mul_lt_mul_of_pos_left i.isLt Nat.two_pos) 1)⟩)
+    let gv := fun i : Fin q => FreeGroup.of (naming ⟨2 + 2 * i.val,
+      Nat.lt_add_right nu (Nat.lt_of_le_of_lt
+        (Nat.le_trans (Nat.le_of_eq (Nat.add_comm 2 (2 * i.val))) (Nat.mul_le_mul_left 2 i.isLt))
+        (Nat.lt_add_of_pos_left Nat.one_pos))⟩)
+    let gz := fun j : Fin nu => FreeGroup.of (naming ⟨1 + 2 * q + j.val,
+      Nat.add_lt_add_left j.isLt (1 + 2 * q)⟩)
     let nf := gx ^ n *
       (List.ofFn fun i : Fin q => comm gx (gu i) ^ b i).prod *
       (List.ofFn fun j : Fin nu => comm gx (gz j) ^ c j).prod *
@@ -474,7 +486,8 @@ noncomputable def rhoG (G : Type*) [Group G] (t : ℕ) : ℚ :=
   (Nat.card {u : Fin t → G // (⨆ i : Fin t, commElemSub (gamma2 G) (u i)) = gamma3 G} : ℚ) /
     (Nat.card (Fin t → G) : ℚ)
 
-/-- Minimum spanning length `t_min(Γ) := min {t ≥ 1 | ρ_t(Γ) > 0}`. -/
+/-- Minimum spanning length: `t_min(Γ)` is the least positive `t` with `ρ_t(Γ) > 0`, or `0` if none
+exists. -/
 noncomputable def tMin (p : ℕ) {V₁ W₁ D₁ : Type*}
     [AddCommGroup V₁] [Module (ZMod p) V₁]
     [AddCommGroup W₁] [Module (ZMod p) W₁]
@@ -488,7 +501,8 @@ def P_prob (p a m : ℕ) : ℚ :=
   else if a > m then 0
   else ∏ j ∈ Finset.range a, (1 - ((p : ℚ) ^ (m - j))⁻¹)
 
-/-- Sharp `w_eff ≥ 2` probability `Q_p(r, t) := (1 - p⁻ᵗ) P_p(r - 1, t)`.
+/-- The bound `Q_p(r, t) := (1 - p⁻ᵗ) P_p(r - 1, t)` of Theorem W3, used there for `r ≥ 2`,
+`w_eff ≥ 2` and `t ≥ 1`.
 (Matches `Q_p(1, t) = 1 - p⁻ᵗ` at `r = 1` and `Q_p(r, t) = 0` for `r ≥ 2, t < r - 1`.) -/
 def Q_prob (p r t : ℕ) : ℚ :=
   (1 - ((p : ℚ) ^ t)⁻¹) * P_prob p (r - 1) t
@@ -521,7 +535,7 @@ theorem lemma_N0_2 {k : ℕ} (hk : 1 ≤ k) (w : FreeGroup (Fin k)) :
       (∀ i j : Fin N.q, i.val ≤ j.val → N.e i ∣ N.e j) := by
   sorry
 
-/-- **Definition N0.3 (Fixed Step-1 Invariance):** For a fixed Step-1 residual word
+/-- **Definition N0.3 (Fixed Step-1 Invariance):** For a prime `p` and a fixed Step-1 residual word
 `w₁ ∈ γ₂(F_{m+1})` (not merely the choice of first generator `x`), let `A ∈ M_m(ℤ)` be the
 commutator matrix `commMat w₁` restricted to the remaining `m` generators `g_1, ..., g_m`.
 For any unimodular `P ∈ GL_m(ℤ)` putting `A` into alternating block-diagonal form with entries
@@ -552,8 +566,9 @@ theorem lemma_N0_4 {G : Type u} [Group G] (hclass : gamma4 G = ⊥) :
       (∀ d ∈ gamma3 G, comm d g = 1)) := by
   sorry
 
-/-- **Lemma W0.1:** Greedy span bound and rank-2 dichotomy for a spanning linear map
-`Γ : V₁ → Hom_{𝔽_p}(W₁, D₁)` with `r = dim D₁ ≥ 1`. -/
+/-- **Lemma W0.1:** Greedy span bound for a linear map `Γ : V₁ → Hom_{𝔽_p}(W₁, D₁)` with
+spanning image between finite `𝔽_p`-spaces and `r = dim D₁ ≥ 1`. If moreover `r ≥ 2` and
+`w_eff(Γ) ≥ 2`, then `m(Γ) ≥ 2` and `t_min(Γ) ≤ r - 1`. -/
 theorem lemma_W0_1 (p : ℕ) [Fact p.Prime] {V₁ : Type u} {W₁ : Type v} {D₁ : Type w}
     [AddCommGroup V₁] [Module (ZMod p) V₁] [Finite V₁]
     [AddCommGroup W₁] [Module (ZMod p) W₁] [Finite W₁]
@@ -587,8 +602,9 @@ theorem corollary_W0_3 (p : ℕ) [Fact p.Prime] {G : Type u} [Group G] [Finite G
     tMin p (gamma1Map p G hclass) ≤ dRank p G hclass - 1 := by
   sorry
 
-/-- **Theorem W1:** Universal exact sharp multi-letter `ρ_t` lower bound, with equality
-whenever `w_eff(Γ) = 1` (which also forces `h(Γ) = r`). -/
+/-- **Theorem W1:** For every linear map `Γ : V₁ → Hom_{𝔽_p}(W₁, D₁)` with spanning image between
+finite `𝔽_p`-spaces, `r = dim D₁` and every `t ≥ 0`, `P_p(r, t) ≤ P_p(min(r, h(Γ)), t) ≤ ρ_t(Γ)`.
+If `w_eff(Γ) = 1`, then `ρ_t(Γ) = P_p(r, t)` and `h(Γ) = r`. -/
 theorem theorem_W1 (p : ℕ) [Fact p.Prime] {V₁ : Type u} {W₁ : Type v} {D₁ : Type w}
     [AddCommGroup V₁] [Module (ZMod p) V₁] [Finite V₁]
     [AddCommGroup W₁] [Module (ZMod p) W₁] [Finite W₁]
@@ -602,7 +618,9 @@ theorem theorem_W1 (p : ℕ) [Fact p.Prime] {V₁ : Type u} {W₁ : Type v} {D�
       hCodim p Γ = Module.finrank (ZMod p) D₁) := by
   sorry
 
-/-- **Corollary W1.1:** Uniform lower bounds on `ρ_t(Γ)` for all `1 ≤ r ≤ t`. -/
+/-- **Corollary W1.1:** Uniform lower bounds on `ρ_t(Γ)` for every linear map
+`Γ : V₁ → Hom_{𝔽_p}(W₁, D₁)` with spanning image between finite `𝔽_p`-spaces and all `t` with
+`1 ≤ r ≤ t`, where `r = dim D₁`; the cases `p = 2` and `p ≥ 3` are separate. -/
 theorem corollary_W1_1 (p : ℕ) [Fact p.Prime] {V₁ : Type u} {W₁ : Type v} {D₁ : Type w}
     [AddCommGroup V₁] [Module (ZMod p) V₁] [Finite V₁]
     [AddCommGroup W₁] [Module (ZMod p) W₁] [Finite W₁]
@@ -623,8 +641,10 @@ theorem corollary_W1_1 (p : ℕ) [Fact p.Prime] {V₁ : Type u} {W₁ : Type v} 
       P_prob p (Module.finrank (ZMod p) D₁) (Module.finrank (ZMod p) D₁) ≤ rho p Γ t) := by
   sorry
 
-/-- **Theorem W2:** Power-letter quotient bound for a word `w ∈ F_k` (`k ≥ 1`) with a
-normalization having `p ∣ n` and `q₁ ≥ 1` unit residual pairs. When `ρ_{q₁} = 0`, both
+/-- **Theorem W2:** Power-letter quotient bound in every finite class-≤3 `p`-group with
+`r = dim_{𝔽_p}(D / D^p) ≥ 1`, for a word `w ∈ F_k` (`k ≥ 1`) with a normalization having `p ∣ n`
+and `q₁ ≥ 1` unit residual pairs. The first bound is for `p ≥ 3`, or `p = 2` and `4 ∣ n`; the
+second is for `p = 2` and `n ≡ 2 (mod 4)`. When `ρ_{q₁} = 0`, both
 inequalities hold trivially (`0 ≤ RHS`). -/
 theorem theorem_W2 (p : ℕ) [Fact p.Prime] {G : Type u} [Group G] [Finite G]
     (hpG : IsPGroup p G) (hclass : gamma4 G = ⊥) (hr : 1 ≤ dRank p G hclass)
@@ -647,8 +667,8 @@ theorem lemma_W3_0 (p : ℕ) [Fact p.Prime] {n : ℕ}
         (Nat.card (Fin n → ZMod p) : ℚ) := by
   sorry
 
-/-- **Theorem W3 (Lower Bound):** For every spanning linear map `Γ : V₁ → Hom_{𝔽_p}(W₁, D₁)`
-with `r = dim D₁ ≥ 2` and `w_eff(Γ) ≥ 2`, `ρ_t(Γ) ≥ Q_p(r, t)` for all `t ≥ 1`. -/
+/-- **Theorem W3 (Lower Bound):** For every linear map `Γ : V₁ → Hom_{𝔽_p}(W₁, D₁)` with
+spanning image between finite `𝔽_p`-spaces, with `r = dim D₁ ≥ 2` and `w_eff(Γ) ≥ 2`, `ρ_t(Γ) ≥ Q_p(r, t)` for all `t ≥ 1`. -/
 theorem theorem_W3 (p : ℕ) [Fact p.Prime] {V₁ : Type u} {W₁ : Type v} {D₁ : Type w}
     [AddCommGroup V₁] [Module (ZMod p) V₁] [Finite V₁]
     [AddCommGroup W₁] [Module (ZMod p) W₁] [Finite W₁]

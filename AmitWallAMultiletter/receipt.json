@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "AmitWallAMultiletter/Verify.lean",
-  "print_axioms_statements": 97,
+  "declarations_verified": 99,
+  "axioms_stdout_sha256": "59980c0f8823712e5952e0c671ec39a9402f10db2fdc4a799940c4a525c0f51c",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -89,7 +90,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 489,
+      "line": 502,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.P_prob",
       "snippet": "else ∏ j ∈ Finset.range a, (1 - ((p : ℚ) ^ (m - j))⁻¹)",
@@ -117,7 +118,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 494,
+      "line": 508,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.Q_prob",
       "snippet": "(1 - ((p : ℚ) ^ t)⁻¹) * P_prob p (r - 1) t",
@@ -183,7 +184,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 587,
+      "line": 602,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.corollary_W0_3",
       "snippet": "tMin p (gamma1Map p G hclass) ≤ dRank p G hclass - 1",
@@ -197,7 +198,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 613,
+      "line": 631,
       "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.corollary_W1_1",
       "snippet": "(1 : ℚ) / 4 < 147 / 512 ∧",
@@ -212,7 +213,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 618,
+      "line": 636,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.corollary_W1_1",
       "snippet": "(1 : ℚ) / 2 ≤ 1 - 1 / ((p : ℚ) - 1) ∧",
@@ -236,7 +237,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 312,
+      "line": 318,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.idFibreCard",
       "api": "Nat.card",
@@ -265,7 +266,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 565,
+      "line": 580,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.lemma_W0_1",
       "snippet": "tMin p Γ ≤ Module.finrank (ZMod p) D₁ - maxRank p Γ + 1) ∧",
@@ -279,7 +280,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 646,
+      "line": 666,
       "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.lemma_W3_0",
       "snippet": "(Nat.card {v : Fin n → ZMod p // evalQuad A v ≠ 0} : ℚ) /",
@@ -296,7 +297,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 646,
+      "line": 666,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.lemma_W3_0",
       "api": "Nat.card",
@@ -311,7 +312,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 645,
+      "line": 665,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.lemma_W3_0",
       "snippet": "(1 - (p : ℚ)⁻¹) ^ 2 ≤",
@@ -322,7 +323,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 461,
+      "line": 473,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.maxRank",
       "api": "sSup",
@@ -338,7 +339,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 469,
+      "line": 481,
       "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.rho",
       "snippet": "(Nat.card {u : Fin t → V₁ // (⨆ i : Fin t, LinearMap.range (Γ (u i))) = ⊤} : ℚ) /",
@@ -353,7 +354,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 469,
+      "line": 481,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.rho",
       "api": "Nat.card",
@@ -369,7 +370,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 474,
+      "line": 486,
       "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.rhoG",
       "snippet": "(Nat.card {u : Fin t → G // (⨆ i : Fin t, commElemSub (gamma2 G) (u i)) = gamma3 G} : ℚ) /",
@@ -384,7 +385,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 474,
+      "line": 486,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.rhoG",
       "api": "Nat.card",
@@ -400,7 +401,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 483,
+      "line": 496,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.tMin",
       "api": "sInf",
@@ -416,7 +417,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 687,
+      "line": 707,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
       "api": "Nat.card",
@@ -431,7 +432,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 686,
+      "line": 706,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
       "snippet": "(hN : ∃ N : Normalization w, dRank p G hclass - 1 ≤ unitPairs p N) :",
@@ -445,7 +446,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 677,
+      "line": 697,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
       "api": "Nat.card",
@@ -460,7 +461,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 677,
+      "line": 697,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
       "snippet": "(Nat.card G) ^ (k - 1) ≤ idFibreCard (G := G) w",
@@ -474,7 +475,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 576,
+      "line": 591,
       "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.theorem_W0_2",
       "snippet": "tMin p (gamma1Map p G hclass) ≤ dRank p G hclass - maxRank p (gamma1Map p G hclass) + 1 ∧",
@@ -488,7 +489,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 635,
+      "line": 655,
       "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.theorem_W2",
       "snippet": "(Nat.card G : ℚ) * ((idFibreCard (G := G) w : ℚ) / (Nat.card G : ℚ) ^ k)) ∧",
@@ -504,7 +505,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 635,
+      "line": 655,
       "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.theorem_W2",
       "api": "Nat.card",
@@ -549,807 +550,6 @@
     },
     "errors": []
   },
-  "target": "AmitWallAMultiletter",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "AmitWallAMultiletter/Sanity.lean",
-  "source_files": 9,
-  "sources_sha256": "87ba6ccf9b479e570468e31bc691a2194532c27e68567688d0f5e5edaaacf745",
-  "per_file_sha256": {
-    "AmitWallAMultiletter.lean": "4a3d47b482f57f341949566557b34e9d3175e227ff7998c3d278dae97b184983",
-    "AmitWallAMultiletter/Defs.lean": "54d3576ec965751cdea1628d39b04836b49bbf9b0ff93854695046e62ea77404",
-    "AmitWallAMultiletter/N0.lean": "a850d283a6840cc9baac88434f6a515eb2baea08416384c23d7d955f24900e3c",
-    "AmitWallAMultiletter/Sanity.lean": "786af0e5be0a83cffe7b99934a4f1e6173eeb0a2bd6b53033f2bf98f2fe31fd6",
-    "AmitWallAMultiletter/Verify.lean": "2ce54cf27f76a3f995c2a86ca950eef52535626b01d8b26c0d53fd3ea8e14167",
-    "AmitWallAMultiletter/W0.lean": "535172705706743a3b32f8e402ca196f960252891d6a491fd7599252f4ad6d9c",
-    "AmitWallAMultiletter/W1.lean": "40eca63fe9cf2785dbfa3f6a98b2642cb9667ec5bd8d4b47f15bfa32793f767a",
-    "AmitWallAMultiletter/W2.lean": "2b3c12750a88621854088b0e6173a21916417e99713fd6727eb421d453269e6a",
-    "AmitWallAMultiletter/W3.lean": "b31f839cb9f16fb0f9ef9dbedd9e8b08d2df51354c1190f01e494c5062c46bdd"
-  },
-  "inputs_sha256": {
-    "AmitWallAMultiletter/Verify.lean": "2ce54cf27f76a3f995c2a86ca950eef52535626b01d8b26c0d53fd3ea8e14167",
-    "AmitWallAMultiletter.lean": "4a3d47b482f57f341949566557b34e9d3175e227ff7998c3d278dae97b184983",
-    "AmitWallAMultiletter/Defs.lean": "54d3576ec965751cdea1628d39b04836b49bbf9b0ff93854695046e62ea77404",
-    "AmitWallAMultiletter/N0.lean": "a850d283a6840cc9baac88434f6a515eb2baea08416384c23d7d955f24900e3c",
-    "AmitWallAMultiletter/W0.lean": "535172705706743a3b32f8e402ca196f960252891d6a491fd7599252f4ad6d9c",
-    "AmitWallAMultiletter/W1.lean": "40eca63fe9cf2785dbfa3f6a98b2642cb9667ec5bd8d4b47f15bfa32793f767a",
-    "AmitWallAMultiletter/W2.lean": "2b3c12750a88621854088b0e6173a21916417e99713fd6727eb421d453269e6a",
-    "AmitWallAMultiletter/W3.lean": "b31f839cb9f16fb0f9ef9dbedd9e8b08d2df51354c1190f01e494c5062c46bdd",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "bbce88b2aac18eeebc890be5ec67b077b8d5a681348a66d07a06dff96a89a7ef"
-  },
-  "per_file_code_signatures": {
-    "AmitWallAMultiletter.lean": {
-      "code_sha256": "8a46f2b76e903504321fa656d1121c2e31cc763aa7e5d0a1df58b1ed780e44e5",
-      "code_lines": 7,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AmitWallAMultiletter/Defs.lean": {
-      "code_sha256": "294eb02162ee97017494230384b229afd883c1bde40363a34887bae64da1bc82",
-      "code_lines": 342,
-      "doc_slots": [
-        [
-          27,
-          false,
-          "mod_doc"
-        ],
-        [
-          31,
-          false,
-          "mod_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          39,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "mod_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          61,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ],
-        [
-          104,
-          false,
-          "decl_doc"
-        ],
-        [
-          106,
-          false,
-          "decl_doc"
-        ],
-        [
-          108,
-          false,
-          "decl_doc"
-        ],
-        [
-          110,
-          false,
-          "decl_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ],
-        [
-          217,
-          false,
-          "mod_doc"
-        ],
-        [
-          217,
-          false,
-          "decl_doc"
-        ],
-        [
-          219,
-          false,
-          "decl_doc"
-        ],
-        [
-          221,
-          false,
-          "decl_doc"
-        ],
-        [
-          223,
-          false,
-          "decl_doc"
-        ],
-        [
-          224,
-          false,
-          "decl_doc"
-        ],
-        [
-          225,
-          false,
-          "decl_doc"
-        ],
-        [
-          247,
-          false,
-          "decl_doc"
-        ],
-        [
-          252,
-          false,
-          "decl_doc"
-        ],
-        [
-          258,
-          false,
-          "decl_doc"
-        ],
-        [
-          261,
-          false,
-          "decl_doc"
-        ],
-        [
-          262,
-          false,
-          "decl_doc"
-        ],
-        [
-          263,
-          false,
-          "decl_doc"
-        ],
-        [
-          264,
-          false,
-          "decl_doc"
-        ],
-        [
-          265,
-          false,
-          "decl_doc"
-        ],
-        [
-          266,
-          false,
-          "decl_doc"
-        ],
-        [
-          267,
-          false,
-          "decl_doc"
-        ],
-        [
-          268,
-          false,
-          "decl_doc"
-        ],
-        [
-          269,
-          false,
-          "decl_doc"
-        ],
-        [
-          270,
-          false,
-          "decl_doc"
-        ],
-        [
-          271,
-          false,
-          "decl_doc"
-        ],
-        [
-          272,
-          false,
-          "decl_doc"
-        ],
-        [
-          273,
-          false,
-          "decl_doc"
-        ],
-        [
-          274,
-          false,
-          "decl_doc"
-        ],
-        [
-          285,
-          false,
-          "decl_doc"
-        ],
-        [
-          287,
-          false,
-          "mod_doc"
-        ],
-        [
-          287,
-          false,
-          "decl_doc"
-        ],
-        [
-          293,
-          false,
-          "decl_doc"
-        ],
-        [
-          299,
-          false,
-          "decl_doc"
-        ],
-        [
-          305,
-          false,
-          "decl_doc"
-        ],
-        [
-          311,
-          false,
-          "decl_doc"
-        ],
-        [
-          317,
-          false,
-          "decl_doc"
-        ],
-        [
-          324,
-          false,
-          "decl_doc"
-        ],
-        [
-          327,
-          false,
-          "decl_doc"
-        ],
-        [
-          333,
-          false,
-          "decl_doc"
-        ],
-        [
-          337,
-          false,
-          "decl_doc"
-        ],
-        [
-          339,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AmitWallAMultiletter/N0.lean": {
-      "code_sha256": "579a407de2f0c6507807f3643beebfd060f2e62f820a0aab176e0324a6511c24",
-      "code_lines": 2479,
-      "doc_slots": [
-        [
-          18,
-          false,
-          "mod_doc"
-        ],
-        [
-          21,
-          false,
-          "mod_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          113,
-          false,
-          "mod_doc"
-        ],
-        [
-          148,
-          false,
-          "mod_doc"
-        ],
-        [
-          492,
-          false,
-          "mod_doc"
-        ],
-        [
-          871,
-          false,
-          "mod_doc"
-        ],
-        [
-          1046,
-          false,
-          "mod_doc"
-        ],
-        [
-          1760,
-          false,
-          "mod_doc"
-        ],
-        [
-          1861,
-          false,
-          "mod_doc"
-        ],
-        [
-          2304,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AmitWallAMultiletter/Sanity.lean": {
-      "code_sha256": "32dd0791fb0c3a96484a654ebcc4c08e1016c8e4d0ebec9dfd76baadcc0ec712",
-      "code_lines": 820,
-      "doc_slots": [
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          16,
-          false,
-          "mod_doc"
-        ],
-        [
-          302,
-          false,
-          "mod_doc"
-        ],
-        [
-          334,
-          false,
-          "mod_doc"
-        ],
-        [
-          445,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AmitWallAMultiletter/Verify.lean": {
-      "code_sha256": "a9814be177953e9f2ff41f13d380f6584e6ce89cb1998b728d42fbab07e9da7e",
-      "code_lines": 99,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AmitWallAMultiletter/W0.lean": {
-      "code_sha256": "d748a2e05f142d557fca1e7d3020218a963d43339199d0c17b2c13929ace52be",
-      "code_lines": 910,
-      "doc_slots": [
-        [
-          23,
-          false,
-          "mod_doc"
-        ],
-        [
-          25,
-          false,
-          "mod_doc"
-        ],
-        [
-          150,
-          false,
-          "mod_doc"
-        ],
-        [
-          336,
-          false,
-          "mod_doc"
-        ],
-        [
-          336,
-          false,
-          "decl_doc"
-        ],
-        [
-          338,
-          false,
-          "decl_doc"
-        ],
-        [
-          340,
-          false,
-          "decl_doc"
-        ],
-        [
-          443,
-          false,
-          "decl_doc"
-        ],
-        [
-          588,
-          false,
-          "mod_doc"
-        ],
-        [
-          715,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AmitWallAMultiletter/W1.lean": {
-      "code_sha256": "886b932a01229ca28106469d48d2d69a455fd66685fd2af38b258adec6d1f369",
-      "code_lines": 887,
-      "doc_slots": [
-        [
-          21,
-          false,
-          "mod_doc"
-        ],
-        [
-          23,
-          false,
-          "mod_doc"
-        ],
-        [
-          170,
-          false,
-          "decl_doc"
-        ],
-        [
-          244,
-          false,
-          "mod_doc"
-        ],
-        [
-          322,
-          false,
-          "mod_doc"
-        ],
-        [
-          474,
-          false,
-          "mod_doc"
-        ],
-        [
-          759,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AmitWallAMultiletter/W2.lean": {
-      "code_sha256": "e8074f8701d0f392b591b0e3925c2e27e69e9706f9242263bd6426d2ed156c63",
-      "code_lines": 2097,
-      "doc_slots": [
-        [
-          29,
-          false,
-          "mod_doc"
-        ],
-        [
-          31,
-          false,
-          "mod_doc"
-        ],
-        [
-          256,
-          false,
-          "mod_doc"
-        ],
-        [
-          319,
-          false,
-          "decl_doc"
-        ],
-        [
-          357,
-          false,
-          "mod_doc"
-        ],
-        [
-          599,
-          false,
-          "mod_doc"
-        ],
-        [
-          695,
-          false,
-          "mod_doc"
-        ],
-        [
-          821,
-          false,
-          "mod_doc"
-        ],
-        [
-          1008,
-          false,
-          "decl_doc"
-        ],
-        [
-          1328,
-          false,
-          "decl_doc"
-        ],
-        [
-          1416,
-          false,
-          "mod_doc"
-        ],
-        [
-          1679,
-          false,
-          "mod_doc"
-        ],
-        [
-          1916,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AmitWallAMultiletter/W3.lean": {
-      "code_sha256": "9a2b859f76d94e3bbe90dbca2a99893fb1ea56601baacbe2f4203b8cb19b2dca",
-      "code_lines": 1490,
-      "doc_slots": [
-        [
-          25,
-          false,
-          "mod_doc"
-        ],
-        [
-          34,
-          false,
-          "mod_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          367,
-          false,
-          "mod_doc"
-        ],
-        [
-          685,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "bbce88b2aac18eeebc890be5ec67b077b8d5a681348a66d07a06dff96a89a7ef",
-    "lakefile.toml": "d909c3291b01d097c446a5ad5474e9afed5589760aa762bf9860708031c30410"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "AmitWallAMultiletter.Sanity.sanity_pos_pMulSub",
-      "AmitWallAMultiletter.Sanity.sanity_neg_HasSpanningImage",
-      "AmitWallAMultiletter.Sanity.sanity_pos_gamma1Map",
-      "AmitWallAMultiletter.Sanity.sanity_pos_comm",
-      "AmitWallAMultiletter.Sanity.sanity_neg_pTorsSub",
-      "AmitWallAMultiletter.Sanity.sanity_pos_rho",
-      "AmitWallAMultiletter.Sanity.sanity_pos_P_prob",
-      "AmitWallAMultiletter.Sanity.sanity_neg_commElemSub",
-      "AmitWallAMultiletter.Sanity.sanity_neg_Normalization",
-      "AmitWallAMultiletter.Sanity.sanity_pos_idFibreCard",
-      "AmitWallAMultiletter.Sanity.theorem_W1_nonvacuous",
-      "AmitWallAMultiletter.Sanity.lemma_N0_4_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_neg_mulNatHom",
-      "AmitWallAMultiletter.Sanity.sanity_neg_gamma3",
-      "AmitWallAMultiletter.Sanity.sanity_pos_mulNatHom",
-      "AmitWallAMultiletter.Sanity.sanity_pos_WQuot",
-      "AmitWallAMultiletter.Sanity.ulift_gamma4",
-      "AmitWallAMultiletter.Sanity.sanity_pos_IsTripleCommProd",
-      "AmitWallAMultiletter.Sanity.sanity_neg_commonKer",
-      "AmitWallAMultiletter.Sanity.sanity_neg_evalWord",
-      "AmitWallAMultiletter.Sanity.punit_gamma4",
-      "AmitWallAMultiletter.Sanity.sanity_pos_maxRank",
-      "AmitWallAMultiletter.Sanity.sanity_neg_maxRank",
-      "AmitWallAMultiletter.Sanity.sanity_neg_idFibreCard",
-      "AmitWallAMultiletter.Sanity.sanity_pos_commonKer",
-      "AmitWallAMultiletter.Sanity.sanity_neg_rhoG",
-      "AmitWallAMultiletter.Sanity.theorem_W2_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_pos_pTorsSub",
-      "AmitWallAMultiletter.Sanity.corollary_W1_1_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_neg_unitPairs",
-      "AmitWallAMultiletter.Sanity.sanity_pos_commMat",
-      "AmitWallAMultiletter.Sanity.sanity_neg_Heis3",
-      "AmitWallAMultiletter.Sanity.sanity_pos_rhoG",
-      "AmitWallAMultiletter.Sanity.sanity_neg_pMulSub",
-      "AmitWallAMultiletter.Sanity.theorem_T2_cor_W2_1_nonvacuous",
-      "AmitWallAMultiletter.Sanity.lemma_N0_1_mod_gamma4_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_neg_commMat",
-      "AmitWallAMultiletter.Sanity.sanity_neg_ModP",
-      "AmitWallAMultiletter.Sanity.sanity_neg_comm3",
-      "AmitWallAMultiletter.Sanity.sanity_neg_comm",
-      "AmitWallAMultiletter.Sanity.sanity_pos_Heis3",
-      "AmitWallAMultiletter.Sanity.sanity_pos_wEff",
-      "AmitWallAMultiletter.Sanity.d16_gamma4",
-      "AmitWallAMultiletter.Sanity.lemma_N0_2_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_pos_evalQuad",
-      "AmitWallAMultiletter.Sanity.lemma_W0_1_nonvacuous",
-      "AmitWallAMultiletter.Sanity.D16.ext",
-      "AmitWallAMultiletter.Sanity.sanity_neg_rho",
-      "AmitWallAMultiletter.Sanity.sanity_neg_altBlockMat",
-      "AmitWallAMultiletter.Sanity.sanity_pos_dRank",
-      "AmitWallAMultiletter.Sanity.theorem_W3_sharp_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_pos_gamma4",
-      "AmitWallAMultiletter.Sanity.sanity_neg_dRank",
-      "AmitWallAMultiletter.Sanity.sanity_pos_gamma2",
-      "AmitWallAMultiletter.Sanity.sanity_pos_evalWord",
-      "AmitWallAMultiletter.Sanity.D16.ext_iff",
-      "AmitWallAMultiletter.Sanity.sanity_pos_ModP",
-      "AmitWallAMultiletter.Sanity.theorem_W0_2_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_neg_gamma4",
-      "AmitWallAMultiletter.Sanity.sanity_neg_tMin",
-      "AmitWallAMultiletter.Sanity.sanity_pos_s2Rank",
-      "AmitWallAMultiletter.Sanity.sanity_neg_gamma1Map",
-      "AmitWallAMultiletter.Sanity.sanity_neg_evalQuad",
-      "AmitWallAMultiletter.Sanity.theorem_W3_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_pos_commSub",
-      "AmitWallAMultiletter.Sanity.corollary_W0_3_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_pos_commElemSub",
-      "AmitWallAMultiletter.Sanity.lemma_N0_1_aut_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_neg_DQuot",
-      "AmitWallAMultiletter.Sanity.sanity_pos_hCodim",
-      "AmitWallAMultiletter.Sanity.sanity_neg_vRank",
-      "AmitWallAMultiletter.Sanity.sanity_neg_hCodim",
-      "AmitWallAMultiletter.Sanity.sanity_neg_Q_prob",
-      "AmitWallAMultiletter.Sanity.sanity_neg_s2Rank",
-      "AmitWallAMultiletter.Sanity.theorem_T1_cor_W3_1_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_neg_commSub",
-      "AmitWallAMultiletter.Sanity.sanity_pos_Q_prob",
-      "AmitWallAMultiletter.Sanity.sanity_neg_gamma2",
-      "AmitWallAMultiletter.Sanity.sanity_neg_IsTripleCommProd",
-      "AmitWallAMultiletter.Sanity.sanity_neg_WQuot",
-      "AmitWallAMultiletter.Sanity.lemma_W3_0_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_pos_unitPairs",
-      "AmitWallAMultiletter.Sanity.sanity_pos_vRank",
-      "AmitWallAMultiletter.Sanity.sanity_pos_HasSpanningImage",
-      "AmitWallAMultiletter.Sanity.sanity_pos_DQuot",
-      "AmitWallAMultiletter.Sanity.sanity_pos_comm3",
-      "AmitWallAMultiletter.Sanity.sanity_pos_altBlockMat",
-      "AmitWallAMultiletter.Sanity.lemma_N0_3_invariance_nonvacuous",
-      "AmitWallAMultiletter.Sanity.sanity_pos_gamma3",
-      "AmitWallAMultiletter.Sanity.sanity_pos_tMin",
-      "AmitWallAMultiletter.Sanity.sanity_neg_wEff",
-      "AmitWallAMultiletter.Sanity.sanity_pos_Normalization",
-      "AmitWallAMultiletter.Sanity.sanity_neg_P_prob"
-    ],
-    "nonvacuous_witnesses": 16,
-    "positive_tests": 38,
-    "negative_tests": 35,
-    "errors": []
-  },
-  "declarations_verified": 97,
-  "axioms_stdout_sha256": "ed37fc22d288ffd2d507bf192ad6d52eb2e3331ed7c0b1e930d3a7a6b7d53997",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1449,9 +649,11 @@
       "AmitWallAMultiletter.toV1_surj": "∀ (p : Nat) (G : Type u) [inst : Group G], Function.Surjective (AmitWallAMultiletter.toV1 p G)",
       "AmitWallAMultiletter.toW1_surj": "∀ (p : Nat) (G : Type u) [inst : Group G], Function.Surjective (AmitWallAMultiletter.toW1 p G)",
       "AmitWallAMultiletter.triple_mem_gamma3": "∀ {k : Nat} {T : FreeGroup (Fin k)},   AmitWallAMultiletter.IsTripleCommProd T →     SetLike.instMembership.mem (AmitWallAMultiletter.gamma3 (FreeGroup (Fin k))) T",
+      "AmitWallAMultiletter.unitPairs_depends_on_letter": "Exists fun N₁ =>   Exists fun N₂ =>     And       (And (Eq N₁.phi (MulEquiv.refl (FreeGroup (Fin 3))))         (And (Eq (EquivLike.toFunLike.coe N₁.naming ⟨0, ⋯⟩) 0)           (And (Eq N₁.n 0)             (Eq               (EquivLike.toFunLike.coe Matrix.of fun i j =>                 AmitWallAMultiletter.commMat                   (EquivLike.toFunLike.coe N₁.phi (AmitWallAMultiletter.comm (FreeGroup.of 0) (FreeGroup.of 1))) i.succ                   j.succ)               0))))       (And         (And (Eq N₂.phi (FreeGroup.freeGroupCongr (Equiv.swap 0 2)))           (And (Eq (EquivLike.toFunLike.coe N₂.naming ⟨0, ⋯⟩) 0)             (And (Eq N₂.n 0)               (Eq                 (EquivLike.toFunLike.coe Matrix.of fun i j =>                   AmitWallAMultiletter.commMat                     (EquivLike.toFunLike.coe N₂.phi (AmitWallAMultiletter.comm (FreeGroup.of 0) (FreeGroup.of 1)))                     i.succ j.succ)                 (EquivLike.toFunLike.coe Matrix.of                   (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1) Matrix.vecEmpty))                     (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) Matrix.vecEmpty)))))))         (∀ (p : Nat),           Nat.Prime p → And (Eq (AmitWallAMultiletter.unitPairs p N₁) 0) (Eq (AmitWallAMultiletter.unitPairs p N₂) 1)))",
+      "AmitWallAMultiletter.unitPairs_depends_on_residual": "Exists fun φ =>   And     (And       (Eq (EquivLike.toFunLike.coe φ (FreeGroup.of 0))         (instHMul.hMul (FreeGroup.of 0) (AmitWallAMultiletter.comm (FreeGroup.of 1) (FreeGroup.of 2))))       (And (Eq (EquivLike.toFunLike.coe φ (FreeGroup.of 1)) (FreeGroup.of 1))         (Eq (EquivLike.toFunLike.coe φ (FreeGroup.of 2)) (FreeGroup.of 2))))     (And       (∀ (h : FreeGroup (Fin 3)),         Eq (MonoidHom.instFunLike.coe Abelianization.of (EquivLike.toFunLike.coe φ h))           (MonoidHom.instFunLike.coe Abelianization.of h))       (Exists fun N₁ =>         Exists fun N₂ =>           And (And (Eq N₁.phi (MulEquiv.refl (FreeGroup (Fin 3)))) (Eq N₁.n 1))             (And (And (Eq N₂.phi φ) (Eq N₂.n 1))               (∀ (p : Nat),                 Nat.Prime p →                   And (Eq (AmitWallAMultiletter.unitPairs p N₁) 0) (Eq (AmitWallAMultiletter.unitPairs p N₂) 1)))))",
       "AmitWallAMultiletter.vec_span_prob": "∀ (p : Nat) [inst : Fact (Nat.Prime p)] {V : Type u} [inst_1 : AddCommGroup V] [inst_2 : Module (ZMod p) V] [Finite V]   (t : Nat),   Eq     (instHDiv.hDiv (Nat.card (Subtype fun u => Eq (Submodule.span (ZMod p) (Set.range u)) Submodule.instTop.top)).cast       (Nat.card (Fin t → V)).cast)     (AmitWallAMultiletter.P_prob p (Module.finrank (ZMod p) V) t)"
     },
-    "verify_axiom_queries_count": 97,
+    "verify_axiom_queries_count": 99,
     "trusted_definition_surface": [
       "AmitWallAMultiletter.D1 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.DQuot (AmitWallAMultiletter.Defs)",
@@ -1459,7 +661,6 @@
       "AmitWallAMultiletter.HasSpanningImage._proof_1 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.HasSpanningImage._proof_2 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.Heis3 (AmitWallAMultiletter.Defs)",
-      "AmitWallAMultiletter.Heis3.ext (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.Heis3.mk (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.Heis3.x (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.Heis3.y (AmitWallAMultiletter.Defs)",
@@ -1469,6 +670,9 @@
       "AmitWallAMultiletter.Normalization (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.Normalization.e (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.Normalization.n (AmitWallAMultiletter.Defs)",
+      "AmitWallAMultiletter.Normalization.naming (AmitWallAMultiletter.Defs)",
+      "AmitWallAMultiletter.Normalization.nu (AmitWallAMultiletter.Defs)",
+      "AmitWallAMultiletter.Normalization.phi (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.Normalization.q (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.P_prob (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.Q_prob (AmitWallAMultiletter.Defs)",
@@ -1546,17 +750,17 @@
       "AmitWallAMultiletter.idFibreCard (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.instAddCommGroupModP (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.instCommGroupDQuot (AmitWallAMultiletter.Defs)",
-      "AmitWallAMultiletter.instCommGroupDQuot._proof_2 (AmitWallAMultiletter.Defs)",
+      "AmitWallAMultiletter.instCommGroupDQuot._proof_1 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.instCommGroupWQuot (AmitWallAMultiletter.Defs)",
-      "AmitWallAMultiletter.instCommGroupWQuot._proof_8 (AmitWallAMultiletter.Defs)",
+      "AmitWallAMultiletter.instCommGroupWQuot._proof_1 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.instGroupHeis3 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.instGroupHeis3._proof_1 (AmitWallAMultiletter.Defs)",
-      "AmitWallAMultiletter.instGroupHeis3._proof_10 (AmitWallAMultiletter.Defs)",
-      "AmitWallAMultiletter.instGroupHeis3._proof_11 (AmitWallAMultiletter.Defs)",
-      "AmitWallAMultiletter.instGroupHeis3._proof_12 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.instGroupHeis3._proof_13 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.instGroupHeis3._proof_14 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.instGroupHeis3._proof_15 (AmitWallAMultiletter.Defs)",
+      "AmitWallAMultiletter.instGroupHeis3._proof_16 (AmitWallAMultiletter.Defs)",
+      "AmitWallAMultiletter.instGroupHeis3._proof_17 (AmitWallAMultiletter.Defs)",
+      "AmitWallAMultiletter.instGroupHeis3._proof_18 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.instGroupHeis3._proof_19 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.instGroupHeis3._proof_2 (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.instGroupHeis3._proof_20 (AmitWallAMultiletter.Defs)",
@@ -1597,14 +801,15 @@
       "AmitWallAMultiletter.toV1 (AmitWallAMultiletter.W0)",
       "AmitWallAMultiletter.toW1 (AmitWallAMultiletter.W0)",
       "AmitWallAMultiletter.unitPairs (AmitWallAMultiletter.Defs)",
+      "AmitWallAMultiletter.unitPairs_depends_on_letter._proof_2 (AmitWallAMultiletter.N0Examples)",
       "AmitWallAMultiletter.vRank (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.wEff (AmitWallAMultiletter.Defs)",
       "AmitWallAMultiletter.wEff._proof_1 (AmitWallAMultiletter.Defs)"
     ],
-    "custom_definition_count": 147,
-    "spec_comparator_checked": 70,
+    "custom_definition_count": 150,
+    "spec_comparator_checked": 161,
     "spec_comparator_theorems_checked": 16,
-    "spec_comparator_definitions_checked": 54,
+    "spec_comparator_definitions_checked": 145,
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -1768,7 +973,6 @@
       "AmitWallAMultiletter.Heis3.mk",
       "AmitWallAMultiletter.Heis3",
       "AmitWallAMultiletter.instGroupHeis3",
-      "AmitWallAMultiletter.Heis3.ext",
       "AmitWallAMultiletter.wEff",
       "AmitWallAMultiletter.commonKer",
       "AmitWallAMultiletter.maxRank",
@@ -3712,5 +2916,835 @@
         "AmitWallAMultiletter.Sanity.sanity_neg_wEff"
       ]
     }
+  },
+  "target": "AmitWallAMultiletter",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "AmitWallAMultiletter/Sanity.lean",
+  "source_files": 10,
+  "sources_sha256": "bbc0efcd62f0dc514d0e3744955feda2f71a85d469e3d681b69335a309d97844",
+  "per_file_sha256": {
+    "AmitWallAMultiletter.lean": "926cb436e2ce5e46d1a71ae9884084e7c4df17f229cd56d4ca64873054171a18",
+    "AmitWallAMultiletter/Defs.lean": "36c711ef42fe550c73cd8af7103d06b03e4bf8b4dbc0bb5397c6efaf236e7721",
+    "AmitWallAMultiletter/N0.lean": "59d6007c8c91f77ae843de841e0e73ed26b50fcf21ab87bce956a6b4e491c28e",
+    "AmitWallAMultiletter/N0Examples.lean": "7cdb2ec9d2e4536e6a0f82d7b2023c076ce560860368054566ef2fe7b75e9fb2",
+    "AmitWallAMultiletter/Sanity.lean": "786af0e5be0a83cffe7b99934a4f1e6173eeb0a2bd6b53033f2bf98f2fe31fd6",
+    "AmitWallAMultiletter/Verify.lean": "7399c84e218123f92ef20eb708be97cfb86332ce209262331b48f8c9889dd179",
+    "AmitWallAMultiletter/W0.lean": "b632d06a414801f78cc275f723ceb5c8bf4f26122918dfe8c9be9221932abee6",
+    "AmitWallAMultiletter/W1.lean": "7a238898a55cd0a531b5354e5e806c4a946468ac11d30ad11efa0755e45a52f7",
+    "AmitWallAMultiletter/W2.lean": "ced4880226566eb0bded7bb785d9f25699eadb065b8220395670f7569b263f91",
+    "AmitWallAMultiletter/W3.lean": "0746623801f9aed2108c0cf230b09ce59bcec172e62e489910ae1b2cc1475810"
+  },
+  "inputs_sha256": {
+    "AmitWallAMultiletter/Verify.lean": "7399c84e218123f92ef20eb708be97cfb86332ce209262331b48f8c9889dd179",
+    "AmitWallAMultiletter.lean": "926cb436e2ce5e46d1a71ae9884084e7c4df17f229cd56d4ca64873054171a18",
+    "AmitWallAMultiletter/Defs.lean": "36c711ef42fe550c73cd8af7103d06b03e4bf8b4dbc0bb5397c6efaf236e7721",
+    "AmitWallAMultiletter/N0.lean": "59d6007c8c91f77ae843de841e0e73ed26b50fcf21ab87bce956a6b4e491c28e",
+    "AmitWallAMultiletter/N0Examples.lean": "7cdb2ec9d2e4536e6a0f82d7b2023c076ce560860368054566ef2fe7b75e9fb2",
+    "AmitWallAMultiletter/W0.lean": "b632d06a414801f78cc275f723ceb5c8bf4f26122918dfe8c9be9221932abee6",
+    "AmitWallAMultiletter/W1.lean": "7a238898a55cd0a531b5354e5e806c4a946468ac11d30ad11efa0755e45a52f7",
+    "AmitWallAMultiletter/W2.lean": "ced4880226566eb0bded7bb785d9f25699eadb065b8220395670f7569b263f91",
+    "AmitWallAMultiletter/W3.lean": "0746623801f9aed2108c0cf230b09ce59bcec172e62e489910ae1b2cc1475810",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "bbce88b2aac18eeebc890be5ec67b077b8d5a681348a66d07a06dff96a89a7ef"
+  },
+  "per_file_code_signatures": {
+    "AmitWallAMultiletter.lean": {
+      "code_sha256": "4e9a8583e4214c9a6700fd3f28e49a577ddbe59159cc9ed7e939fdd43c3f8556",
+      "code_lines": 8,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmitWallAMultiletter/Defs.lean": {
+      "code_sha256": "e87551ff7331b98b5ddf0576ab6aaeec0d1185be636b70f797df68f92fe0bbea",
+      "code_lines": 352,
+      "doc_slots": [
+        [
+          27,
+          false,
+          "mod_doc"
+        ],
+        [
+          31,
+          false,
+          "mod_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "mod_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "mod_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          250,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          265,
+          false,
+          "decl_doc"
+        ],
+        [
+          266,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          268,
+          false,
+          "decl_doc"
+        ],
+        [
+          269,
+          false,
+          "decl_doc"
+        ],
+        [
+          270,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ],
+        [
+          277,
+          false,
+          "decl_doc"
+        ],
+        [
+          295,
+          false,
+          "decl_doc"
+        ],
+        [
+          297,
+          false,
+          "mod_doc"
+        ],
+        [
+          297,
+          false,
+          "decl_doc"
+        ],
+        [
+          303,
+          false,
+          "decl_doc"
+        ],
+        [
+          309,
+          false,
+          "decl_doc"
+        ],
+        [
+          315,
+          false,
+          "decl_doc"
+        ],
+        [
+          321,
+          false,
+          "decl_doc"
+        ],
+        [
+          327,
+          false,
+          "decl_doc"
+        ],
+        [
+          334,
+          false,
+          "decl_doc"
+        ],
+        [
+          337,
+          false,
+          "decl_doc"
+        ],
+        [
+          343,
+          false,
+          "decl_doc"
+        ],
+        [
+          347,
+          false,
+          "decl_doc"
+        ],
+        [
+          349,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmitWallAMultiletter/N0.lean": {
+      "code_sha256": "68dee6e8c56c4bb9468dc4235dd93de79ba817518f3c0e8eab0f2a9f8218d44c",
+      "code_lines": 2482,
+      "doc_slots": [
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "mod_doc"
+        ],
+        [
+          148,
+          false,
+          "mod_doc"
+        ],
+        [
+          492,
+          false,
+          "mod_doc"
+        ],
+        [
+          874,
+          false,
+          "mod_doc"
+        ],
+        [
+          1049,
+          false,
+          "mod_doc"
+        ],
+        [
+          1763,
+          false,
+          "mod_doc"
+        ],
+        [
+          1864,
+          false,
+          "mod_doc"
+        ],
+        [
+          2307,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmitWallAMultiletter/N0Examples.lean": {
+      "code_sha256": "9c9e5ef51774de97cfd1d5f392d9d0d981ac47f752a9766e17d50b96aaa7b8e8",
+      "code_lines": 84,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmitWallAMultiletter/Sanity.lean": {
+      "code_sha256": "32dd0791fb0c3a96484a654ebcc4c08e1016c8e4d0ebec9dfd76baadcc0ec712",
+      "code_lines": 820,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          302,
+          false,
+          "mod_doc"
+        ],
+        [
+          334,
+          false,
+          "mod_doc"
+        ],
+        [
+          445,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmitWallAMultiletter/Verify.lean": {
+      "code_sha256": "607837ce264153870de202b9975a9fa77474a4fb724954561448a6a1662e1980",
+      "code_lines": 101,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmitWallAMultiletter/W0.lean": {
+      "code_sha256": "d748a2e05f142d557fca1e7d3020218a963d43339199d0c17b2c13929ace52be",
+      "code_lines": 910,
+      "doc_slots": [
+        [
+          23,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          150,
+          false,
+          "mod_doc"
+        ],
+        [
+          336,
+          false,
+          "mod_doc"
+        ],
+        [
+          336,
+          false,
+          "decl_doc"
+        ],
+        [
+          338,
+          false,
+          "decl_doc"
+        ],
+        [
+          340,
+          false,
+          "decl_doc"
+        ],
+        [
+          443,
+          false,
+          "decl_doc"
+        ],
+        [
+          588,
+          false,
+          "mod_doc"
+        ],
+        [
+          715,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmitWallAMultiletter/W1.lean": {
+      "code_sha256": "886b932a01229ca28106469d48d2d69a455fd66685fd2af38b258adec6d1f369",
+      "code_lines": 887,
+      "doc_slots": [
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "mod_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "mod_doc"
+        ],
+        [
+          322,
+          false,
+          "mod_doc"
+        ],
+        [
+          474,
+          false,
+          "mod_doc"
+        ],
+        [
+          759,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmitWallAMultiletter/W2.lean": {
+      "code_sha256": "e8074f8701d0f392b591b0e3925c2e27e69e9706f9242263bd6426d2ed156c63",
+      "code_lines": 2097,
+      "doc_slots": [
+        [
+          29,
+          false,
+          "mod_doc"
+        ],
+        [
+          31,
+          false,
+          "mod_doc"
+        ],
+        [
+          256,
+          false,
+          "mod_doc"
+        ],
+        [
+          319,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "mod_doc"
+        ],
+        [
+          599,
+          false,
+          "mod_doc"
+        ],
+        [
+          695,
+          false,
+          "mod_doc"
+        ],
+        [
+          821,
+          false,
+          "mod_doc"
+        ],
+        [
+          1008,
+          false,
+          "decl_doc"
+        ],
+        [
+          1328,
+          false,
+          "decl_doc"
+        ],
+        [
+          1416,
+          false,
+          "mod_doc"
+        ],
+        [
+          1679,
+          false,
+          "mod_doc"
+        ],
+        [
+          1916,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmitWallAMultiletter/W3.lean": {
+      "code_sha256": "9a2b859f76d94e3bbe90dbca2a99893fb1ea56601baacbe2f4203b8cb19b2dca",
+      "code_lines": 1490,
+      "doc_slots": [
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          34,
+          false,
+          "mod_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          367,
+          false,
+          "mod_doc"
+        ],
+        [
+          685,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "bbce88b2aac18eeebc890be5ec67b077b8d5a681348a66d07a06dff96a89a7ef",
+    "lakefile.toml": "d909c3291b01d097c446a5ad5474e9afed5589760aa762bf9860708031c30410"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "AmitWallAMultiletter.Sanity.sanity_pos_pMulSub",
+      "AmitWallAMultiletter.Sanity.sanity_neg_HasSpanningImage",
+      "AmitWallAMultiletter.Sanity.sanity_pos_gamma1Map",
+      "AmitWallAMultiletter.Sanity.sanity_pos_comm",
+      "AmitWallAMultiletter.Sanity.sanity_neg_pTorsSub",
+      "AmitWallAMultiletter.Sanity.sanity_pos_rho",
+      "AmitWallAMultiletter.Sanity.sanity_pos_P_prob",
+      "AmitWallAMultiletter.Sanity.sanity_neg_commElemSub",
+      "AmitWallAMultiletter.Sanity.sanity_neg_Normalization",
+      "AmitWallAMultiletter.Sanity.sanity_pos_idFibreCard",
+      "AmitWallAMultiletter.Sanity.theorem_W1_nonvacuous",
+      "AmitWallAMultiletter.Sanity.lemma_N0_4_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_neg_mulNatHom",
+      "AmitWallAMultiletter.Sanity.sanity_neg_gamma3",
+      "AmitWallAMultiletter.Sanity.sanity_pos_mulNatHom",
+      "AmitWallAMultiletter.Sanity.sanity_pos_WQuot",
+      "AmitWallAMultiletter.Sanity.ulift_gamma4",
+      "AmitWallAMultiletter.Sanity.sanity_pos_IsTripleCommProd",
+      "AmitWallAMultiletter.Sanity.sanity_neg_commonKer",
+      "AmitWallAMultiletter.Sanity.sanity_neg_evalWord",
+      "AmitWallAMultiletter.Sanity.punit_gamma4",
+      "AmitWallAMultiletter.Sanity.sanity_pos_maxRank",
+      "AmitWallAMultiletter.Sanity.sanity_neg_maxRank",
+      "AmitWallAMultiletter.Sanity.sanity_neg_idFibreCard",
+      "AmitWallAMultiletter.Sanity.sanity_pos_commonKer",
+      "AmitWallAMultiletter.Sanity.sanity_neg_rhoG",
+      "AmitWallAMultiletter.Sanity.theorem_W2_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_pos_pTorsSub",
+      "AmitWallAMultiletter.Sanity.corollary_W1_1_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_neg_unitPairs",
+      "AmitWallAMultiletter.Sanity.sanity_pos_commMat",
+      "AmitWallAMultiletter.Sanity.sanity_neg_Heis3",
+      "AmitWallAMultiletter.Sanity.sanity_pos_rhoG",
+      "AmitWallAMultiletter.Sanity.sanity_neg_pMulSub",
+      "AmitWallAMultiletter.Sanity.theorem_T2_cor_W2_1_nonvacuous",
+      "AmitWallAMultiletter.Sanity.lemma_N0_1_mod_gamma4_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_neg_commMat",
+      "AmitWallAMultiletter.Sanity.sanity_neg_ModP",
+      "AmitWallAMultiletter.Sanity.sanity_neg_comm3",
+      "AmitWallAMultiletter.Sanity.sanity_neg_comm",
+      "AmitWallAMultiletter.Sanity.sanity_pos_Heis3",
+      "AmitWallAMultiletter.Sanity.sanity_pos_wEff",
+      "AmitWallAMultiletter.Sanity.d16_gamma4",
+      "AmitWallAMultiletter.Sanity.lemma_N0_2_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_pos_evalQuad",
+      "AmitWallAMultiletter.Sanity.lemma_W0_1_nonvacuous",
+      "AmitWallAMultiletter.Sanity.D16.ext",
+      "AmitWallAMultiletter.Sanity.sanity_neg_rho",
+      "AmitWallAMultiletter.Sanity.sanity_neg_altBlockMat",
+      "AmitWallAMultiletter.Sanity.sanity_pos_dRank",
+      "AmitWallAMultiletter.Sanity.theorem_W3_sharp_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_pos_gamma4",
+      "AmitWallAMultiletter.Sanity.sanity_neg_dRank",
+      "AmitWallAMultiletter.Sanity.sanity_pos_gamma2",
+      "AmitWallAMultiletter.Sanity.sanity_pos_evalWord",
+      "AmitWallAMultiletter.Sanity.D16.ext_iff",
+      "AmitWallAMultiletter.Sanity.sanity_pos_ModP",
+      "AmitWallAMultiletter.Sanity.theorem_W0_2_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_neg_gamma4",
+      "AmitWallAMultiletter.Sanity.sanity_neg_tMin",
+      "AmitWallAMultiletter.Sanity.sanity_pos_s2Rank",
+      "AmitWallAMultiletter.Sanity.sanity_neg_gamma1Map",
+      "AmitWallAMultiletter.Sanity.sanity_neg_evalQuad",
+      "AmitWallAMultiletter.Sanity.theorem_W3_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_pos_commSub",
+      "AmitWallAMultiletter.Sanity.corollary_W0_3_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_pos_commElemSub",
+      "AmitWallAMultiletter.Sanity.lemma_N0_1_aut_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_neg_DQuot",
+      "AmitWallAMultiletter.Sanity.sanity_pos_hCodim",
+      "AmitWallAMultiletter.Sanity.sanity_neg_vRank",
+      "AmitWallAMultiletter.Sanity.sanity_neg_hCodim",
+      "AmitWallAMultiletter.Sanity.sanity_neg_Q_prob",
+      "AmitWallAMultiletter.Sanity.sanity_neg_s2Rank",
+      "AmitWallAMultiletter.Sanity.theorem_T1_cor_W3_1_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_neg_commSub",
+      "AmitWallAMultiletter.Sanity.sanity_pos_Q_prob",
+      "AmitWallAMultiletter.Sanity.sanity_neg_gamma2",
+      "AmitWallAMultiletter.Sanity.sanity_neg_IsTripleCommProd",
+      "AmitWallAMultiletter.Sanity.sanity_neg_WQuot",
+      "AmitWallAMultiletter.Sanity.lemma_W3_0_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_pos_unitPairs",
+      "AmitWallAMultiletter.Sanity.sanity_pos_vRank",
+      "AmitWallAMultiletter.Sanity.sanity_pos_HasSpanningImage",
+      "AmitWallAMultiletter.Sanity.sanity_pos_DQuot",
+      "AmitWallAMultiletter.Sanity.sanity_pos_comm3",
+      "AmitWallAMultiletter.Sanity.sanity_pos_altBlockMat",
+      "AmitWallAMultiletter.Sanity.lemma_N0_3_invariance_nonvacuous",
+      "AmitWallAMultiletter.Sanity.sanity_pos_gamma3",
+      "AmitWallAMultiletter.Sanity.sanity_pos_tMin",
+      "AmitWallAMultiletter.Sanity.sanity_neg_wEff",
+      "AmitWallAMultiletter.Sanity.sanity_pos_Normalization",
+      "AmitWallAMultiletter.Sanity.sanity_neg_P_prob"
+    ],
+    "nonvacuous_witnesses": 16,
+    "positive_tests": 38,
+    "negative_tests": 35,
+    "errors": []
   }
 }

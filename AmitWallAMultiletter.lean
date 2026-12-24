@@ -7,6 +7,7 @@ module
 
 public import AmitWallAMultiletter.Defs
 public import AmitWallAMultiletter.N0
+public import AmitWallAMultiletter.N0Examples
 public import AmitWallAMultiletter.W0
 public import AmitWallAMultiletter.W1
 public import AmitWallAMultiletter.W3

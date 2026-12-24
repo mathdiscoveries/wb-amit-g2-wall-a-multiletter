@@ -33,6 +33,11 @@ import Mathlib.Tactic.Ring
 /-!
 # Lemma W3.0 and Theorem W3: Quadratic Nonzero Density and Sharp `w_eff ≥ 2` Bound
 
+`lemma_W3_0` is for homogeneous quadratics over `𝔽_p` that are not identically zero as functions.
+`theorem_W3` gives `ρ_t(Γ) ≥ Q_p(r, t)` for linear maps `Γ` with spanning image between finite
+`𝔽_p`-spaces when `r ≥ 2`, `w_eff(Γ) ≥ 2` and `t ≥ 1`. `theorem_W3_sharp` gives, for every prime
+`p`, `r ≥ 2` and `t ≥ 1`, one abstract linear map with `w_eff = 2` attaining equality.
+
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 -/
 

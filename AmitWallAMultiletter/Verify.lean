@@ -8,7 +8,7 @@ module
 public import AmitWallAMultiletter
 
 /-!
-# Axiom Audit (97 Explicitly Written Public Theorems and Lemmas, Including All 16 Compared Theorems)
+# Axiom Audit (99 Explicitly Written Public Theorems and Lemmas, Including All 16 Compared Theorems)
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 -/
@@ -109,4 +109,6 @@ Generated and checked by AI systems. No human mathematician has yet refereed the
 #print axioms AmitWallAMultiletter.toV1_surj
 #print axioms AmitWallAMultiletter.toW1_surj
 #print axioms AmitWallAMultiletter.triple_mem_gamma3
+#print axioms AmitWallAMultiletter.unitPairs_depends_on_letter
+#print axioms AmitWallAMultiletter.unitPairs_depends_on_residual
 #print axioms AmitWallAMultiletter.vec_span_prob

@@ -1,412 +1,413 @@
 {
   "schema_version": 2,
-  "target": "AmitWallAMultiletter",
-  "sources_sha256": "87ba6ccf9b479e570468e31bc691a2194532c27e68567688d0f5e5edaaacf745",
-  "external_hypotheses": [],
-  "open_problems": [],
-  "verdict": "PASS",
-  "blocking_reds": 0,
+  "discipline": "pure-math",
+  "sources_sha256": "bbc0efcd62f0dc514d0e3744955feda2f71a85d469e3d681b69335a309d97844",
+  "scope": {
+    "axiom_reports": 99,
+    "specification_definitions": 145,
+    "compared_theorems": 16,
+    "supporting": 83,
+    "note": "Verify.lean queries the 16 compared theorems and 83 additional named results. Among the 16 claims, 2 are main and 14 supporting. The comparator separately checked 145 specification definitions, including generated declarations. The packet lists 46 definitions and instances. Other helpers such as jacobi_gamma1 and w2_average_bound have no standalone #print axioms query."
+  },
   "claims": [
     {
+      "id": "C1",
       "claim_id": "C1",
       "is_main": false,
-      "lean_theorem": "AmitWallAMultiletter.lemma_N0_1_aut",
       "informal_statement": "Automorphisms `φ ∈ Aut(F_k)` preserve `N_{w, G}(1)` on every finite group `G`.",
+      "lean_theorem": "AmitWallAMultiletter.lemma_N0_1_aut",
       "lean_statement_sha256": "90b3c9c6f24041d5301d40ebc3f5e465bbc77c39befc44fa38f06b5d76fb690a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.lemma_N0_1_aut_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "Precomposition by a free-group automorphism gives a bijection on assignments solving the identity equation. No class or prime hypothesis is added."
     },
     {
+      "id": "C2",
       "claim_id": "C2",
       "is_main": false,
-      "lean_theorem": "AmitWallAMultiletter.lemma_N0_1_mod_gamma4",
       "informal_statement": "On every finite group `G` with `gamma4 G = ⊥`, if `w * w'⁻¹ ∈ gamma4 (F_k)` then `N_{w, G}(1) = N_{w', G}(1)`.",
+      "lean_theorem": "AmitWallAMultiletter.lemma_N0_1_mod_gamma4",
       "lean_statement_sha256": "a2ad29092ff0caca7fe9aee9d4d05b5ec37b540ba88c9c508dade06160e008dc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.lemma_N0_1_mod_gamma4_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "The exact difference word belongs to the fourth lower central subgroup. Evaluation in any finite group of class at most three kills it pointwise."
     },
     {
+      "id": "C3",
       "claim_id": "C3",
       "is_main": false,
-      "lean_theorem": "AmitWallAMultiletter.lemma_N0_2",
       "informal_statement": "Every word `w ∈ F_k` (`k ≥ 1`) admits a `Normalization w` with `0 ≤ N.n`, `0 < N.e i` for all `i`, and `N.e i ∣ N.e j` for `i ≤ j` (alternating Smith normal form with pair orientation and no `[x, v_i]` terms).",
+      "lean_theorem": "AmitWallAMultiletter.lemma_N0_2",
       "lean_statement_sha256": "1356f1aee1ad6fc55d42a179119ea71e4e1854aa452c8796dd90ea1c3da63e95",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.lemma_N0_2_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "The same normalization satisfies the sign and divisibility clauses. Its ordered product has no weight-two x-v term. The signed b and c coefficients are unrestricted."
     },
     {
+      "id": "C4",
       "claim_id": "C4",
       "is_main": false,
-      "lean_theorem": "AmitWallAMultiletter.lemma_N0_3_invariance",
       "informal_statement": "For a fixed Step-1 residual word `w₁ ∈ gamma2 (F_{m+1})` (not merely the choice of first generator `x`) and any unimodular `P ∈ GL_m(ℤ)` (`IsUnit P.det`) satisfying `P A Pᵀ = altBlockMat m q e` (`2 q ≤ m`) for the restricted commutator matrix `A` on the last `m` letters, `2 * |{i | ¬ p ∣ e i}| = rank_{𝔽_p}(A mod p)`.",
+      "lean_theorem": "AmitWallAMultiletter.lemma_N0_3_invariance",
       "lean_statement_sha256": "2239586983f1e8fc76e7567bc9038b62491402fc0f3bc698aaa27093b49ccce3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.lemma_N0_3_invariance_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "The successor submatrix fixes the residual word and drops the first generator. Each block with a unit coefficient contributes two to rank even in characteristic two."
     },
     {
+      "id": "C5",
       "claim_id": "C5",
       "is_main": false,
-      "lean_theorem": "AmitWallAMultiletter.lemma_N0_4",
       "informal_statement": "In every group `G` with `gamma4 G = ⊥`: `gamma3 G` is central; `gamma2 G` is abelian; `comm3` is invariant under right-multiplying any argument by elements of `gamma2 G`; for `a ∈ gamma2 G` and `e : ℤ`, `comm u (v * a) = comm u v * comm u a`, `comm u a` is central, and `comm u (v * a) ^ e = comm u v ^ e * comm u a ^ e`; and for fixed `g : G`, `a ↦ comm a g` is a homomorphism on `gamma2 G` vanishing on `gamma3 G`.",
+      "lean_theorem": "AmitWallAMultiletter.lemma_N0_4",
       "lean_statement_sha256": "36b364fa42ee87b12c6ce5688818e1a08eb99e2357a360f18558ff09311a8e99",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.lemma_N0_4_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "All five clauses hold under the class bound alone. Simultaneous right shifts include a shift in just one place. Commutator membership in the third layer follows from its generators."
     },
     {
+      "id": "C6",
       "claim_id": "C6",
       "is_main": false,
-      "lean_theorem": "AmitWallAMultiletter.lemma_W0_1",
       "informal_statement": "For every `Γ : V₁ →ₗ[𝔽_p] (W₁ →ₗ[𝔽_p] D₁)` between finite-dimensional `𝔽_p`-spaces with `HasSpanningImage Γ` and `r = dim D₁ ≥ 1`: (1) `1 ≤ tMin p Γ`, `0 < rho p Γ (tMin p Γ)`, `r ≤ tMin p Γ * maxRank p Γ`, and `tMin p Γ ≤ r - maxRank p Γ + 1`; (2) if `r ≥ 2` and `wEff p Γ ≥ 2`, then `maxRank p Γ ≥ 2` and `tMin p Γ ≤ r - 1`.",
+      "lean_theorem": "AmitWallAMultiletter.lemma_W0_1",
       "lean_statement_sha256": "0c2bbe67c41c19c3d24a34e8120d39f5f379212647646af580412ec9c1c45ac6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.lemma_W0_1_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "The positive minimum is attained. The dimension and greedy inequalities and both conditional improvements hold for the stated finite spaces."
     },
     {
+      "id": "C7",
       "claim_id": "C7",
       "is_main": false,
+      "informal_statement": "For every prime `p` and finite class-`≤ 3` `p`-group `G` with `r = dRank p G hclass ≥ 1`: `r ≤ 2 * wEff Γ₁ * maxRank Γ₁`, `maxRank Γ₁ ≤ wEff Γ₁`, `tMin Γ₁ ≤ r - maxRank Γ₁ + 1`, and `tMin Γ₁ ≤ 2 * wEff Γ₁`. The first two give `r ≤ 2 * (wEff Γ₁)^2`, which is not stated separately in Lean.",
       "lean_theorem": "AmitWallAMultiletter.theorem_W0_2",
-      "informal_statement": "For every prime `p` and finite class-`≤ 3` `p`-group `G` with `r = dRank p G hclass ≥ 1`: `r ≤ 2 * wEff Γ₁ * maxRank Γ₁`, `maxRank Γ₁ ≤ wEff Γ₁`, `tMin Γ₁ ≤ r - maxRank Γ₁ + 1`, and `tMin Γ₁ ≤ 2 * wEff Γ₁`.",
       "lean_statement_sha256": "7e741ae6349336c1700fe1c7d99827c69788303745bb476f8863aa7a6e906d5a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.theorem_W0_2_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "The action uses [a,g] on lifts. The two rank inequalities imply the square bound by multiplication by twice the effective dimension. Both length inequalities are explicit."
     },
     {
+      "id": "C8",
       "claim_id": "C8",
       "is_main": false,
-      "lean_theorem": "AmitWallAMultiletter.corollary_W0_3",
       "informal_statement": "For every prime `p` and finite class-`≤ 3` `p`-group `G` with `r ≥ 3`: `2 ≤ wEff Γ₁`, `2 ≤ maxRank Γ₁`, `3 ≤ vRank p G`, and `tMin Γ₁ ≤ r - 1`.",
+      "lean_theorem": "AmitWallAMultiletter.corollary_W0_3",
       "lean_statement_sha256": "81fcd2cc2f38881190dabb337f6c791a1c757dfd6aa5d6def7465b56c39a3beb",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.corollary_W0_3_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "All four bounds use the third-layer rank threshold three. The lower bound on the abelianization rank uses the spanning commutators on pairs of basis vectors."
     },
     {
+      "id": "C9",
       "claim_id": "C9",
       "is_main": false,
-      "lean_theorem": "AmitWallAMultiletter.theorem_W1",
       "informal_statement": "For every spanning `Γ : V₁ →ₗ[𝔽_p] (W₁ →ₗ[𝔽_p] D₁)` between finite-dimensional `𝔽_p`-spaces and every `t : ℕ`, `P_prob p r t ≤ P_prob p (min r (hCodim p Γ)) t ≤ rho p Γ t`, and if `wEff p Γ = 1` then `rho p Γ t = P_prob p r t` and `hCodim p Γ = r`.",
+      "lean_theorem": "AmitWallAMultiletter.theorem_W1",
       "lean_statement_sha256": "a87d6b37eaa9c0645c0ef44ee6f51dbd94379222bd0add53be9a978010a97a7c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.theorem_W1_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "Both comparisons hold even at zero length or target dimension. The effective-dimension-one implication includes equality and the parameter kernel codimension."
     },
     {
+      "id": "C10",
       "claim_id": "C10",
       "is_main": false,
-      "lean_theorem": "AmitWallAMultiletter.corollary_W1_1",
       "informal_statement": "For every spanning `Γ` with `1 ≤ r ≤ t`: at `p = 2`, `1/4 < 147/512 < P_prob 2 r r ≤ rho 2 Γ t`; at odd `p ≥ 3`, `1/p < 1/2 ≤ 1 - 1/(p - 1) < (p² - p - 1)/p²`, `5/9 ≤ (p² - p - 1)/p²`, and `(p² - p - 1)/p² < P_prob p r r ≤ rho p Γ t`.",
+      "lean_theorem": "AmitWallAMultiletter.corollary_W1_1",
       "lean_statement_sha256": "88212ae4e17c2f0f06916fb68218c4107a021063fb60fdb3302116076f512e02",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.corollary_W1_1_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "The two implications have the specified strict and weak inequalities, including the separate 5/9 comparison and the endpoint t = r."
     },
     {
+      "id": "C11",
       "claim_id": "C11",
       "is_main": false,
+      "informal_statement": "For every prime `p`, finite class-`≤ 3` `p`-group `G` with `r ≥ 1`, `k ≥ 1`, `w ∈ F_k`, and `N : Normalization w` with `p ∣ N.n` and `q₁ = unitPairs p N ≥ 1`: if `p ≥ 3` or `(p = 2 ∧ 4 ∣ N.n)`, then `p^d * rhoG G q₁ ≤ |G| * (N_{w, G}(1) / |G|^k)`; if `p = 2 ∧ N.n % 4 = 2`, then `2^⌊(d + s₂ + 1) / 2⌋ * rhoG G q₁ ≤ |G| * (N_{w, G}(1) / |G|^k)`. When `rhoG G q₁ = 0`, both inequalities are trivial.",
       "lean_theorem": "AmitWallAMultiletter.theorem_W2",
-      "informal_statement": "For every prime `p`, finite class-`≤ 3` `p`-group `G` with `r ≥ 1`, `k ≥ 1`, `w ∈ F_k`, and `N : Normalization w` with `p ∣ N.n` and `q₁ = unitPairs p N ≥ 1`: if `p ≥ 3` or `(p = 2 ∧ 4 ∣ N.n)`, then `p^d * rhoG G q₁ ≤ |G| * (N_{w, G}(1) / |G|^k)`; if `p = 2 ∧ N.n % 4 = 2`, then `2^((d + s₂ + 1) / 2) * rhoG G q₁ ≤ |G| * (N_{w, G}(1) / |G|^k)`. When `rhoG G q₁ = 0`, both inequalities hold trivially (`0 ≤ RHS`) without dividing by `rhoG G q₁`; inside the proof, all-integer Hall collection operates in `G / D` while `f` stays under `p ∣ n`, and `T_B := f(B₁)` is kept distinct from the triple-commutator tail `T`.",
       "lean_statement_sha256": "44d06009d0f8d5952eea16779320e45eda8df780f277908bd3e516160a3a3632",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.theorem_W2_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "The same normalization gives both implications with the group tuple probability. At p = 2 the exponent is natural floor division of d + s₂ + 1 by two. No positivity of the probability is assumed."
     },
     {
+      "id": "C12",
       "claim_id": "C12",
       "is_main": false,
-      "lean_theorem": "AmitWallAMultiletter.lemma_W3_0",
       "informal_statement": "Every `A : Matrix (Fin n) (Fin n) (ZMod p)` with `∃ v, evalQuad A v ≠ 0` satisfies `(1 - p⁻¹)² ≤ |{v | evalQuad A v ≠ 0}| / p^n`.",
+      "lean_theorem": "AmitWallAMultiletter.lemma_W3_0",
       "lean_statement_sha256": "14ce2cd626f3fe8c4b79b115a940592c4ebd275d75385c4d17fe5ecff402a611",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.lemma_W3_0_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "The premise requires nonvanishing at some vector. The full coordinate space has cardinality p^n and the matrix need not be symmetric."
     },
     {
+      "id": "C13",
       "claim_id": "C13",
       "is_main": false,
+      "informal_statement": "For every spanning `Γ` with `r ≥ 2`, `wEff p Γ ≥ 2`, and `t ≥ 1`, `Q_prob p r t ≤ rho p Γ t`.",
       "lean_theorem": "AmitWallAMultiletter.theorem_W3",
-      "informal_statement": "For every spanning `Γ` with `r ≥ 2`, `wEff p Γ ≥ 2`, and `t ≥ 1`, `Q_prob p r t ≤ rho p Γ t` (with Case 1's line-quotient basis taking remaining basis vectors in `commonKer (π_L ∘ Γ)` and spanning meaning `⨆ v, range (Γ v) = ⊤`).",
       "lean_statement_sha256": "00e71f9a13f9d8272f3bf0a082d9d1bbfb2c69c29c3c36b8846b211b9253ad5b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.theorem_W3_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "The spanning hypothesis and the two dimension bounds suffice for every positive length. Short lengths give the stated zero lower bound."
     },
     {
+      "id": "C14",
       "claim_id": "C14",
       "is_main": false,
-      "lean_theorem": "AmitWallAMultiletter.theorem_W3_sharp",
       "informal_statement": "For every prime `p`, `r ≥ 2`, and `t ≥ 1`, there exists `Γ : (Fin r → ZMod p) →ₗ[ZMod p] ((Fin 2 → ZMod p) →ₗ[ZMod p] (Fin r → ZMod p))` with `HasSpanningImage Γ`, `wEff p Γ = 2`, and `rho p Γ t = Q_prob p r t`.",
+      "lean_theorem": "AmitWallAMultiletter.theorem_W3_sharp",
       "lean_statement_sha256": "98a3168e415c07ce62e9b7a11e5782783a7a98fd9ca804777eedf5bdf4393607",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.theorem_W3_sharp_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "For each prime, rank and length the two-column family has the specified coordinate spaces, spanning image, effective dimension two and exact probability. No group realization is asserted."
     },
     {
+      "id": "C15",
       "claim_id": "C15",
       "is_main": true,
+      "informal_statement": "For every prime `p`, finite class-`≤ 3` `p`-group `G` (arbitrary exponents of `G, A, D`) with `r ≥ 1`, `k ≥ 1`, and `w ∈ F_k` admitting a normalization `N` with `r ≤ unitPairs p N`, `|G|^{k - 1} ≤ N_{w, G}(1)`.",
       "lean_theorem": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
-      "informal_statement": "**Theorem 3 of the companion paper (internal Corollary W2.1).** For every prime `p`, finite class-`≤ 3` `p`-group `G` (arbitrary exponents of `G, A, D`) with `r ≥ 1`, `k ≥ 1`, and `w ∈ F_k` admitting a normalization `N` with `r ≤ unitPairs p N`, `|G|^{k - 1} ≤ N_{w, G}(1)`.",
       "lean_statement_sha256": "8489868a2732117917bcf0f4ebfb75cdc6937b1267236139222c73ca3c6e9c33",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.theorem_T2_cor_W2_1_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "Theorem 3 requires one normalization with at least r units at rank r ≥ 1. The proof handles both divisibility cases for n and counts all identity assignments."
     },
     {
+      "id": "C16",
       "claim_id": "C16",
       "is_main": true,
+      "informal_statement": "For every prime `p`, finite class-`≤ 3` `p`-group `G` (arbitrary exponents of `G, A, D`) with `r ≥ 3`, `k ≥ 1`, and `w ∈ F_k` admitting a normalization `N` with `r - 1 ≤ unitPairs p N`, `|G|^{k - 1} ≤ N_{w, G}(1)`.",
       "lean_theorem": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
-      "informal_statement": "**Theorem 2 of the companion paper (internal Corollary W3.1).** For every prime `p`, finite class-`≤ 3` `p`-group `G` (arbitrary exponents of `G, A, D`) with `r ≥ 3`, `k ≥ 1`, and `w ∈ F_k` admitting a normalization `N` with `r - 1 ≤ unitPairs p N`, `|G|^{k - 1} ≤ N_{w, G}(1)`.",
       "lean_statement_sha256": "6856727d926a2b169a34373406973b8b0e5c9b2bea31f3206c771fa747839d8e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "AmitWallAMultiletter.Sanity.theorem_T1_cor_W3_1_nonvacuous",
-      "fidelity": "exact",
-      "counts_as_lean": true
+      "justification": "Theorem 2 requires one normalization with at least r − 1 units at rank r ≥ 3. The proof includes the boundary length and both prime cases without an exponent restriction."
     }
   ],
   "footgun_signoffs": [
     {
-      "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.HasSpanningImage",
-      "justification": "The join in the complete submodule lattice spans all operator ranges together. The parameter space contains zero. No individual surjection is required.",
-      "blocking": false
+      "kind": "junk_value_api",
+      "justification": "The supremum of submodules is their sum in a complete lattice. Equality to top expresses joint spanning."
     },
     {
-      "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.Normalization.mk",
-      "justification": "The constructor checks φ(w) times the free-group inverse of the entire ordered normal form modulo γ₄. Every word is invertible.",
-      "blocking": false
+      "kind": "division_operator",
+      "justification": "The constructor stores the inverse of the normal word in the free group. Every word has an inverse."
     },
     {
-      "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.Normalization.mk.inj",
-      "justification": "Constructor injectivity carries the same hCong proof argument. Its inverse is taken in the free group even when the normal form is 1.",
-      "blocking": false
+      "kind": "division_operator",
+      "justification": "Constructor injectivity repeats the congruence field. Its inverse is the total free-group inverse of the ordered product."
     },
     {
-      "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.Normalization.mk.injEq",
-      "justification": "The equality characterization compares records with the same group-valued inverse in hCong. It adds no denominator or restriction on n.",
-      "blocking": false
+      "kind": "division_operator",
+      "justification": "The generated injectivity equivalence inherits the same free-group inverse in the congruence field."
     },
     {
-      "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.Normalization.rec",
-      "justification": "The recursor receives hCong in the constructor case. Inverting nf there is a total free-group operation.",
-      "blocking": false
+      "kind": "division_operator",
+      "justification": "The eliminator reproduces the inverse from the congruence field. It is a group operation defined on every word."
     },
     {
-      "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.P_prob",
-      "justification": "The product takes reciprocals of rational powers of a prime, hence positive denominators. The zero-row and excess-row branches return 1 and 0 directly.",
-      "blocking": false
+      "kind": "division_operator",
+      "justification": "Every inverted rational power of the prime p is strictly positive. The empty and overlarge ranks use explicit branches."
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.P_prob",
-      "justification": "Only j in range a occurs when a ≤ m, so j < a ≤ m and the exponent m−j is positive.",
-      "blocking": false
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "AmitWallAMultiletter.Q_prob",
-      "justification": "The factor uses the reciprocal of p^t in ℚ for prime p. At t=0 the denominator is 1 and the prefactor vanishes.",
-      "blocking": false
-    },
-    {
       "kind": "nat_truncating_sub",
-      "declaration": "AmitWallAMultiletter.Q_prob",
-      "justification": "Both W3 statements require r≥2, so r−1 is exact. Standalone r=0 and r=1 both feed zero rows to P_prob.",
-      "blocking": false
+      "justification": "In the product branch j < a ≤ m, so m − j is at least one. The a = 0 and a > m cases avoid the product."
     },
     {
+      "declaration": "AmitWallAMultiletter.Q_prob",
       "kind": "division_operator",
+      "justification": "The rational power p^t is positive for prime p, including at length zero."
+    },
+    {
+      "declaration": "AmitWallAMultiletter.Q_prob",
+      "kind": "nat_truncating_sub",
+      "justification": "The bound uses r ≥ 2. The auxiliary r = 1 case gives P(0,t) = 1 exactly. No assertion relies on subtraction at r = 0."
+    },
+    {
       "declaration": "AmitWallAMultiletter.comm",
-      "justification": "The operand inverses in a⁻¹b⁻¹ab exist for every pair in a group, including identity inputs.",
-      "blocking": false
+      "kind": "division_operator",
+      "justification": "Both inverses in the commutator are group operations defined on all elements."
     },
     {
+      "declaration": "AmitWallAMultiletter.comm",
       "kind": "shadows_library_name",
-      "declaration": "AmitWallAMultiletter.comm",
-      "justification": "The namespace fixes comm a b to a⁻¹b⁻¹ab. This equals Mathlib’s bracket on inverse inputs. Subgroups are closed under inversion, and fixed g uses the declared order explicitly.",
-      "blocking": false
+      "justification": "The local commutator deliberately uses inverse-first order. Inverting both inputs gives the library convention and gamma2_eq_commutator identifies the subgroups."
     },
     {
-      "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.comm.eq_1",
-      "justification": "The unfolding equation retains a⁻¹ followed by b⁻¹, then a and b. These are ordinary group operations.",
-      "blocking": false
+      "kind": "division_operator",
+      "justification": "The unfolding equation merely expands the two group inverses in the commutator."
     },
     {
-      "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.commonKer",
-      "justification": "The meet is the intersection of all operator kernels in W₁. Membership means annihilation for every v including zero.",
-      "blocking": false
+      "kind": "junk_value_api",
+      "justification": "The infimum in the complete submodule lattice is the intersection of the given kernels."
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.corollary_W0_3",
-      "justification": "The rank premise dRank≥3 makes the upper bound dRank−1 at least 2, with no saturation.",
-      "blocking": false
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "AmitWallAMultiletter.corollary_W1_1",
-      "justification": "All fractions are rational. The fixed denominators 4, 512, 2 and 9 are positive. In the odd branch p≥3 also gives p, p−1 and p² positive.",
-      "blocking": false
-    },
-    {
       "kind": "nat_truncating_sub",
-      "declaration": "AmitWallAMultiletter.corollary_W1_1",
-      "justification": "The source scan flags a rational expression. Casts precede p−1 and p²−p−1, and the subtraction from 1 also lies in ℚ. There is no natural subtraction here.",
-      "blocking": false
+      "justification": "The assumption dRank ≥ 3 makes subtraction of one exact."
     },
     {
+      "declaration": "AmitWallAMultiletter.corollary_W1_1",
       "kind": "division_operator",
+      "justification": "All rational denominators are positive constants or p, p − 1 and p² in the branch p ≥ 3."
+    },
+    {
+      "declaration": "AmitWallAMultiletter.corollary_W1_1",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtractions at the reported source site are in ℚ after casting p. No natural subtraction occurs in these bounds."
+    },
+    {
       "declaration": "AmitWallAMultiletter.gamma1Map",
-      "justification": "The representative formula uses group inverses in [a,g] with g the outer parameter. The quotient lifts and commutator identities preserve that order.",
-      "blocking": false
+      "kind": "division_operator",
+      "justification": "The conversion between commutator conventions uses only inverses in G. Descent to the quotients uses homomorphisms."
     },
     {
-      "kind": "junk_value_api",
       "declaration": "AmitWallAMultiletter.idFibreCard",
-      "justification": "The subtype of assignments mapping w to 1 is finite for finite G and finite k. Even k=0 gives an ordinary count.",
-      "blocking": false
+      "kind": "junk_value_api",
+      "justification": "For finite G the subtype of solutions in Fin k → G is finite, including at k = 0."
     },
     {
-      "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.lemma_N0_1_mod_gamma4",
-      "justification": "The congruence uses the free-group inverse of w′ on the right of w, defined for all words.",
-      "blocking": false
+      "kind": "division_operator",
+      "justification": "The inverse of the second word is taken in the free group, where every element is invertible."
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.lemma_W0_1",
-      "justification": "Every operator range has dimension at most r, so M=maxRank≤r. The addition follows r−M. The second subtraction r−1 is guarded by r≥2.",
-      "blocking": false
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "AmitWallAMultiletter.lemma_W3_0",
-      "justification": "The prime has nonzero rational cast and the denominator counts p^n vectors, at least one. The fraction and reciprocal are rational.",
-      "blocking": false
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "AmitWallAMultiletter.lemma_W3_0",
-      "justification": "The index and field are finite, hence both the function space and the nonzero-value subtype have actual finite counts. At n=0 the premise fails.",
-      "blocking": false
-    },
-    {
       "kind": "nat_truncating_sub",
-      "declaration": "AmitWallAMultiletter.lemma_W3_0",
-      "justification": "The source scan catches 1−(p:ℚ)⁻¹. Both operands are rational and the natural exponent 2 introduces no subtraction.",
-      "blocking": false
+      "justification": "An attained image rank cannot exceed the target dimension r. The additional r − 1 inequality has the premise r ≥ 2."
     },
     {
+      "declaration": "AmitWallAMultiletter.lemma_W3_0",
+      "kind": "division_operator",
+      "justification": "The prime has positive rational image and the denominator is the size p^n of the vector space, positive also at n = 0."
+    },
+    {
+      "declaration": "AmitWallAMultiletter.lemma_W3_0",
       "kind": "junk_value_api",
+      "justification": "The function space on Fin n with values in ZMod p and its nonzero-value subtype are finite for prime p."
+    },
+    {
+      "declaration": "AmitWallAMultiletter.lemma_W3_0",
+      "kind": "nat_truncating_sub",
+      "justification": "The expression 1 − p⁻¹ has type ℚ. It uses ordinary signed subtraction."
+    },
+    {
       "declaration": "AmitWallAMultiletter.maxRank",
-      "justification": "The rank set contains 0 via Γ(0) and is bounded by dim D₁ in these finite spaces. Its natural supremum is attained.",
-      "blocking": false
+      "kind": "junk_value_api",
+      "justification": "The zero vector supplies a rank and all ranks are bounded by the target dimension. exists_maxRank_attained proves attainment."
     },
     {
-      "kind": "division_operator",
       "declaration": "AmitWallAMultiletter.rho",
-      "justification": "The count ratio is rational. The finite tuple space contains the zero tuple even for t=0, giving a positive denominator.",
-      "blocking": false
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "AmitWallAMultiletter.rho",
-      "justification": "Finite ordered tuples and their success subtype have true counts. The join spans the sampled ranges, with the unique empty tuple successful exactly for D₁=0.",
-      "blocking": false
-    },
-    {
       "kind": "division_operator",
-      "declaration": "AmitWallAMultiletter.rhoG",
-      "justification": "The denominator counts all tuples from a finite group, including the constant identity tuple. Casting before division gives the uniform rational probability.",
-      "blocking": false
+      "justification": "The finite tuple space contains the constant zero tuple. The ratio is rational with positive denominator even at length zero."
     },
     {
+      "declaration": "AmitWallAMultiletter.rho",
       "kind": "junk_value_api",
-      "declaration": "AmitWallAMultiletter.rhoG",
-      "justification": "The subgroup join generates precisely the sampled [A,g] subgroups. Both counts are finite, and at t=0 success means γ₃ is trivial.",
-      "blocking": false
+      "justification": "Both tuple counts are finite. The submodule join is the sum of the selected ranges, bottom for an empty tuple."
     },
     {
+      "declaration": "AmitWallAMultiletter.rhoG",
+      "kind": "division_operator",
+      "justification": "The tuple space contains the constant identity tuple and is finite, so its rational cardinality is positive."
+    },
+    {
+      "declaration": "AmitWallAMultiletter.rhoG",
       "kind": "junk_value_api",
+      "justification": "Finite group tuples and the successful subtype are finite. The subgroup join generates exactly the specified fixed-element commutator subgroups."
+    },
+    {
       "declaration": "AmitWallAMultiletter.tMin",
-      "justification": "A spanning finite family admits a positive tuple listing all parameters, including zero. For group actions the images span since [A,G] generates D and projects onto D₁. The minimum exists.",
-      "blocking": false
-    },
-    {
       "kind": "junk_value_api",
-      "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
-      "justification": "The finite group order and the identity-fibre subtype of finite assignments are actual natural counts for companion-paper Theorem 2 (theorem_T1_cor_W3_1).",
-      "blocking": false
+      "justification": "The empty infimum in ℕ gives the stipulated zero. Under spanning and positive rank, lemma_W0_1 constructs a feasible length and proves attainment."
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
-      "justification": "Companion-paper Theorem 2 (theorem_T1_cor_W3_1) has r≥3 and k≥1 before forming r−1 and k−1 respectively. Neither difference underflows.",
-      "blocking": false
-    },
-    {
       "kind": "junk_value_api",
-      "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
-      "justification": "Companion-paper Theorem 3 (theorem_T2_cor_W2_1) counts a finite group and a subtype of its finite k-fold power. Neither count uses the infinite-type fallback.",
-      "blocking": false
+      "justification": "The finite group is nonempty and the identity assignments form a finite subtype. The power and count are natural numbers."
     },
     {
+      "declaration": "AmitWallAMultiletter.theorem_T1_cor_W3_1",
       "kind": "nat_truncating_sub",
-      "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
-      "justification": "Companion-paper Theorem 3 (theorem_T2_cor_W2_1) assumes k≥1. The power k−1 is exact, including exponent zero at k=1.",
-      "blocking": false
+      "justification": "The hypotheses k ≥ 1 and dRank ≥ 3 protect both k − 1 and dRank − 1."
     },
     {
+      "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
+      "kind": "junk_value_api",
+      "justification": "The group order and solution count use finite types. The group contains its identity, so its order is positive."
+    },
+    {
+      "declaration": "AmitWallAMultiletter.theorem_T2_cor_W2_1",
       "kind": "nat_truncating_sub",
+      "justification": "The arity hypothesis k ≥ 1 makes k − 1 exact even at the endpoint."
+    },
+    {
       "declaration": "AmitWallAMultiletter.theorem_W0_2",
-      "justification": "Each action has range in D₁ of dimension dRank, hence maxRank≤dRank. The bound subtracts before adding 1.",
-      "blocking": false
+      "kind": "nat_truncating_sub",
+      "justification": "The maximum is attained by a map into D₁ and is bounded by its dimension dRank, so subtraction before adding one is exact."
     },
     {
+      "declaration": "AmitWallAMultiletter.theorem_W2",
       "kind": "division_operator",
-      "declaration": "AmitWallAMultiletter.theorem_W2",
-      "justification": "The fibre ratio uses ℚ and |G|^k is positive. The second exponent uses ℕ division by 2, giving floor((d+s₂+1)/2), as made explicit in the YAML alignment. No division by rhoG occurs.",
-      "blocking": false
+      "justification": "The rational denominator is the positive group order to the power k. Natural division by two computes the stated floor, equivalently the ceiling of half the unincremented sum."
     },
     {
+      "declaration": "AmitWallAMultiletter.theorem_W2",
       "kind": "junk_value_api",
-      "declaration": "AmitWallAMultiletter.theorem_W2",
-      "justification": "Finite G has positive order and all assignment, success and fibre types are finite. A vanishing spanning count makes the applicable lower bound zero.",
-      "blocking": false
+      "justification": "The finite group and finite arity give finite cardinalities for the group and all identity assignments."
     },
     {
-      "kind": "modulo_operator",
       "declaration": "AmitWallAMultiletter.theorem_W2",
-      "justification": "The remainder of signed n in ℤ modulo positive 4 lies in {0,1,2,3}. The second branch includes −2 and every other integer congruent to 2.",
-      "blocking": false
+      "kind": "modulo_operator",
+      "justification": "The integer modulus is positive four. Euclidean remainder gives zero or two for every even signed exponent, including negative ones."
     }
   ],
-  "shipped_source_files": 9
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "external_hypotheses": [],
+  "open_problems": []
 }

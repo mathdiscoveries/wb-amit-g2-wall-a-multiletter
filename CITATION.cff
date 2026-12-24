@@ -7,8 +7,8 @@ authors:
     given-names: "Tyler B."
     orcid: "https://orcid.org/0000-0001-6221-9014"
 license: "Apache-2.0"
-url: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
 repository-code: "https://github.com/mathdiscoveries/wb-amit-g2-wall-a-multiletter"
+url: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
 references:
   - type: article
     title: "Explicit finite p-group counterexamples to the Amit-Ashurst conjecture"

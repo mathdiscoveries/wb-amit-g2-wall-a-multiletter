@@ -554,9 +554,13 @@ lemma isTripleCommProd_of_mem_gamma3 {k : ℕ} {T : FreeGroup (Fin k)}
 
 /-! ### Heisenberg Projections and Commutator Matrix -/
 
+private lemma heis3_ext {a b : Heis3} (hx : a.x = b.x) (hy : a.y = b.y) (hz : a.z = b.z) :
+    a = b :=
+  congr (congr (congrArg Heis3.mk hx) hy) hz
+
 private lemma heis3_comm (a b : Heis3) :
     comm a b = ⟨0, 0, a.x * b.y - a.y * b.x⟩ := by
-  exact Heis3.ext
+  exact heis3_ext
     (by change -a.x + -b.x + a.x + b.x = 0; ring)
     (by change -a.y + -b.y + a.y + b.y = 0; ring)
     (by change -a.z + a.x * a.y + (-b.z + b.x * b.y) + -a.x * -b.y + a.z + (-a.x + -b.x) * a.y +
@@ -588,7 +592,7 @@ private lemma heis3_gamma3_eq_one {k : ℕ} (f : FreeGroup (Fin k) →* Heis3)
     rcases hy with ⟨a, ha, b, -, rfl⟩
     rw [map_comm, heis3_comm]
     obtain ⟨hx, hy'⟩ := heis3_gamma2_xy f ha
-    exact Heis3.ext rfl rfl (by change _ = 0; rw [hx, hy']; ring)
+    exact heis3_ext rfl rfl (by change _ = 0; rw [hx, hy']; ring)
   | one => exact map_one f
   | mul u v _ _ hu hv => rw [map_mul, hu, hv, mul_one]
   | inv u _ hu => rw [map_inv, hu, inv_one]

@@ -38,10 +38,15 @@ import Mathlib.Tactic.Ring
 # Theorem W2, Corollary W2.1 (Companion Paper Theorem 3), and Corollary W3.1 (Companion Paper Theorem 2)
 
 Proves:
-- `theorem_W2`: power-letter quotient bound for all primes `p ≥ 2` and all finite class-≤3
-  `p`-groups with `r ≥ 1`, `p ∣ n`, and `q₁ ≥ 1` (trivially `0 ≤ RHS` when `ρ_{q₁} = 0`).
-- `theorem_T2_cor_W2_1`: unconditional closure of `q₁ ≥ r` for all `r ≥ 1`, `p ≥ 2`.
-- `theorem_T1_cor_W3_1`: unconditional closure of `q₁ ≥ r - 1` for all `r ≥ 3`, `p ≥ 2`.
+- `theorem_W2`: power-letter quotient bound, for a normalization with `p ∣ n` and `q₁ ≥ 1`, when
+  `r ≥ 1` (trivially `0 ≤ RHS` when `ρ_{q₁} = 0`).
+- `theorem_T2_cor_W2_1`: `N_{w, G}(1) ≥ |G|^{k - 1}` when `r ≥ 1` and some normalization of `w`
+  has `q₁ ≥ r`.
+- `theorem_T1_cor_W3_1`: `N_{w, G}(1) ≥ |G|^{k - 1}` when `r ≥ 3` and some normalization of `w`
+  has `q₁ ≥ r - 1`.
+
+All three are for every prime `p ≥ 2`, every finite class-≤3 `p`-group `G` with
+`r = dim_{𝔽_p}(D / D^p)`, and words `w ∈ F_k` with `k ≥ 1`.
 
 All-integer Hall collection is proved for class-≤2 groups (applied in `G / D`), while the map
 `f : V[p] → (W / U)[p]` stays under `p ∣ n`.
@@ -53,7 +58,7 @@ namespace AmitWallAMultiletter
 
 universe u v w
 
-/-! ### Finite `p`-Group Power Automorphisms and Additive Counting Helpers -/
+/-! ### Coprime Powers in `p`-Groups and Additive Counting Helpers -/
 
 private lemma subgroup_coe_list_prod {G : Type*} [Group G] {H : Subgroup G} (L : List H) :
     (L.prod : G) = (L.map Subtype.val).prod := by
@@ -1906,7 +1911,7 @@ private lemma w2_IM_d2_s0 {G : Type u} [Group G] [Finite G] (hpG : IsPGroup 2 G)
       congr 1; apply Additive.toMul.injective; exact Subsingleton.elim (Additive.toMul a) (Additive.toMul b)
     have : dRank 2 G hclass = 0 := Module.finrank_zero_of_subsingleton
     omega
-  -- Pick a unit index i₀ with commElemSub (gamma2 G) (u i₀) ≠ ⊥, hence toV (u i₀) ≠ 0
+  -- Use goodness and r ≥ 1 to pick a unit index i₀ with toV (u i₀) ≠ 0
   have hex_i : ∃ i₀ : {i : Fin q // ¬ (2 : ℤ) ∣ e i}, toV (u i₀.1) ≠ 0 := by
     by_contra hall; push_neg at hall
     have hbot : gamma3 G = ⊥ := by

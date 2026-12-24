@@ -1,13 +1,13 @@
 {
   "inputs_sha256": {
-    "Challenge.lean": "61951b46fc5d911631ce4a0da2728d9afcfbfe29105f91610426e1f39a85e16a",
+    "Challenge.lean": "76233f71733dbefc9defd1755346c3673698d6cfa33ed1ff2f55d57089920c1d",
     "lake-manifest.json": "bbce88b2aac18eeebc890be5ec67b077b8d5a681348a66d07a06dff96a89a7ef",
     "lakefile.toml": "d909c3291b01d097c446a5ad5474e9afed5589760aa762bf9860708031c30410",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
   },
   "kind": "fidelity-packet-record",
   "open_problems": [],
-  "packet_file_sha256": "2bd87c07a629b970919ec732e5df5456b516be73f688a255b36595735b5001d3",
+  "packet_file_sha256": "77439ec32646630b963b94adc0bfe457e444d7b21cfd06796af01704aafc06e9",
   "rec": {
     "footguns": [
       {

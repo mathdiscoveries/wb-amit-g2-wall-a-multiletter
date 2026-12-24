@@ -27,7 +27,11 @@ import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 
 /-!
-# Theorem W1 and Corollary W1.1: Universal Exact Sharp Multi-Letter `ρ_t` Bound
+# Theorem W1 and Corollary W1.1: Multi-Letter Lower Bounds on `ρ_t`
+
+Both are for linear maps `Γ : V₁ → Hom_{𝔽_p}(W₁, D₁)` with spanning image between finite
+`𝔽_p`-spaces, with `r = dim D₁`. `theorem_W1` holds for every `t ≥ 0` and is an equality
+`ρ_t(Γ) = P_p(r, t)` when `w_eff(Γ) = 1`. `corollary_W1_1` is for `1 ≤ r ≤ t`.
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 -/

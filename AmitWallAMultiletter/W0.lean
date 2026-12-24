@@ -31,6 +31,10 @@ import Mathlib.Tactic.Ring
 /-!
 # Lemma W0.1, Theorem W0.2, and Corollary W0.3: Jacobi Rank and Multi-Letter Span Bounds
 
+`lemma_W0_1` is for linear maps with spanning image between finite `𝔽_p`-spaces and `r ≥ 1`
+(its second part for `r ≥ 2` and `w_eff ≥ 2`). `theorem_W0_2` (`r ≥ 1`) and `corollary_W0_3`
+(`r ≥ 3`) are for finite `p`-groups of class at most 3.
+
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 -/
 
@@ -371,7 +375,7 @@ public theorem lemma_W0_1 (p : ℕ) [Fact p.Prime] {V₁ : Type u} {W₁ : Type 
 
 /-! ### Group-Level Bridge for `Γ₁`, `β₁`, Jacobi Identity, and Burnside Basis -/
 
-/-- `V` to `V₁` canonical projection. -/
+/-- Canonical projection from `G` through `V = G/A` to `V₁ = V/pV`. -/
 @[expose] public def toV1 (p : ℕ) (G : Type u) [Group G] (g : G) : V1 p G :=
   QuotientAddGroup.mk (Additive.ofMul (Abelianization.of g))
 
