@@ -18,11 +18,11 @@ They need Python 3 and no other package.
 
 `compute.py` looks for the Lean files in a folder `lean`. Before you start it, run `ln -s .. lean` in `paper/`.
 
-These files belong to the edition 2026-12-25-v5 of the paper.
+These files belong to the edition 2026-12-28-v6 of the paper.
 
 ## Checksums
 
 `SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
-- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `f4d4dd8a8fb823935f0b1fdbce52ba961dfdac4843e16ecfd30578c418ef1862`; of this copy: `01869fa76f075bd06bba5c2880259f15c37b28b6aa59f8a57f4117bcb6a780a6`.
+- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `6822b91585762d354af1ec2a9a287f5542114b50444bd2454f35673adbcf48da`; of this copy: `8a7a8f2ce4b1bea318ba08b07741d4d8183ae7e4d5d1801e72a5fe072a7d593a`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `941c61859267edf4387ad4a1dba83687dce4241a965b7f071ce4a191ed51f254`.

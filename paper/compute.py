@@ -1,8 +1,8 @@
 """Hermetic exact diagnostics for wb-amit-g2-wall-a-multiletter.
 
-Every constant quoted in the manuscript is recomputed here in exact
-rational arithmetic from the definitions of P_p and Q_p, and the
-extremal map of the sharpness theorem is enumerated by brute force.
+The probability products P_p and Q_p give the constants in the spanning
+and fibre bounds by exact rational arithmetic. Separate checks enumerate
+small sharpness examples and compute the group examples.
 """
 
 # Standard Library
@@ -535,7 +535,7 @@ def main():
 
     # Corollary constants.
     p211, p222, p233 = P(2, 1, 1), P(2, 2, 2), P(2, 3, 3)
-    # sum_{j=4}^{r} 2^-j = 1/8 - 2^-r < 1/8 for every r.
+    # For r >= 4, sum_{j=4}^{r} 2^-j = 1/8 - 2^-r < 1/8.
     seven_eighths = 1 - Fraction(1, 8)
     for r in range(4, TAIL_R_MAX + 1):
         tail = sum(Fraction(1, 2**j) for j in range(4, r + 1))
@@ -560,7 +560,7 @@ def main():
     ):
         e.emit(key, val, tex=tfrac(val), note=note)
 
-    # Theorem 1 cases.
+    # Theorem 2 (T1), rank r >= 3.
     t1_r3 = 4 * Q(2, 3, 2)
     q2_floor = seven_eighths * p2_floor
     for r in range(4, TAIL_R_MAX + 1):
@@ -572,20 +572,20 @@ def main():
     for p in ODD_PRIMES:
         for r in range(3, 21):
             require(Q(p, r, r - 1) > q_odd_floor, f'odd Q floor p={p} r={r}')
-            require(p**3 * Q(p, r, r - 1) > 1, f'odd T1 p={p} r={r}')
-    require(min(t1_r3, t1_r4, t1_odd) > 1, 'Theorem 1 constant <= 1')
+            require(p**3 * Q(p, r, r - 1) > 1, f'Theorem 2, odd p={p} r={r}')
+    require(min(t1_r3, t1_r4, t1_odd) > 1, 'Theorem 2 constant <= 1')
 
-    # Theorem 2 cases.
+    # Theorem 3 (T2), positive rank r >= 1.
     t2_d3 = 4 * p2_floor
     t2_d2 = 4 * p222
     require(2 * p211 == 1, '2 P_2(1,1) != 1')
-    require(min(t2_d3, t2_d2) > 1, 'Theorem 2 constant <= 1')
+    require(min(t2_d3, t2_d2) > 1, 'Theorem 3 constant <= 1')
     for key, val, note in (
         ('t1_r3', t1_r3, '4 Q_2(3,2)'),
         ('q2_floor', q2_floor, 'Floor for Q_2(r,r-1), r >= 4'),
         ('t1_r4', t1_r4, '4 times q2_floor'),
         ('eight_ninths', eight_ninths, '1 - 3^-2'),
-        ('q_odd_floor', q_odd_floor, 'Floor for Q_p(r,r-1), p odd'),
+        ('q_odd_floor', q_odd_floor, 'Floor for Q_p(r,r-1), p odd, r >= 3'),
         ('t1_odd', t1_odd, '27 times q_odd_floor'),
         ('t2_d3', t2_d3, '4 times p2_floor'),
         ('t2_d2', t2_d2, '4 P_2(2,2)'),

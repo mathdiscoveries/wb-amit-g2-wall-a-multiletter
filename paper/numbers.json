@@ -185,7 +185,7 @@
     "q_odd_floor": {
       "auxiliary": false,
       "key": "q_odd_floor",
-      "note": "Floor for Q_p(r,r-1), p odd",
+      "note": "Floor for Q_p(r,r-1), p odd, r >= 3",
       "ratio": null,
       "raw": "40/81",
       "tex": "\\tfrac{40}{81}",
