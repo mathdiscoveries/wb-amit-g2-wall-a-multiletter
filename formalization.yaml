@@ -129,6 +129,15 @@ sources:
     location: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
     relationship: background
     note: "Unattributed internal companion note (Section 23.2, Theorem 23.2; excerpt archived at lean/sources/Noncyclic.md) proving N_{w, G}(1) >= |G|^{k-1} for p | n when q_1 >= r + 1 (all p >= 2) or q_1 >= r (odd p >= 3), plus q_1 >= 2 at p = 2, r = 2 under w_eff >= 2 via rho_2 >= 9/16. The present formalization improves these thresholds to q_1 >= r - 1 for r >= 3 (all p >= 2, including characteristic 2) and q_1 >= r for all r >= 1 (including p = 2 without w_eff or exponent restriction), for words in F_k with k >= 1 having such a normalization, and formalizes the full argument end-to-end in pure-kernel Lean 4."
+  - title: "Word fibres over finite chain rings and the Amit-Ashurst conjecture for metacyclic groups"
+    authors:
+      - "H. Zweiman"
+    id: "https://github.com/Hwzw/algebra-number-theory-drafts/blob/b84060823a0765d09085c810b809d4e8fbfab21e/papers/P38-chain-ring-word-fibres/manuscript.md"
+    type: paper
+    location: "https://github.com/Hwzw/algebra-number-theory-drafts/blob/b84060823a0765d09085c810b809d4e8fbfab21e/papers/P38-chain-ring-word-fibres/manuscript.md"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Unrefereed draft of 9 September 2026. Theorems 1.1 to 1.3 state the bound at every attained value for finite nilpotent metacyclic groups, for finite p-groups with an elementary abelian normal subgroup and cyclic quotient, and for finite groups with a normal subgroup that is a finite module over a finite commutative chain ring of residue characteristic p, with cyclic p-power quotient acting through a principal unit. Proofs not checked."
 
 related_formalizations:
   - id: "urn:sha256:a35f2c1608302b10b3c744dbac3a44ebb5ac1a4d1dc7490f9390616464f28071"
