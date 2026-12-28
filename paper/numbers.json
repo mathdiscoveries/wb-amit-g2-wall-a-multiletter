@@ -1,0 +1,375 @@
+{
+  "checks": [
+    {
+      "detail": "Every Table tab:cases bound exceeds or equals 1",
+      "name": "all_constants_exceed_one",
+      "ok": true
+    },
+    {
+      "detail": "Wang-Zheng direct product refutes nonidentity extension at r=3",
+      "name": "wz_product_counterexample",
+      "ok": true
+    },
+    {
+      "detail": "Companion Section 23.2 union bound and binary rank-2 floor checked",
+      "name": "companion_23_2_comparison",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "comp_rho2_floor": {
+      "auxiliary": false,
+      "key": "comp_rho2_floor",
+      "note": "Companion Section 23.2 binary rank-2 lower bound on rho_2",
+      "ratio": null,
+      "raw": "9/16",
+      "tex": "\\tfrac{9}{16}",
+      "word": null
+    },
+    "compared_total": {
+      "auxiliary": false,
+      "key": "compared_total",
+      "note": "Theorems listed in lean/comparator.json",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "d16_exponents": {
+      "auxiliary": true,
+      "key": "d16_exponents",
+      "note": "Number of signed exponents checked on D_16",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "d16_max_fibre": {
+      "auxiliary": false,
+      "key": "d16_max_fibre",
+      "note": "Maximum identity-fibre size on D_16 across checked exponents",
+      "ratio": null,
+      "raw": "1536",
+      "tex": "1536",
+      "word": "one thousand five hundred thirty-six"
+    },
+    "d16_min_fibre": {
+      "auxiliary": false,
+      "key": "d16_min_fibre",
+      "note": "Minimum identity-fibre size on D_16 across checked exponents",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "d16_order": {
+      "auxiliary": false,
+      "key": "d16_order",
+      "note": "Order of class-3 dihedral group D_16",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "d16_threshold": {
+      "auxiliary": false,
+      "key": "d16_threshold",
+      "note": "Amit threshold |D_16|^2 = 256",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "d16_triples": {
+      "auxiliary": true,
+      "key": "d16_triples",
+      "note": "All triples in D_16^3",
+      "ratio": null,
+      "raw": "4096",
+      "tex": "4096",
+      "word": "four thousand ninety-six"
+    },
+    "eight_ninths": {
+      "auxiliary": false,
+      "key": "eight_ninths",
+      "note": "1 - 3^-2",
+      "ratio": null,
+      "raw": "8/9",
+      "tex": "\\tfrac{8}{9}",
+      "word": null
+    },
+    "numbered_lean": {
+      "auxiliary": false,
+      "key": "numbered_lean",
+      "note": "Numbered results with a compared Lean declaration",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "numbered_total": {
+      "auxiliary": false,
+      "key": "numbered_total",
+      "note": "Numbered results",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "odd_floor": {
+      "auxiliary": false,
+      "key": "odd_floor",
+      "note": "(p^2-p-1)/p^2 at p = 3",
+      "ratio": null,
+      "raw": "5/9",
+      "tex": "\\tfrac{5}{9}",
+      "word": null
+    },
+    "p211": {
+      "auxiliary": false,
+      "key": "p211",
+      "note": "P_2(1,1)",
+      "ratio": null,
+      "raw": "1/2",
+      "tex": "\\tfrac{1}{2}",
+      "word": null
+    },
+    "p222": {
+      "auxiliary": false,
+      "key": "p222",
+      "note": "P_2(2,2)",
+      "ratio": null,
+      "raw": "3/8",
+      "tex": "\\tfrac{3}{8}",
+      "word": null
+    },
+    "p233": {
+      "auxiliary": false,
+      "key": "p233",
+      "note": "P_2(3,3)",
+      "ratio": null,
+      "raw": "21/64",
+      "tex": "\\tfrac{21}{64}",
+      "word": null
+    },
+    "p2_floor": {
+      "auxiliary": false,
+      "key": "p2_floor",
+      "note": "Uniform floor for P_2(r,r)",
+      "ratio": null,
+      "raw": "147/512",
+      "tex": "\\tfrac{147}{512}",
+      "word": null
+    },
+    "q232": {
+      "auxiliary": false,
+      "key": "q232",
+      "note": "Q_2(3,2)",
+      "ratio": null,
+      "raw": "9/32",
+      "tex": "\\tfrac{9}{32}",
+      "word": null
+    },
+    "q2_floor": {
+      "auxiliary": false,
+      "key": "q2_floor",
+      "note": "Floor for Q_2(r,r-1), r >= 4",
+      "ratio": null,
+      "raw": "1029/4096",
+      "tex": "\\tfrac{1029}{4096}",
+      "word": null
+    },
+    "q_odd_floor": {
+      "auxiliary": false,
+      "key": "q_odd_floor",
+      "note": "Floor for Q_p(r,r-1), p odd",
+      "ratio": null,
+      "raw": "40/81",
+      "tex": "\\tfrac{40}{81}",
+      "word": null
+    },
+    "quad_forms": {
+      "auxiliary": true,
+      "key": "quad_forms",
+      "note": "Nonzero quadratic forms checked",
+      "ratio": null,
+      "raw": "824",
+      "tex": "824",
+      "word": "eight hundred twenty-four"
+    },
+    "sanity_decls": {
+      "auxiliary": false,
+      "key": "sanity_decls",
+      "note": "Declarations in Sanity.lean",
+      "ratio": null,
+      "raw": "91",
+      "tex": "91",
+      "word": "ninety-one"
+    },
+    "seven_eighths": {
+      "auxiliary": false,
+      "key": "seven_eighths",
+      "note": "1 - sum_{j>=4} 2^-j",
+      "ratio": null,
+      "raw": "7/8",
+      "tex": "\\tfrac{7}{8}",
+      "word": null
+    },
+    "sharp_cases": {
+      "auxiliary": true,
+      "key": "sharp_cases",
+      "note": "Brute-force (p,r,t) sharpness cases",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "t1_odd": {
+      "auxiliary": false,
+      "key": "t1_odd",
+      "note": "27 times q_odd_floor",
+      "ratio": null,
+      "raw": "40/3",
+      "tex": "\\tfrac{40}{3}",
+      "word": null
+    },
+    "t1_r3": {
+      "auxiliary": false,
+      "key": "t1_r3",
+      "note": "4 Q_2(3,2)",
+      "ratio": null,
+      "raw": "9/8",
+      "tex": "\\tfrac{9}{8}",
+      "word": null
+    },
+    "t1_r4": {
+      "auxiliary": false,
+      "key": "t1_r4",
+      "note": "4 times q2_floor",
+      "ratio": null,
+      "raw": "1029/1024",
+      "tex": "\\tfrac{1029}{1024}",
+      "word": null
+    },
+    "t2_d2": {
+      "auxiliary": false,
+      "key": "t2_d2",
+      "note": "4 P_2(2,2)",
+      "ratio": null,
+      "raw": "3/2",
+      "tex": "\\tfrac{3}{2}",
+      "word": null
+    },
+    "t2_d3": {
+      "auxiliary": false,
+      "key": "t2_d3",
+      "note": "4 times p2_floor",
+      "ratio": null,
+      "raw": "147/128",
+      "tex": "\\tfrac{147}{128}",
+      "word": null
+    },
+    "verify_queries": {
+      "auxiliary": false,
+      "key": "verify_queries",
+      "note": "#print axioms in Verify.lean",
+      "ratio": null,
+      "raw": "99",
+      "tex": "99",
+      "word": "ninety-nine"
+    },
+    "witness_good": {
+      "auxiliary": false,
+      "key": "witness_good",
+      "note": "Spanning pairs for p=2, r=3, t=2",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "witness_total": {
+      "auxiliary": false,
+      "key": "witness_total",
+      "note": "All pairs in (F_2^3)^2",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "wz_arity": {
+      "auxiliary": false,
+      "key": "wz_arity",
+      "note": "Arity of Wang-Zheng (2026) word in F_24",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "wz_d16_factor": {
+      "auxiliary": false,
+      "key": "wz_d16_factor",
+      "note": "Exact ratio N_{w,D_16}(1) / |D_16|^23 for 12-commutator word",
+      "ratio": null,
+      "raw": "16777219/4194304",
+      "tex": "\\tfrac{16777219}{4194304}",
+      "word": null
+    },
+    "wz_d16_m": {
+      "auxiliary": false,
+      "key": "wz_d16_m",
+      "note": "Minimal power m for G_0^m x D_16^3 nonidentity ratio < 1",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "wz_d16_ratio_ub": {
+      "auxiliary": false,
+      "key": "wz_d16_ratio_ub",
+      "note": "Exact rational ceiling for G_0^12 x D_16^3 nonidentity ratio",
+      "ratio": null,
+      "raw": "73/100",
+      "tex": "\\tfrac{73}{100}",
+      "word": null
+    },
+    "wz_exp": {
+      "auxiliary": false,
+      "key": "wz_exp",
+      "note": "Threshold exponent k - 1 = 23 for Wang-Zheng (2026) word",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "wz_log_order": {
+      "auxiliary": false,
+      "key": "wz_log_order",
+      "note": "Log base p of Wang-Zheng (2026) class-2 p-group order",
+      "ratio": null,
+      "raw": "498",
+      "tex": "498",
+      "word": "four hundred ninety-eight"
+    },
+    "wz_pairs": {
+      "auxiliary": false,
+      "key": "wz_pairs",
+      "note": "Number of disjoint commutators in Wang-Zheng (2026) word",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "wz_q1": {
+      "auxiliary": false,
+      "key": "wz_q1",
+      "note": "Unit commutator pairs in normalization of Wang-Zheng word",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    }
+  }
+}
