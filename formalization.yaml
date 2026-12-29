@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Amit's Bound in Class Three for Words with Many Unit Commutator Pairs"
-  description: "Lean 4 formalization of identity-fibre bounds N_{w,G}(1) >= |G|^{k-1} for words w in F_k (k>=1) on finite p-groups G of class at most 3 (every prime p), with r = dim_{F_p}(D/D^p), D = [[G,G],G]. Theorem 2 covers r >= 3 and words with q_1 >= r-1 unit commutator pairs in some normalization; Theorem 3 covers r >= 1 and q_1 >= r in some normalization. For F_p-linear Gamma: V_1 -> Hom(W_1,D_1) between finite spaces, with images spanning D_1 (r = dim D_1), the probability rho_t that t uniform inputs have jointly spanning images is at least P_p(r,t) = prod_{0<=j<r}(1-p^{j-t}) for t >= 0 (Theorem 15). If r >= 2, w_eff >= 2 and t >= 1, then rho_t >= (1-p^{-t}) P_p(r-1,t) (Theorem 4), with equality for some abstract linear family with w_eff = 2 for each such p, r, t (Theorem 5). All 16 compared theorems are proved. At r >= 3, words with p | n and q_1 < r-1 in every normalization remain open. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
+  description: "Lean 4 formalization of identity-fibre bounds N_{w,G}(1) >= |G|^{k-1} for words w in F_k (k>=1) on finite p-groups G of class at most 3 (every prime p), with r = dim_{F_p}(D/D^p), D = [[G,G],G]. Theorem 2 covers r >= 3 and words with q_1 >= r-1 unit commutator pairs in some normalization; Theorem 3 covers r >= 1 and q_1 >= r in some normalization. Some class-3 cases were known. For F_p-linear Gamma: V_1 -> Hom(W_1,D_1) between finite spaces, with images spanning D_1 (r = dim D_1), the probability rho_t that t independent uniform inputs have jointly spanning images is at least P_p(r,t) = prod_{0<=j<r}(1-p^{j-t}) for t >= 0 (Theorem 15). If r >= 2, w_eff >= 2 and t >= 1, then rho_t >= (1-p^{-t}) P_p(r-1,t) (Theorem 4), with equality for some abstract linear family with w_eff = 2 for each such p, r, t (Theorem 5). All 16 compared theorems are proved. For r>=3, the identity-fibre bound remains open in general when p|n and q_1<r-1 in every normalization. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -31,7 +31,7 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/1101.4286"
     relationship: background
-    note: "Background preprint proving Amit's conjecture for nilpotent groups of class 2 (Theorem 1.1) and introducing a class-2 power-letter and disjoint-pair normal form (Lemmas 2.3-2.4)."
+    note: "Background preprint proving Amit's conjecture for nilpotent groups of class 2 (Theorem 1.1) and introducing a class-2 power-letter and disjoint-pair normal form (Lemmas 2.3-2.4). Proposition 1.3 passes the identity bound from H to every semidirect product of an abelian group with H, so the bound was already known for class-3 groups of this form with H of class at most 2, such as U_4(F_q)."
   - title: "Words and characters in finite p-groups"
     authors:
       - "Ainhoa Iniguez Goizueta"
@@ -48,7 +48,7 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/1602.04093"
     relationship: background
-    note: "Background preprint enumerating fibres of commutator words over p-groups of class strictly less than p and exponent p, and all words in class 2 of exponent p."
+    note: "Background preprint computing the character sums zeta_G(s,g) = sum of chi(g)/chi(1)^s for p-groups of exponent p and class strictly less than p (Theorem 2.1), in order to count the fibres of products c_t of t commutators in disjoint letters and, in class 2, of all words. The count for c_t is |G|^(2t-1) zeta_G(2t-1,g); formulas (1) and (4) there print t in place of 2t-1, so the fibre counts need this correction for t >= 2."
   - title: "The Probability Distribution of Word Maps on Finite Groups"
     authors:
       - "William Cocke"
@@ -56,8 +56,8 @@ sources:
     id: "arxiv:1807.07111"
     type: paper
     location: "https://arxiv.org/abs/1807.07111"
-    relationship: background
-    note: "Background preprint relating word-map probability distributions to nilpotency."
+    relationship: adapts
+    note: "Lemma 7 of Cocke and Ho gives uniform fibres on finite p-groups for words in F_k (k >= 1) with p ∤ n in a normalization. For these words on finite p-groups of class at most three, idFibre_ge_of_not_dvd directly proves the consequence in Lemma 20, N_{w,G}(1) >= |G|^{k-1} without a pair threshold. This Lean lemma handles the p ∤ n case in theorem_T2_cor_W2_1 and theorem_T1_cor_W3_1. The package does not formalize full uniformity."
   - title: "Word problems for finite nilpotent groups"
     authors:
       - "Rachel D. Camina"
@@ -113,7 +113,7 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/2612.06942"
     relationship: background
-    note: "Background preprint relating proper lattice colourings to ordered tuples of rank-metric codewords of full joint rank support (Theorem 6.11)."
+    note: "Background preprint relating proper lattice colourings to ordered tuples of rank-metric codewords of full joint rank support (Theorem 6.11). For a spanning family the full-code term in Corollary 3.9, equation (3.18), gives rho_t >= P_p(h,t) after normalization, covering Theorem 15 when h <= r."
   - title: "Explicit finite p-group counterexamples to the Amit-Ashurst conjecture"
     authors:
       - "Shihao Wang"
@@ -122,13 +122,22 @@ sources:
     type: paper
     location: "https://hexagonmath.org/2610.00563v1"
     relationship: background
-    note: "Hexagon preprint (hexagon:2610.00563v1, 2026) constructing for every prime p a class-2 p-group G_0 of order p^498 where w = prod_{j=1}^{12} [x_{2j-1}, x_{2j}] in F_24 attains a nonidentity value g_0 with N_{w, G_0}(g_0) = |G_0|^{23} prod_{j=1}^{12} (1 - p^{-2j}) < |G_0|^{23}. Direct products G_0^m x H with class-3 rank-3 p-groups H refute the nonidentity extension under both pair thresholds of Theorems 2 and 3."
+    note: "Hexagon preprint (hexagon:2610.00563v1, 2026, Theorem 1.1) constructing for every prime p a class-2 p-group G_0 of order p^498 where w = prod_{j=1}^{12} [x_{2j-1}, x_{2j}] in F_24 attains a nonidentity value g_0 with N_{w, G_0}(g_0) = |G_0|^{23} prod_{j=1}^{12} (1 - p^{-2j}) < |G_0|^{23}. Section 10 of the companion paper deduces outside the Lean claims that direct products G_0^m x H with fixed class-3 rank-3 p-group H and sufficiently large m refute the nonidentity extension under the thresholds of Theorems 2 and 3."
   - title: "Noncyclic third lower central subgroup: Fourier positivity, multi-pair expanded slice, and enlarged-slice joint count"
     id: "urn:sha256:8776f213e0640e00b3d8ada8b53a25a7ef8e5837f308e652150337a47a7457df"
     type: other
-    location: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
-    relationship: background
-    note: "Unattributed internal companion note (Section 23.2, Theorem 23.2; excerpt archived at lean/sources/Noncyclic.md) proving N_{w, G}(1) >= |G|^{k-1} for p | n when q_1 >= r + 1 (all p >= 2) or q_1 >= r (odd p >= 3), plus q_1 >= 2 at p = 2, r = 2 under w_eff >= 2 via rho_2 >= 9/16. The present formalization improves these thresholds to q_1 >= r - 1 for r >= 3 (all p >= 2, including characteristic 2) and q_1 >= r for all r >= 1 (including p = 2 without w_eff or exponent restriction), for words in F_k with k >= 1 having such a normalization, and formalizes the full argument end-to-end in pure-kernel Lean 4."
+    location: "https://github.com/mathdiscoveries/wb-amit-g2-wall-a-multiletter"
+    relationship: adapts
+    note: "Unattributed internal companion note (Section 23.2, Theorem 23.2; excerpt in sources/Noncyclic.md) proving N_{w, G}(1) >= |G|^{k-1} for p | n when q_1 >= r + 1 (all p >= 2) or q_1 >= r (odd p >= 3), plus q_1 >= 2 at p = 2, r = 2 under w_eff >= 2 via rho_2 >= 9/16. The proof of theorem_W2 adapts the fibre count in Theorem 23.2 by shifting the second letter of each unit pair. The present formalization improves these thresholds to q_1 >= r - 1 for r >= 3 (theorem_T1_cor_W3_1, all p >= 2, including characteristic 2) and q_1 >= r for all r >= 1 (theorem_T2_cor_W2_1, including p = 2 without w_eff or exponent restriction), for words in F_k with k >= 1 having such a normalization, and formalizes the full argument end-to-end in pure-kernel Lean 4."
+
+  - title: "Identity Fibres of Word Maps on Finite Nilpotent Groups of Class at Most Three Whose Sylow Third Layers Are Cyclic or Elementary Abelian of Rank Two: a Partial Case of the Amit Conjecture"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25554207"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25554207"
+    relationship: adapts
+    note: "Theorem 1 of Hughes proves the identity-fibre bound for every word on finite nilpotent groups of class at most three in which each Sylow p-subgroup has third layer cyclic or isomorphic to C_p × C_p. For words in F_k (k >= 1) admitting a normalization with q_1 >= r, Theorem 3 of the companion paper (theorem_T2_cor_W2_1) extends the bound from the cases r = 1 and D ≅ C_p × C_p to all finite p-groups of class at most three with r >= 1. Lemmas 5 and 14(a) give the support and rank-two minor arguments. Propositions 10 and 15 use a single surjective bracket, with the binary quotient, polarization and zero count in Proposition 15. The present many-pair manuscript uses joint generation and additional spanning estimates."
   - title: "Word fibres over finite chain rings and the Amit-Ashurst conjecture for metacyclic groups"
     authors:
       - "H. Zweiman"
@@ -136,13 +145,30 @@ sources:
     type: paper
     location: "https://github.com/Hwzw/algebra-number-theory-drafts/blob/b84060823a0765d09085c810b809d4e8fbfab21e/papers/P38-chain-ring-word-fibres/manuscript.md"
     relationship: background
-    author_endorsement: not-contacted
     note: "Unrefereed draft of 9 September 2026. Theorems 1.1 to 1.3 state the bound at every attained value for finite nilpotent metacyclic groups, for finite p-groups with an elementary abelian normal subgroup and cyclic quotient, and for finite groups with a normal subgroup that is a finite module over a finite commutative chain ring of residue characteristic p, with cyclic p-power quotient acting through a principal unit. Proofs not checked."
+  - title: "Exact Word-Map Distributions on Four-by-Four Unitriangular Groups"
+    authors:
+      - "A. Ferudun"
+    id: "https://doi.org/10.5281/zenodo.23142917"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.23142917"
+    relationship: background
+    note: "Unrefereed report. Corollary 3 states the bound at every attained value for U_4(F_q); Proposition 4 states the identity bound for all full unitriangular groups. Proofs not checked."
+
+  - title: "Characters and solutions to equations in finite groups"
+    authors:
+      - "Alon Amit"
+      - "Uzi Vishne"
+    id: "https://doi.org/10.1142/S0219498811004690"
+    type: paper
+    location: "https://doi.org/10.1142/S0219498811004690"
+    relationship: background
+    note: "Theorem 4.11 shows that the counting functions of left-normed commutators in distinct letters are characters of every finite group, which gives the identity bound for these words."
 
 related_formalizations:
   - id: "urn:sha256:a35f2c1608302b10b3c744dbac3a44ebb5ac1a4d1dc7490f9390616464f28071"
     relationship: independent
-    note: "Partial Lean 4 predecessor: the unpublished, unattributed internal companion file NoncyclicJoint.lean (identified by SHA-256; scope recorded at lean/sources/Noncyclic.md, Section 23.2). It formalized only the two arithmetic threshold lemmas burnside_q1_threshold and rho2_binary_weff2 used in the direct benchmark; its group reductions, character averages, fibre-counting argument and probability bounds were supplied in prose. This package neither imports nor adapts that file and formalizes its own argument end-to-end."
+    note: "Partial Lean 4 predecessor: the unpublished, unattributed internal companion file NoncyclicJoint.lean (identified by SHA-256; scope recorded at sources/Noncyclic.md, Section 23.2). It formalized only the two arithmetic threshold lemmas burnside_q1_threshold and rho2_binary_weff2 used in the direct benchmark; its group reductions, character averages, fibre-counting argument and probability bounds were supplied in prose. This package neither imports nor adapts that file and formalizes its own argument end-to-end."
 
 status:
   scope: "Lean 4.35 + Mathlib formalization proving all 16 of 16 compared theorems in comparator.json (zero external Lean barriers; AmitWallAMultiletter/Verify.lean checks axioms on all 99 explicitly written public theorems and lemmas in the proof modules (16 compared and 83 supporting); AmitWallAMultiletter/Sanity.lean provides 16 hypothesis-satisfiability witnesses, 72 source-level paired affirmative and negative tests covering all 36 specification definitions, and 3 public helper lemmas, totaling 91 explicitly written public theorems and lemmas; the proved library uses zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 16 intentional Palomar Comparator sorry placeholders). Covers Theorem 2 (r >= 3, q_1 >= r - 1) and Theorem 3 (r >= 1, q_1 >= r) of the companion paper for all primes p >= 2, all finite class-<=3 p-groups (arbitrary exponents of G, A, D) and all words w in F_k (k >= 1) having a normalization with that many unit residual pairs, together with the spanning-probability bounds of Theorems 15, 4 and 5 for linear families with spanning image between finite F_p-spaces (a bound for every t >= 0, a sharper bound for r >= 2, effective dimension >= 2 and t >= 1, and exact attainment by an abstract linear family with effective dimension 2 for r >= 2 and t >= 1; the sharpness concerns abstract linear families only); words with p | n and q_1 < r - 1 across all normalizations at r >= 3 remain open in general."
@@ -196,7 +222,7 @@ alignment:
     - name: "corollary_W1_1"
       informal: "Companion paper Corollary 16: for every linear map Gamma : V_1 -> Hom_{F_p}(W_1, D_1) with spanning image between finite F_p-spaces and 1 <= r <= t, where r = dim D_1, rho_t(Gamma) >= P_p(r, r) > 147/512 > 1/4 when p = 2, and rho_t(Gamma) >= P_p(r, r) > (p^2 - p - 1)/p^2 >= 5/9 and > 1 - 1/(p - 1) >= 1/2 > 1/p when p >= 3."
     - name: "theorem_W2"
-      informal: "Companion paper Theorem 19: for a finite class-<=3 p-group G with r >= 1 and a word w in F_k (k >= 1) admitting a normalization with p | n and q_1 >= 1 unit residual pairs, |G| * N_{w, G}(1) / |G|^k is at least p^d * rho_{q_1} when p >= 3 or (p = 2 and 4 | n), and at least 2^{floor((d + s_2 + 1)/2)} * rho_{q_1} when p = 2 and n == 2 (mod 4); here d = dim_{F_p}(V / pV), s_2 = dim_{F_2}((2V)[2]) and rho_t is the probability that [A, u_1], ..., [A, u_t] generate D for uniform u_i in G."
+      informal: "Companion paper Theorem 19: for a finite class-<=3 p-group G with r >= 1 and a word w in F_k (k >= 1) admitting a normalization with p | n and q_1 >= 1 unit residual pairs, |G| * N_{w, G}(1) / |G|^k is at least p^d * rho_{q_1} when p >= 3 or (p = 2 and 4 | n), and at least 2^{floor((d + s_2 + 1)/2)} * rho_{q_1} when p = 2 and n == 2 (mod 4); here d = dim_{F_p}(V / pV), s_2 = dim_{F_2}((2V)[2]) and rho_t is the probability that [A, u_1], ..., [A, u_t] generate D for independent uniform u_i in G."
     - name: "lemma_W3_0"
       informal: "Companion paper Lemma 17: every homogeneous degree-2 polynomial over F_p that does not vanish identically as a function on F_p^n is nonzero on at least a (1 - p^-1)^2 fraction of F_p^n."
     - name: "theorem_W3"

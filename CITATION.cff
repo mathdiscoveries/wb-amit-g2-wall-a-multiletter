@@ -25,5 +25,5 @@ references:
     authors:
       - name: "Unattributed"
     year: 2026
-    url: "https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
-    notes: "Unattributed internal companion note (Section 23.2, Theorem 23.2); excerpt archived at lean/sources/Noncyclic.md."
+    url: "https://github.com/mathdiscoveries/wb-amit-g2-wall-a-multiletter"
+    notes: "Unattributed internal companion note (Section 23.2, Theorem 23.2); excerpt in sources/Noncyclic.md of that repository."
