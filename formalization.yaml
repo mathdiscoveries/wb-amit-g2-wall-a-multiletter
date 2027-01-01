@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Amit's Bound in Class Three for Words with Many Unit Commutator Pairs"
+  name: "Amit's Bound in Class Three"
   description: "Lean 4 formalization of identity-fibre bounds N_{w,G}(1) >= |G|^{k-1} for words w in F_k (k>=1) on finite p-groups G of class at most 3 (every prime p), with r = dim_{F_p}(D/D^p), D = [[G,G],G]. Theorem 2 covers r >= 3 and words with q_1 >= r-1 unit commutator pairs in some normalization; Theorem 3 covers r >= 1 and q_1 >= r in some normalization. Some class-3 cases were known. For F_p-linear Gamma: V_1 -> Hom(W_1,D_1) between finite spaces, with images spanning D_1 (r = dim D_1), the probability rho_t that t independent uniform inputs have jointly spanning images is at least P_p(r,t) = prod_{0<=j<r}(1-p^{j-t}) for t >= 0 (Theorem 15). If r >= 2, w_eff >= 2 and t >= 1, then rho_t >= (1-p^{-t}) P_p(r-1,t) (Theorem 4), with equality for some abstract linear family with w_eff = 2 for each such p, r, t (Theorem 5). All 16 compared theorems are proved. For r>=3, the identity-fibre bound remains open in general when p|n and q_1<r-1 in every normalization. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/wb-amit-g2-wall-a-multiletter"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["20D15", "20F18", "20P05", "15A03"]
 
 sources:
-  - title: "Amit's Bound in Class Three for Words with Many Unit Commutator Pairs"
+  - title: "Amit's Bound in Class Three"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25518267"

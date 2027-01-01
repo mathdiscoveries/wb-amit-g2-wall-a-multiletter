@@ -1,4 +1,4 @@
-# Amit's Bound in Class Three for Words with Many Unit Commutator Pairs
+# Amit's Bound in Class Three
 
 Standalone Lean 4.35.0 + Mathlib formalization (`AmitWallAMultiletter`) proving two partial identity-fibre lower bounds for word maps `w ∈ F_k` on finite `p`-groups `G` of nilpotency class at most `3` (all primes `p ≥ 2`, arbitrary exponents of `G`, `A = [G, G]`, and `D = [A, G]`), with `r = dim_{𝔽_p}(D / D^p)`, together with sharp spanning-probability bounds over `𝔽_p`:
 
