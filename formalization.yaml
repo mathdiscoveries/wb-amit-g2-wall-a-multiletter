@@ -112,8 +112,8 @@ sources:
     id: "arxiv:2612.06942"
     type: paper
     location: "https://arxiv.org/abs/2612.06942"
-    relationship: background
-    note: "Background preprint relating proper lattice colourings to ordered tuples of rank-metric codewords of full joint rank support (Theorem 6.11). For a spanning family the full-code term in Corollary 3.9, equation (3.18), gives rho_t >= P_p(h,t) after normalization, covering Theorem 15 when h <= r."
+    relationship: adapts
+    note: "Preprint relating proper lattice colourings to ordered tuples of rank-metric codewords of full joint rank support (Theorem 6.11). For a spanning family the full-code term in Corollary 3.9, equation (3.18), gives rho_t >= P_p(h,t) after normalization, covering the lower bound of the companion paper's Theorem 15 (theorem_W1) when h <= r. For every linear map Gamma : V_1 -> Hom_{F_p}(W_1, D_1) with spanning image between finite F_p-spaces, with r = dim D_1 and h = codim ker Gamma, and every t >= 0, theorem_W1 extends this to rho_t(Gamma) >= P_p(min(r, h), t) >= P_p(r, t), with rho_t(Gamma) = P_p(r, t) and h = r when w_eff(Gamma) = 1. Lean proves the case h <= r by its own argument, projecting the t inputs to V_1 / ker Gamma, and the case h > r by conditioning on the first input. The package does not formalize Theorem 6.11 or Corollary 3.9."
   - title: "Explicit finite p-group counterexamples to the Amit-Ashurst conjecture"
     authors:
       - "Shihao Wang"
@@ -123,6 +123,15 @@ sources:
     location: "https://hexagonmath.org/2610.00563v1"
     relationship: background
     note: "Hexagon preprint (hexagon:2610.00563v1, 2026, Theorem 1.1) constructing for every prime p a class-2 p-group G_0 of order p^498 where w = prod_{j=1}^{12} [x_{2j-1}, x_{2j}] in F_24 attains a nonidentity value g_0 with N_{w, G_0}(g_0) = |G_0|^{23} prod_{j=1}^{12} (1 - p^{-2j}) < |G_0|^{23}. Section 10 of the companion paper deduces outside the Lean claims that direct products G_0^m x H with fixed class-3 rank-3 p-group H and sufficiently large m refute the nonidentity extension under the thresholds of Theorems 2 and 3."
+  - title: "Counterexamples to Amit's Identity-Fibre Conjecture at Every Prime, with a Class-Seven 38-Variable Witness and Small-Variable Thresholds"
+    authors:
+      - "Qian Peng"
+      - "Peiwei Wu"
+    id: "https://hexagonmath.org/2701.00530v1"
+    type: paper
+    location: "https://hexagonmath.org/2701.00530v1"
+    relationship: background
+    note: "Unrefereed Hexagon preprint (hexagon:2701.00530v1, 2027). Theorem 1.2 states a counterexample to Amit's conjecture for every prime p, in class 7 for p = 2 and class 10 for odd p. Theorem 1.3(2) states the identity bound for every word on two-generator finite nilpotent groups of class 3 and on finite p-groups of class 3 and order at most p^7. Proofs not checked."
   - title: "Noncyclic third lower central subgroup: Fourier positivity, multi-pair expanded slice, and enlarged-slice joint count"
     id: "urn:sha256:8776f213e0640e00b3d8ada8b53a25a7ef8e5837f308e652150337a47a7457df"
     type: other
